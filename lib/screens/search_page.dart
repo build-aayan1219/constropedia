@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/article.dart';
 import '../services/firestore_service.dart';
+import '../widgets/app_background.dart';
 import '../widgets/app_ui.dart';
 import 'article_page.dart';
 
@@ -89,45 +90,77 @@ class _SearchPageState extends State<SearchPage> {
     final results = _filteredArticles;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Search')),
-      body: Column(
-        children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-            child: TextField(
-              controller: _searchController,
-              autofocus: true,
-              textInputAction: TextInputAction.search,
-              decoration: InputDecoration(
-                hintText: 'Search construction terms...',
-                prefixIcon: const Icon(Icons.search_rounded),
-                suffixIcon: _searchController.text.isNotEmpty
-                    ? IconButton(
-                        tooltip: 'Clear',
-                        icon: const Icon(Icons.clear_rounded),
-                        onPressed: () {
-                          _searchController.clear();
-                        },
-                      )
-                    : null,
-              ),
-            ),
-          ),
-          if (!_isLoading && _errorMessage == null && results.isNotEmpty)
+      backgroundColor: const Color(0xFF161514),
+      extendBodyBehindAppBar: true,
+      appBar: AppBar(
+        title: const Text('Search'),
+        backgroundColor: Colors.black.withValues(alpha: 0.35),
+        elevation: 0,
+        surfaceTintColor: Colors.transparent,
+        foregroundColor: Colors.white,
+      ),
+      body: AppBackground(
+        child: Column(
+          children: [
+            // Top padding so the search field clears the transparent AppBar
+            SizedBox(height: kToolbarHeight + 8),
             Padding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-              child: Align(
-                alignment: Alignment.centerLeft,
-                child: Text(
-                  _searchQuery.isEmpty
-                      ? '${results.length} terms'
-                      : '${results.length} results',
-                  style: Theme.of(context).textTheme.labelSmall,
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+              child: TextField(
+                controller: _searchController,
+                autofocus: true,
+                textInputAction: TextInputAction.search,
+                style: const TextStyle(color: Colors.white),
+                decoration: InputDecoration(
+                  hintText: 'Search construction terms...',
+                  hintStyle: TextStyle(color: Colors.white.withValues(alpha: 0.55)),
+                  filled: true,
+                  fillColor: Colors.black.withValues(alpha: 0.40),
+                  prefixIcon: const Icon(Icons.search_rounded, color: Colors.white70),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.20)),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.20)),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: const BorderSide(color: Color(0xFFE6A65D), width: 1.5),
+                  ),
+                  suffixIcon: _searchController.text.isNotEmpty
+                      ? IconButton(
+                          tooltip: 'Clear',
+                          icon: const Icon(Icons.clear_rounded, color: Colors.white70),
+                          onPressed: () {
+                            _searchController.clear();
+                          },
+                        )
+                      : null,
                 ),
               ),
             ),
-          Expanded(child: _buildBody(results)),
-        ],
+            if (!_isLoading && _errorMessage == null && results.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text(
+                    _searchQuery.isEmpty
+                        ? '${results.length} terms'
+                        : '${results.length} results',
+                    style: TextStyle(
+                      color: Colors.white.withValues(alpha: 0.7),
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              ),
+            Expanded(child: _buildBody(results)),
+          ],
+        ),
       ),
     );
   }

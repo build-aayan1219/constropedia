@@ -24,7 +24,7 @@ class AuthService {
         googleProvider.setCustomParameters({'prompt': 'select_account'});
         userCredential = await _auth.signInWithPopup(googleProvider);
       } else {
-        // Native Android / iOS Google Sign In
+        // Native Android / iOS Google Sign In (google_sign_in 6.x)
         final GoogleSignIn googleSignIn = GoogleSignIn(
           scopes: ['email', 'profile'],
         );
@@ -53,10 +53,8 @@ class AuthService {
       final user = userCredential.user;
       if (user != null) {
         // Sync user profile in Firestore
-        final userDoc = await _firestore
-            .collection('users')
-            .doc(user.uid)
-            .get();
+        final userDoc =
+            await _firestore.collection('users').doc(user.uid).get();
 
         if (!userDoc.exists) {
           await _firestore.collection('users').doc(user.uid).set({
@@ -108,6 +106,11 @@ class AuthService {
     }
 
     return userCredential;
+  }
+
+  /// Send password reset email
+  Future<void> sendPasswordResetEmail(String email) async {
+    await _auth.sendPasswordResetEmail(email: email.trim());
   }
 
   /// Sign out from all providers
