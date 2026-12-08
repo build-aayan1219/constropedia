@@ -1,0 +1,82 @@
+[
+  {
+    "id": "str_shallow_foundations",
+    "title": "Shallow Foundations and Isolated Footings",
+    "category": "Structural",
+    "description": "Footings that transfer column or wall loads directly to competent near-surface soil strata.",
+    "content": "## Introduction and Definition\nA shallow foundation transmits structural loads to soil at a depth generally less than or equal to its width (D ≤ B). Isolated pad footings support individual columns and spread loads so soil bearing pressure remains within safe bearing capacity (SBC).\n\n## Types and Classification\n- **Isolated Pad / Sloped Footing:** Supports a single column.\n- **Combined Footing:** Supports two or more closely spaced columns.\n- **Strip / Wall Footing:** Continuous footing under load-bearing walls.\n\n## Construction Applications\n- Low- to mid-rise residential and commercial buildings on firm soil.\n\n## Practical Considerations and Safety\n- Lay a 75–100 mm PCC levelling course (M10/M15) before placing footing reinforcement.\n- Maintain minimum 50 mm clear cover to soil-facing concrete.\n\n## References\n- IS 456:2000 — Plain and Reinforced Concrete\n- IS 1904:1986 — Design and Construction of Foundations in Soils",
+    "imageUrl": "assets/images/articles/str_shallow_foundations.jpg"
+  },
+  {
+    "id": "str_raft_foundation",
+    "title": "Raft (Mat) Foundation",
+    "category": "Structural",
+    "description": "A continuous reinforced concrete slab supporting multiple columns across a building footprint.",
+    "content": "## Introduction and Definition\nA raft (mat) foundation is a large reinforced concrete slab covering the entire or major portion of a building's footprint, distributing all column and wall loads over a wide area.\n\n## Construction Applications\n- Low bearing capacity soils where isolated footings would overlap (> 50% of plan area).\n- High-rise buildings, basements, and sites prone to differential settlement.\n\n## Practical Considerations and Safety\n- Provide top and bottom reinforcement mats with chairs.\n- Control thermal cracking in thick rafts using low-heat blended cements (PPC/PSC) and proper curing.\n\n## References\n- IS 2950 (Part 1):1981 — Design and Construction of Raft Foundations",
+    "imageUrl": "assets/images/articles/str_raft_foundation.jpg"
+  },
+  {
+    "id": "str_pile_foundation",
+    "title": "Pile Foundations",
+    "category": "Structural",
+    "description": "Deep slender structural elements that transfer loads through weak strata to deep bearing layers.",
+    "content": "## Introduction and Definition\nPile foundations are deep foundations used when surface soils cannot support structural loads. They transfer loads by end-bearing on rock/dense strata, skin friction along the shaft, or both.\n\n## Types and Classification\n- **Bored Cast-in-Situ Piles:** Drilled using rotary rigs/bailers, often stabilized with bentonite/polymer slurry.\n- **Driven Precast Piles:** Factory-cast concrete or steel piles driven by impact/vibratory hammers.\n\n## Construction Applications\n- High-rise towers, bridges, marine jetties, and expansive/soft clay sites.\n\n## Practical Considerations and Safety\n- Perform pile load tests (static/dynamic) and low-strain pile integrity tests (PIT).\n- Chip off weak laitance at the pile cut-off level before casting the pile cap.\n\n## References\n- IS 2911 (Parts 1–4) — Design and Construction of Pile Foundations",
+    "imageUrl": "assets/images/articles/str_pile_foundation.jpg"
+  },
+  {
+    "id": "str_rcc_columns",
+    "title": "Reinforced Concrete Columns",
+    "category": "Structural",
+    "description": "Vertical compression members that carry axial loads and bending moments to foundations.",
+    "content": "## Introduction and Definition\nColumns are primary vertical load-bearing members in framed structures, transferring floor and roof loads down to the foundation.\n\n## Properties and Characteristics\n- Longitudinal reinforcement: 0.8% to 6% of gross cross-sectional area (IS 456:2000; practically ≤ 4% to avoid congestion).\n- Lateral ties/helical spirals prevent buckling of longitudinal bars and confine core concrete.\n\n## Practical Considerations and Safety\n- Check plumbness, starter alignment, and lapping zones (avoid lapping all bars at the same section).\n- Vibrate carefully to prevent honeycombing at column-beam junctions.\n\n## References\n- IS 456:2000 — Plain and Reinforced Concrete",
+    "imageUrl": "assets/images/articles/str_rcc_columns.jpg"
+  },
+  {
+    "id": "str_rcc_beams",
+    "title": "Reinforced Concrete Beams",
+    "category": "Structural",
+    "description": "Horizontal flexural members that transfer slab and wall loads to columns.",
+    "content": "## Introduction and Definition\nBeams are horizontal structural elements that resist bending moments, shear forces, and torsion, carrying loads from slabs and masonry walls to supporting columns.\n\n## Types and Classification\n- **Singly vs Doubly Reinforced Beams**\n- **Simply Supported, Continuous, and Cantilever Beams**\n\n## Practical Considerations and Safety\n- Provide 135° hooks on stirrups in seismic zones.\n- Do not remove beam soffit props prematurely; follow IS 456 stripping times.\n\n## References\n- IS 456:2000 — Plain and Reinforced Concrete",
+    "imageUrl": "assets/images/articles/str_rcc_beams.jpg"
+  },
+  {
+    "id": "str_one_way_two_way_slabs",
+    "title": "One-Way and Two-Way Slabs",
+    "category": "Structural",
+    "description": "Horizontal plate elements classified by aspect ratio and load-distribution behaviour.",
+    "content": "## Introduction and Definition\nSlabs form floors and roofs. Their behaviour depends on the ratio of longer span (Ly) to shorter span (Lx):\n- **One-Way Slab (Ly / Lx ≥ 2):** Bends primarily in one direction along the shorter span.\n- **Two-Way Slab (Ly / Lx < 2):** Bends in both orthogonal directions.\n\n## Practical Considerations and Safety\n- Place main reinforcement along the shorter span at the bottommost layer in one-way slabs.\n- Use cover blocks (15–20 mm) and chairs to maintain top-mesh position.\n\n## References\n- IS 456:2000 (Clause 24) — Solid Slabs",
+    "imageUrl": "assets/images/articles/str_one_way_two_way_slabs.jpg"
+  },
+  {
+    "id": "str_flat_slab",
+    "title": "Flat Slabs and Drop Panels",
+    "category": "Structural",
+    "description": "Beamless reinforced concrete slabs supported directly on columns with or without drops.",
+    "content": "## Introduction and Definition\nA flat slab rests directly on columns without intermediate beams, often thickened locally over columns (drop panels) or flared (column capitals) to resist punching shear.\n\n## Advantages and Limitations\n- **Advantages:** Greater clear floor-to-ceiling height, simpler formwork, and faster MEP routing.\n- **Limitations:** Higher deflection and punching shear vulnerability around columns.\n\n## References\n- IS 456:2000 (Clause 31) — Flat Slabs",
+    "imageUrl": "assets/images/articles/str_flat_slab.jpg"
+  },
+  {
+    "id": "str_shear_walls",
+    "title": "Shear Walls",
+    "category": "Structural",
+    "description": "Vertical reinforced concrete wall elements engineered to resist lateral wind and seismic forces.",
+    "content": "## Introduction and Definition\nShear walls are stiff vertical plate elements that resist in-plane lateral forces from earthquakes and wind, reducing lateral drift in multi-storey buildings.\n\n## Construction Applications\n- Lift cores, stairwells, and perimeter structural walls in high-rise buildings.\n\n## Practical Considerations and Safety\n- Provide boundary elements with closely spaced confining ties at wall ends.\n\n## References\n- IS 13920:2016 — Ductile Design and Detailing of Reinforced Concrete Structures",
+    "imageUrl": "assets/images/articles/str_shear_walls.jpg"
+  },
+  {
+    "id": "str_retaining_walls",
+    "title": "Retaining Walls",
+    "category": "Structural",
+    "description": "Structures designed to hold back soil or rock where a sudden change in ground elevation occurs.",
+    "content": "## Introduction and Definition\nRetaining walls resist lateral earth pressure from retained soil, preventing slope failure and erosion.\n\n## Types and Classification\n- **Gravity Walls, Cantilever RCC Walls, Counterfort Walls, and Gabion/MSE Walls.**\n\n## Practical Considerations and Safety\n- Always provide weep holes and a granular filter/geotextile behind the wall to relieve hydrostatic water pressure.\n\n## References\n- IS 14458 — Guidelines for Retaining Wall Design",
+    "imageUrl": "assets/images/articles/str_retaining_walls.jpg"
+  },
+  {
+    "id": "str_staircase_design",
+    "title": "Reinforced Concrete Staircases",
+    "category": "Structural",
+    "description": "Inclined waist-slab or folded-plate concrete stairs providing vertical circulation.",
+    "content": "## Introduction and Definition\nRCC staircases consist of risers, treads, landings, and an inclined waist slab spanning between supports.\n\n## Practical Considerations and Safety\n- Standard residential riser: 150–175 mm; tread: 250–300 mm.\n- Detail tension reinforcement carefully at the soffit-to-landing re-entrant corner to avoid pull-out.\n\n## References\n- NBC 2016 (Part 3) — Means of Access and Staircase Dimensions",
+    "imageUrl": "assets/images/articles/str_staircase_design.jpg"
+  }
+]

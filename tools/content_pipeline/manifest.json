@@ -1,0 +1,20 @@
+{
+  "phase": "Content & Data Completion",
+  "targetArticles": 100,
+  "completedArticles": 100,
+  "batches": {
+    "batch_01": "completed",
+    "batch_02": "completed",
+    "batch_03": "completed",
+    "batch_04": "completed",
+    "batch_05": "completed",
+    "batch_06": "completed",
+    "batch_07": "completed",
+    "batch_08": "completed",
+    "batch_09": "completed",
+    "batch_10": "completed"
+  },
+  "imageManifestStatus": "generated_for_review",
+  "mixtureDatasetStatus": "audited_1030_uci_records",
+  "dryRunStatus": "ready"
+}

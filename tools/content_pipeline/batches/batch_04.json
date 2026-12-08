@@ -1,0 +1,82 @@
+[
+  {
+    "id": "str_prestressed_concrete",
+    "title": "Prestressed and Post-Tensioned Concrete",
+    "category": "Structural",
+    "description": "Concrete pre-compressed with high-tensile steel tendons to counteract service tensile stresses.",
+    "content": "## Introduction and Definition\nPrestressing introduces internal compressive stresses into concrete before service loads are applied, enabling longer spans, thinner slabs, and crack-free performance.\n\n## Types and Classification\n- **Pre-tensioned:** Tendons tensioned before casting (precast girders, sleepers).\n- **Post-tensioned:** Tendons threaded through ducts and stressed after concrete hardens.\n\n## Practical Considerations and Safety\n- Maintain strict safety exclusion zones behind stressing jacks during tensioning.\n\n## References\n- IS 1343:2012 — Code of Practice for Prestressed Concrete",
+    "imageUrl": "assets/images/articles/str_prestressed_concrete.jpg"
+  },
+  {
+    "id": "str_steel_trusses",
+    "title": "Steel Roof Trusses",
+    "category": "Structural",
+    "description": "Triangulated structural steel frameworks spanning wide roofs efficiently.",
+    "content": "## Introduction and Definition\nA steel truss is a triangulated assembly of straight members connected at joints, carrying loads primarily through axial tension and compression.\n\n## Types and Classification\n- **Pratt, Howe, Warren, and Fink Trusses.**\n\n## Practical Considerations and Safety\n- Provide adequate purlin bracing and gusset plate weld/bolt checks.\n\n## References\n- IS 800:2007 — General Construction in Steel",
+    "imageUrl": "assets/images/articles/str_steel_trusses.jpg"
+  },
+  {
+    "id": "str_lintels_chajjas",
+    "title": "Lintels and Sunshades (Chajjas)",
+    "category": "Structural",
+    "description": "Horizontal beams over wall openings and cantilevered projections shielding windows from rain and sun.",
+    "content": "## Introduction and Definition\nA lintel spans across door and window openings to support masonry above, while a chajja (sunshade) is a cantilevered slab projecting outward to deflect rain and direct sunlight.\n\n## Practical Considerations and Safety\n- Place main reinforcement in a cantilevered chajja near the TOP face and anchor it into the lintel beam.\n\n## References\n- IS 456:2000 — Cantilever Detailing",
+    "imageUrl": "assets/images/articles/str_lintels_chajjas.jpg"
+  },
+  {
+    "id": "str_expansion_joints",
+    "title": "Expansion and Construction Joints",
+    "category": "Structural",
+    "description": "Planned discontinuities accommodating thermal movement, shrinkage, and staged concreting.",
+    "content": "## Introduction and Definition\n- **Expansion Joints:** Full-depth gaps (typically 20–40 mm) allowing independent thermal expansion/contraction in long buildings.\n- **Construction Joints:** Planned stopping faces between consecutive concrete pours.\n\n## Practical Considerations and Safety\n- Locate construction joints at zones of minimum shear (near mid-span of slabs/beams).\n\n## References\n- IS 456:2000 (Clause 27) — Expansion Joints",
+    "imageUrl": "assets/images/articles/str_expansion_joints.jpg"
+  },
+  {
+    "id": "str_load_bearing_masonry",
+    "title": "Load-Bearing Masonry Walls",
+    "category": "Structural",
+    "description": "Masonry walls that directly carry floor and roof loads down to strip foundations.",
+    "content": "## Introduction and Definition\nIn load-bearing masonry construction, brick or block walls carry both gravity loads and lateral loads without a separate RCC column-beam frame.\n\n## Practical Considerations and Safety\n- Provide horizontal seismic bands (plinth, lintel, roof) in earthquake-prone zones.\n\n## References\n- IS 1905:1987 — Structural Use of Unreinforced Masonry",
+    "imageUrl": "assets/images/articles/str_load_bearing_masonry.jpg"
+  },
+  {
+    "id": "str_earthquake_detailing",
+    "title": "Ductile Detailing for Seismic Resistance",
+    "category": "Structural",
+    "description": "Reinforcement detailing practices that enable RCC structures to deform without brittle collapse.",
+    "content": "## Introduction and Definition\nDuctile detailing ensures that during a severe earthquake, plastic hinges form in beams rather than columns, and concrete cores remain confined.\n\n## Key Practices\n- Closely spaced stirrups/ties with 135° hooks near beam-column joints.\n- Lap splices located away from high-moment joint regions.\n\n## References\n- IS 13920:2016 — Ductile Design and Detailing of Reinforced Concrete Structures",
+    "imageUrl": "assets/images/articles/str_earthquake_detailing.jpg"
+  },
+  {
+    "id": "str_bar_bending_schedule",
+    "title": "Bar Bending Schedule (BBS)",
+    "category": "Structural",
+    "description": "A tabular summary of rebar diameters, cutting lengths, bend shapes, and total steel weight.",
+    "content": "## Introduction and Definition\nA Bar Bending Schedule (BBS) lists every reinforcing bar's mark, diameter, shape code, cutting length, quantity, and unit weight for fabrication and billing.\n\n## Practical Considerations and Safety\n- Account for bend deductions (e.g., 1d for 45°, 2d for 90°) and standard hook/lap lengths.\n\n## References\n- IS 2502:1963 — Code of Practice for Bending and Fixing of Bars for Concrete Reinforcement",
+    "imageUrl": "assets/images/articles/str_bar_bending_schedule.jpg"
+  },
+  {
+    "id": "str_formwork_shoring",
+    "title": "Formwork, Centering, and Shoring",
+    "category": "Structural",
+    "description": "Temporary moulds and vertical supports that hold fresh concrete until it gains self-supporting strength.",
+    "content": "## Introduction and Definition\nFormwork (shuttering) shapes fresh concrete, while centering and shoring (props, cuplock standards) carry its dead weight and construction live loads.\n\n## Practical Considerations and Safety\n- Check prop plumbness, baseplates, and bracing before pouring.\n- Follow minimum stripping times (e.g., 16–24 hours for vertical sides; 7–14 days for slab/beam soffits depending on span).\n\n## References\n- IS 456:2000 (Clause 11) — Formwork",
+    "imageUrl": "assets/images/articles/str_formwork_shoring.jpg"
+  },
+  {
+    "id": "str_concrete_curing",
+    "title": "Concrete Curing Methods",
+    "category": "Structural",
+    "description": "Maintaining moisture and temperature in fresh concrete to ensure complete cement hydration.",
+    "content": "## Introduction and Definition\nCuring prevents premature moisture loss from concrete so cement hydration continues, achieving target strength and durability.\n\n## Methods\n- **Ponding** (flat slabs), **Wet Hessian/Gunny Bags** (columns/beams), **Sprinkling**, and **Membrane Curing Compounds**.\n\n## Practical Considerations and Safety\n- Cure OPC concrete for at least 7 days (10–14 days for blended cements like PPC/PSC).\n\n## References\n- IS 456:2000 (Clause 13.5) — Curing",
+    "imageUrl": "assets/images/articles/str_concrete_curing.jpg"
+  },
+  {
+    "id": "str_ndt_concrete",
+    "title": "Non-Destructive Testing (NDT) of Concrete",
+    "category": "Structural",
+    "description": "In-situ evaluation of hardened concrete strength, uniformity, and rebar cover without damaging the structure.",
+    "content": "## Introduction and Definition\nNDT methods assess concrete quality in existing structures without destructive core cutting.\n\n## Common Methods\n- **Rebound Hammer (IS 516 Part 5/Sec 4):** Surface hardness index.\n- **Ultrasonic Pulse Velocity (UPV):** Internal homogeneity and crack detection.\n- **Rebar Locator (Covermeter):** Measures cover depth and bar spacing.\n\n## References\n- IS 516 (Part 5) — Non-Destructive Testing of Concrete",
+    "imageUrl": "assets/images/articles/str_ndt_concrete.jpg"
+  }
+]

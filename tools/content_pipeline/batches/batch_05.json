@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fin_cement_plastering",
+    "title": "Cement Plastering and Rendering",
+    "category": "Finishing",
+    "description": "Applying a protective and smooth cement-sand mortar coat over masonry and concrete walls.",
+    "content": "## Introduction and Definition\nCement plastering covers uneven masonry and RCC surfaces with a uniform mortar layer (typically 1:4 or 1:6 cement:sand) to protect against weathering and prepare for painting.\n\n## Practical Considerations and Safety\n- Hack (roughen) smooth RCC surfaces and apply chicken/fibreglass mesh at masonry-RCC junctions to prevent shrinkage cracks.\n- Cure plaster for at least 7 days.\n\n## References\n- IS 1661:1972 — Code of Practice for Application of Cement and Cement-Lime Plaster Finishes",
+    "imageUrl": "assets/images/articles/fin_cement_plastering.jpg"
+  },
+  {
+    "id": "fin_gypsum_plaster",
+    "title": "Gypsum Plastering",
+    "category": "Finishing",
+    "description": "Single-coat hemihydrate gypsum plaster for smooth, rapid interior wall and ceiling finishes.",
+    "content": "## Introduction and Definition\nGypsum plaster (CaSO₄·½H₂O) is a lightweight, fast-setting interior plaster applied directly over brick, block, or RCC without water curing.\n\n## Advantages and Limitations\n- **Advantages:** Smooth paint-ready finish, no water curing, low thermal conductivity.\n- **Limitations:** Not suitable for wet areas (bathrooms, external walls) due to moisture sensitivity.\n\n## References\n- IS 2547 (Part 1):1976 — Gypsum Building Plaster",
+    "imageUrl": "assets/images/articles/fin_gypsum_plaster.jpg"
+  },
+  {
+    "id": "fin_wall_putty",
+    "title": "Acrylic and Cement-Based Wall Putty",
+    "category": "Finishing",
+    "description": "Fine levelling compounds applied over plaster to fill pinholes before painting.",
+    "content": "## Introduction and Definition\nWall putty provides a smooth, uniform, white base coat over plastered walls, improving paint coverage and adhesion.\n\n## Types\n- **White Cement-Based Putty:** Water-resistant; suitable for both interior and exterior walls.\n- **Acrylic Putty:** Ready-to-use paste for dry interior walls.\n\n## Practical Considerations\n- Apply in two thin coats (total ≤ 1.5 mm) and sand lightly with fine abrasive paper.\n\n## References\n- Manufacturer technical data sheets; IS 15477 / IS 2395 painting preparation guidelines",
+    "imageUrl": "assets/images/articles/fin_wall_putty.jpg"
+  },
+  {
+    "id": "fin_interior_exterior_paints",
+    "title": "Interior and Exterior Emulsion Paints",
+    "category": "Finishing",
+    "description": "Water-based polymer coatings protecting and decorating interior and exterior building surfaces.",
+    "content": "## Introduction and Definition\nEmulsion paints use acrylic or vinyl polymer binders dispersed in water, offering low VOCs, fast drying, and colour retention.\n\n## Practical Considerations\n- Apply an alkali-resistant primer on fresh plaster before topcoats.\n- Ensure wall moisture is below ~12% before painting.\n\n## References\n- IS 15489:2013 — Plastic Emulsion Paint Specification",
+    "imageUrl": "assets/images/articles/fin_interior_exterior_paints.jpg"
+  },
+  {
+    "id": "fin_ceramic_vitrified_tiles",
+    "title": "Ceramic and Vitrified Floor Tiling",
+    "category": "Finishing",
+    "description": "Kiln-fired clay and porcelain floor/wall tiles offering durability and low water absorption.",
+    "content": "## Introduction and Definition\n- **Ceramic Tiles:** Porous clay body with a glazed surface; suited for walls and light-traffic floors.\n- **Vitrified Tiles (GVT/PGVT/Full-Body):** Fired at high temperatures with < 0.5% water absorption for high-traffic floors.\n\n## Practical Considerations\n- Use notched trowels and tile spacers (2–3 mm) with polymer-modified adhesives for large-format vitrified tiles.\n\n## References\n- IS 15622:2017 — Pressed Ceramic Tiles Specification",
+    "imageUrl": "assets/images/articles/fin_ceramic_vitrified_tiles.jpg"
+  },
+  {
+    "id": "fin_natural_stone_flooring",
+    "title": "Granite and Marble Stone Flooring",
+    "category": "Finishing",
+    "description": "Natural igneous and metamorphic stone slabs used for durable, high-end floors and countertops.",
+    "content": "## Introduction and Definition\n- **Granite:** Hard, dense igneous rock; scratch- and acid-resistant (ideal for kitchens and heavy traffic).\n- **Marble:** Softer metamorphic limestone; prized for veining, requires sealing against stains.\n\n## Practical Considerations\n- Use white cement or non-staining adhesives under light-coloured marble.\n\n## References\n- IS 1443:1972 — Code of Practice for Laying and Finishing of Cement Concrete Flooring Tiles / Natural Stone",
+    "imageUrl": "assets/images/articles/fin_natural_stone_flooring.jpg"
+  },
+  {
+    "id": "fin_terrazzo_epoxy_flooring",
+    "title": "Terrazzo and Industrial Epoxy Flooring",
+    "category": "Finishing",
+    "description": "Seamless, abrasion-resistant flooring systems for commercial lobbies, hospitals, and factories.",
+    "content": "## Introduction and Definition\n- **Terrazzo:** Marble/granite chips embedded in cement or epoxy matrix, ground and polished.\n- **Epoxy Flooring:** Self-levelling thermosetting resin floor offering chemical resistance and dust-free hygiene.\n\n## Practical Considerations\n- Ensure concrete slab has a vapour barrier and moisture < 4% before applying epoxy.\n\n## References\n- IS 2114:1984 — Code of Practice for Laying In-Situ Terrazzo Floor Finish",
+    "imageUrl": "assets/images/articles/fin_terrazzo_epoxy_flooring.jpg"
+  },
+  {
+    "id": "fin_false_ceilings",
+    "title": "Gypsum and Grid False Ceilings",
+    "category": "Finishing",
+    "description": "Suspended secondary ceilings concealing MEP services while improving acoustics and lighting.",
+    "content": "## Introduction and Definition\nFalse ceilings hang below the structural slab on galvanized steel framing to conceal ducts, wiring, and sprinkler pipes.\n\n## Types\n- **Monolithic Gypsum Board Ceiling:** Seamless joint-taped finish.\n- **Modular Mineral-Fibre / Metal Grid (600×600 mm):** Easy access to above-ceiling services.\n\n## References\n- IS 2095 (Part 1):2011 — Gypsum Plaster Boards",
+    "imageUrl": "assets/images/articles/fin_false_ceilings.jpg"
+  },
+  {
+    "id": "fin_wooden_doors_frames",
+    "title": "Flush Doors and Timber Frames",
+    "category": "Finishing",
+    "description": "Engineered solid-core or cellular-core door shutters paired with seasoned timber or WPC frames.",
+    "content": "## Introduction and Definition\nFlush doors have flat face veneers bonded over a solid blockboard, particleboard, or honeycomb core, offering dimensional stability.\n\n## Practical Considerations\n- Apply wood preservative/anti-termite treatment to the concealed back of timber frames before fixing.\n\n## References\n- IS 2202 (Part 1):1999 — Wooden Flush Door Shutters (Solid Core Type)",
+    "imageUrl": "assets/images/articles/fin_wooden_doors_frames.jpg"
+  },
+  {
+    "id": "fin_upvc_aluminum_windows",
+    "title": "uPVC and Aluminium Window Systems",
+    "category": "Finishing",
+    "description": "Weather-sealed fenestration systems engineered for wind load, acoustic insulation, and thermal efficiency.",
+    "content": "## Introduction and Definition\nModern window frames use multi-chambered uPVC (reinforced with galvanized steel) or thermally broken/anodized aluminium profiles with EPDM gaskets.\n\n## Practical Considerations\n- Provide weep slots in bottom tracks for rainwater drainage and seal perimeter gaps with neutral-cure silicone.\n\n## References\n- IS 1948 / EN 12608 — Aluminium and uPVC Window Profiles",
+    "imageUrl": "assets/images/articles/fin_upvc_aluminum_windows.jpg"
+  }
+]

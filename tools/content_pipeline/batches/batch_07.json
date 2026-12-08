@@ -1,0 +1,82 @@
+[
+  {
+    "id": "saf_ppe_standards",
+    "title": "Personal Protective Equipment (PPE)",
+    "category": "Site Safety",
+    "description": "Mandatory head, eye, hand, foot, and visibility gear protecting workers from site hazards.",
+    "content": "## Introduction and Definition\nPPE is the last line of defence against residual workplace hazards after engineering and administrative controls.\n\n## Core Site PPE\n- **Hard Hats (IS 2925):** Impact and electrical protection.\n- **Safety Footwear (IS 15298):** Steel/composite toe cap and puncture-resistant sole.\n- **High-Visibility Vests, Safety Goggles, Gloves, and Ear Protection.**\n\n## References\n- IS 2925:1984 — Industrial Safety Helmets\n- BOCW (Building and Other Construction Workers) Central Rules",
+    "imageUrl": "assets/images/articles/saf_ppe_standards.jpg"
+  },
+  {
+    "id": "saf_working_at_height",
+    "title": "Working at Height and Fall Arrest Systems",
+    "category": "Site Safety",
+    "description": "Guardrails, safety nets, and full-body harnesses preventing fatal falls from elevated work.",
+    "content": "## Introduction and Definition\nFalls from height are a leading cause of construction fatalities. Any work at ≥ 1.8–2.0 m above ground requires collective or personal fall protection.\n\n## Key Controls\n- Collective edge protection (top rail ~1.0–1.1 m, mid rail, toe board).\n- Full-body harness (IS 3521) with shock-absorbing lanyard anchored above shoulder level.\n\n## References\n- IS 3521 — Industrial Safety Belts and Harnesses",
+    "imageUrl": "assets/images/articles/saf_working_at_height.jpg"
+  },
+  {
+    "id": "saf_scaffolding_safety",
+    "title": "Scaffolding Inspection and Tagging",
+    "category": "Site Safety",
+    "description": "Safe erection, bracing, platforming, and green/red tag inspection of site scaffolds.",
+    "content": "## Introduction and Definition\nScaffolds provide temporary elevated work platforms and must be erected by trained scaffolders on firm sole plates.\n\n## Inspection & Tagging\n- **Green Tag:** Inspected and safe for use.\n- **Red Tag:** Incomplete, damaged, or unsafe—do not use.\n- Check plumbness, ledger/transom couplers, full-width planks, and guardrails.\n\n## References\n- IS 3696 (Part 1):1987 — Safety Code for Scaffolds and Ladders",
+    "imageUrl": "assets/images/articles/saf_scaffolding_safety.jpg"
+  },
+  {
+    "id": "saf_excavation_trenching",
+    "title": "Excavation and Trenching Shoring Safety",
+    "category": "Site Safety",
+    "description": "Sloping, benching, and shoring practices preventing trench cave-ins and utility strikes.",
+    "content": "## Introduction and Definition\nDeep trenches can collapse without warning. Before digging, locate underground utilities (cables, gas, water) and support trench walls.\n\n## Key Controls\n- Slope, bench, or shore trenches deeper than 1.2–1.5 m.\n- Keep excavated spoil at least 1.0 m back from the trench edge.\n- Provide safe ladder access within 7.5 m of workers.\n\n## References\n- IS 3764:1992 — Code of Practice for Excavation Work",
+    "imageUrl": "assets/images/articles/saf_excavation_trenching.jpg"
+  },
+  {
+    "id": "saf_confined_space",
+    "title": "Confined Space Entry Procedures",
+    "category": "Site Safety",
+    "description": "Atmospheric testing, ventilation, permit control, and standby rescue for tanks, pits, and shafts.",
+    "content": "## Introduction and Definition\nA confined space (manhole, underground tank, sump) has limited entry/exit and is not designed for continuous occupancy, posing risks of oxygen deficiency or toxic/flammable gases.\n\n## Key Controls\n- Test O₂ (19.5–23.5%), LEL, CO, and H₂S before entry.\n- Maintain forced-air ventilation and a trained outside standby attendant.\n\n## References\n- BOCW Rules — Confined Space Entry",
+    "imageUrl": "assets/images/articles/saf_confined_space.jpg"
+  },
+  {
+    "id": "saf_electrical_safety",
+    "title": "Temporary Site Electrical Safety and ELCB",
+    "category": "Site Safety",
+    "description": "Earth-leakage protection, armoured cables, and proper earthing for temporary construction power.",
+    "content": "## Introduction and Definition\nWet site conditions and heavy tools make temporary electrical distribution high-risk.\n\n## Key Controls\n- Mandatory 30 mA ELCB/RCCB on all distribution boards.\n- Industrial IP44/IP67 weatherproof plugs/sockets; elevate cables off wet ground.\n- Double-insulated tools and proper earthing of generators/panels.\n\n## References\n- IS 732:2019 & Central Electricity Authority (Safety) Regulations",
+    "imageUrl": "assets/images/articles/saf_electrical_safety.jpg"
+  },
+  {
+    "id": "saf_crane_rigging",
+    "title": "Crane Lifting and Rigging Signals",
+    "category": "Site Safety",
+    "description": "Safe load-chart verification, sling inspection, and standardized hand/radio signalling.",
+    "content": "## Introduction and Definition\nMechanical lifting operations require certified cranes, inspected slings/shackles, and a trained banksman (rigger).\n\n## Key Controls\n- Never exceed rated Safe Working Load (SWL); check wind speed limits.\n- Barricade swing radius; never walk or stand under a suspended load.\n- Use tag lines to control load rotation.\n\n## References\n- IS 13367 (Part 1) — Safe Use of Cranes",
+    "imageUrl": "assets/images/articles/saf_crane_rigging.jpg"
+  },
+  {
+    "id": "saf_fire_prevention",
+    "title": "Site Fire Prevention and Extinguishers",
+    "category": "Site Safety",
+    "description": "Flammable storage, fire-extinguisher classes, and emergency access on construction sites.",
+    "content": "## Introduction and Definition\nConstruction sites store fuels, solvents, timber, and packaging that can ignite from hot work or electrical faults.\n\n## Extinguisher Classes\n- **Class A:** Wood/paper (Water/ABC).\n- **Class B:** Flammable liquids (Foam/CO₂/ABC).\n- **Class C/Electrical:** CO₂ or Dry Chemical Powder.\n\n## References\n- IS 2190:2010 — Selection, Installation and Maintenance of First-Aid Fire Extinguishers",
+    "imageUrl": "assets/images/articles/saf_fire_prevention.jpg"
+  },
+  {
+    "id": "saf_hot_work_permit",
+    "title": "Hot Work Permits (Welding and Cutting)",
+    "category": "Site Safety",
+    "description": "Permit controls, spark containment, and fire-watch procedures for welding and gas cutting.",
+    "content": "## Introduction and Definition\nHot work (arc welding, oxy-fuel cutting, grinding) generates sparks and slag capable of igniting nearby combustibles.\n\n## Key Controls\n- Clear combustibles within 10–11 m or cover with fire blankets.\n- Flashback arrestors on oxy-acetylene cylinders; upright cylinder chaining.\n- Maintain a 30–60 minute fire watch after work finishes.\n\n## References\n- IS 818:1968 — Code of Practice for Safety and Health Requirements in Electric and Gas Welding",
+    "imageUrl": "assets/images/articles/saf_hot_work_permit.jpg"
+  },
+  {
+    "id": "saf_lockout_tagout",
+    "title": "Lockout / Tagout (LOTO) Procedures",
+    "category": "Site Safety",
+    "description": "Physical energy isolation and personal padlocks during equipment maintenance and electrical work.",
+    "content": "## Introduction and Definition\nLOTO ensures machinery and electrical circuits are completely de-energized and cannot be accidentally restarted during servicing.\n\n## Steps\n1. Notify affected personnel and shut down equipment.\n2. Isolate all energy sources (electrical, hydraulic, pneumatic).\n3. Apply personal padlock + warning tag and verify zero energy.\n\n## References\n- OSHA 1910.147 / Industrial Electrical Isolation Best Practices",
+    "imageUrl": "assets/images/articles/saf_lockout_tagout.jpg"
+  }
+]
