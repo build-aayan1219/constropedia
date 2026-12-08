@@ -25,12 +25,21 @@ class AppColors {
   // Compatibility aliases for shared widgets
   static const Color primary = orange;
   static const Color primaryDark = orangeDark;
+  static const Color primaryLight = orangeSoft;
   static const Color primarySubtle = orangeSoft;
   static const Color primaryBorder = orangeMuted;
+  static const Color secondary = charcoal;
+  static const Color secondaryLight = Color(0xFF433F3A);
+  static const Color surfaceElevated = surface;
+  static const Color borderStrong = Color(0xFFD0C7BC);
   static const Color textPrimary = charcoal;
   static const Color textSecondary = muted;
+  static const Color textMuted = Color(0xFF8C857E);
   static const Color textOnPrimary = Colors.white;
   static const Color surfaceMuted = background;
+  static const Color successLight = Color(0xFFE3F0E8);
+  static const Color warning = Color(0xFFD97706);
+  static const Color warningLight = Color(0xFFFEF3C7);
   static const Color error = danger;
   static const Color errorLight = Color(0xFFFEE4E2);
 }
