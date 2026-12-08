@@ -13,11 +13,34 @@ class AppColors {
   static const Color border = Color(0xFFE4DED6);
   static const Color success = Color(0xFF3D6B4F);
   static const Color danger = Color(0xFFB42318);
+
+  // Semantic aliases aligned with the construction-education palette.
+  static const Color primary = orange;
+  static const Color primaryDark = orangeDark;
+  static const Color primaryLight = orangeSoft;
+  static const Color primarySubtle = orangeSoft;
+  static const Color primaryBorder = orangeMuted;
+  static const Color secondary = charcoal;
+  static const Color secondaryLight = Color(0xFF433F3A);
+  static const Color surfaceElevated = surface;
+  static const Color surfaceMuted = Color(0xFFEDE8E1);
+  static const Color borderStrong = Color(0xFFD0C7BC);
+  static const Color textPrimary = charcoal;
+  static const Color textSecondary = muted;
+  static const Color textMuted = Color(0xFF8C857E);
+  static const Color textOnPrimary = Colors.white;
+  static const Color successLight = Color(0xFFE3F0E8);
+  static const Color warning = Color(0xFFD97706);
+  static const Color warningLight = Color(0xFFFEF3C7);
+  static const Color error = danger;
+  static const Color errorLight = Color(0xFFFEE4E2);
 }
 
 class AppTheme {
   static const double radius = 14;
   static const double cardElevation = 1.2;
+
+  static ThemeData get lightTheme => light();
 
   static ThemeData light() {
     const colorScheme = ColorScheme.light(
