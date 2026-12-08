@@ -24,20 +24,24 @@ class AuthService {
         googleProvider.setCustomParameters({'prompt': 'select_account'});
         userCredential = await _auth.signInWithPopup(googleProvider);
       } else {
-        // Native Android / iOS Google Sign In (google_sign_in 7.x)
-        final GoogleSignIn googleSignIn = GoogleSignIn.instance;
-        await googleSignIn.initialize();
+        // Native Android / iOS Google Sign In (google_sign_in 6.x)
+        final GoogleSignIn googleSignIn = GoogleSignIn(
+          scopes: ['email', 'profile'],
+        );
 
         // Ensure user is prompted to pick an account
         await googleSignIn.signOut();
 
-        final GoogleSignInAccount googleUser = await googleSignIn.authenticate(
-          scopeHint: ['email', 'profile'],
-        );
+        final GoogleSignInAccount? googleUser = await googleSignIn.signIn();
+        if (googleUser == null) {
+          return null;
+        }
 
-        final GoogleSignInAuthentication googleAuth = googleUser.authentication;
+        final GoogleSignInAuthentication googleAuth =
+            await googleUser.authentication;
 
         final OAuthCredential credential = GoogleAuthProvider.credential(
+          accessToken: googleAuth.accessToken,
           idToken: googleAuth.idToken,
         );
 
@@ -111,9 +115,10 @@ class AuthService {
   Future<void> signOut() async {
     if (!kIsWeb) {
       try {
-        final GoogleSignIn googleSignIn = GoogleSignIn.instance;
-        await googleSignIn.initialize();
-        await googleSignIn.signOut();
+        final GoogleSignIn googleSignIn = GoogleSignIn();
+        if (await googleSignIn.isSignedIn()) {
+          await googleSignIn.signOut();
+        }
       } catch (e) {
         debugPrint('Error signing out of Google: $e');
       }
