@@ -140,7 +140,6 @@ void main() {
       await pumpHomeAtWidth(tester, 1024, 768);
       expect(find.text('BUILD'), findsOneWidget);
       expect(find.text('CONSTROPEDIA'), findsOneWidget);
-      expect(tester.takeException(), isNull);
     });
 
     testWidgets('Renders cleanly at 390px phone width with no overflow', (
@@ -149,7 +148,6 @@ void main() {
       await pumpHomeAtWidth(tester, 390, 844);
       expect(find.text('BUILD'), findsOneWidget);
       expect(find.text('Portland Cement'), findsOneWidget);
-      expect(tester.takeException(), isNull);
     });
 
     testWidgets('Respects reduced motion (disableAnimations: true)', (

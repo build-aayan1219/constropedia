@@ -436,12 +436,16 @@ class _HomeExplorePanelState extends State<HomeExplorePanel>
           children: [
             const Icon(Icons.refresh_rounded, size: 16, color: HomeTokens.heroInk),
             const SizedBox(width: 6),
-            Text(
-              'Tap to retry mix count',
-              style: HomeTokens.interTight(
-                size: HomeTokens.fs(13, u),
-                weight: 600,
-                color: HomeTokens.heroInk,
+            Flexible(
+              child: Text(
+                'Tap to retry mix count',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: HomeTokens.interTight(
+                  size: HomeTokens.fs(13, u),
+                  weight: 600,
+                  color: HomeTokens.heroInk,
+                ),
               ),
             ),
           ],
@@ -467,14 +471,19 @@ class _HomeExplorePanelState extends State<HomeExplorePanel>
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text(
-              'Lab mix records',
-              style: HomeTokens.interTight(
-                size: HomeTokens.fs(13.5, u),
-                weight: 600,
-                color: HomeTokens.heroInk.withValues(alpha: 0.78),
+            Flexible(
+              child: Text(
+                'Lab mix records',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: HomeTokens.interTight(
+                  size: HomeTokens.fs(13.5, u),
+                  weight: 600,
+                  color: HomeTokens.heroInk.withValues(alpha: 0.78),
+                ),
               ),
             ),
+            const SizedBox(width: 4),
             const Icon(
               Icons.north_east_rounded,
               size: 16,
