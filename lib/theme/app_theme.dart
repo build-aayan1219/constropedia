@@ -6,15 +6,23 @@ class AppColors {
   static const Color orangeDark = Color(0xFFB45309);
   static const Color orangeSoft = Color(0xFFF3E4D4);
   static const Color orangeMuted = Color(0xFFE8D2B8);
+  
+  // Warm premium palette inspired by reference design
+  static const Color gold = Color(0xFFE6A65D);
+  static const Color goldLight = Color(0xFFFDE68A);
+  static const Color goldDark = Color(0xFFB45309);
+  
   static const Color background = Color(0xFFF6F3EF);
+  static const Color darkBackground = Color(0xFF161514);
   static const Color surface = Color(0xFFFFFFFF);
   static const Color charcoal = Color(0xFF2B2926);
+  static const Color charcoalDark = Color(0xFF1A1918);
   static const Color muted = Color(0xFF6B6560);
   static const Color border = Color(0xFFE4DED6);
   static const Color success = Color(0xFF3D6B4F);
   static const Color danger = Color(0xFFB42318);
 
-  // Semantic aliases aligned with the construction-education palette.
+  // Compatibility aliases for shared widgets
   static const Color primary = orange;
   static const Color primaryDark = orangeDark;
   static const Color primaryLight = orangeSoft;
@@ -23,12 +31,12 @@ class AppColors {
   static const Color secondary = charcoal;
   static const Color secondaryLight = Color(0xFF433F3A);
   static const Color surfaceElevated = surface;
-  static const Color surfaceMuted = Color(0xFFEDE8E1);
   static const Color borderStrong = Color(0xFFD0C7BC);
   static const Color textPrimary = charcoal;
   static const Color textSecondary = muted;
   static const Color textMuted = Color(0xFF8C857E);
   static const Color textOnPrimary = Colors.white;
+  static const Color surfaceMuted = background;
   static const Color successLight = Color(0xFFE3F0E8);
   static const Color warning = Color(0xFFD97706);
   static const Color warningLight = Color(0xFFFEF3C7);
@@ -57,28 +65,31 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
-      scaffoldBackgroundColor: AppColors.background,
+      // Dark fallback — each screen that uses AppBackground sets its own scaffold color
+      scaffoldBackgroundColor: const Color(0xFF161514),
+      canvasColor: const Color(0xFF161514),
       fontFamily: 'Roboto',
       appBarTheme: const AppBarTheme(
-        backgroundColor: AppColors.background,
-        foregroundColor: AppColors.charcoal,
+        backgroundColor: Colors.transparent,
+        foregroundColor: Colors.white,
         elevation: 0,
-        scrolledUnderElevation: 0.4,
+        surfaceTintColor: Colors.transparent,
+        scrolledUnderElevation: 0,
         centerTitle: false,
+        iconTheme: IconThemeData(color: Colors.white),
         titleTextStyle: TextStyle(
-          color: AppColors.charcoal,
+          color: Colors.white,
           fontSize: 20,
           fontWeight: FontWeight.w700,
         ),
       ),
       cardTheme: CardThemeData(
-        color: AppColors.surface,
-        elevation: cardElevation,
-        shadowColor: const Color(0x14000000),
+        color: const Color(0x73000000), // ~45% black
+        elevation: 0,
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(radius),
-          side: const BorderSide(color: AppColors.border),
+          borderRadius: BorderRadius.circular(18),
+          side: const BorderSide(color: Color(0x26FFFFFF), width: 1), // 15% white
         ),
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
@@ -88,7 +99,7 @@ class AppTheme {
           disabledBackgroundColor: AppColors.orangeMuted,
           disabledForegroundColor: Colors.white70,
           elevation: 0,
-          minimumSize: const Size.fromHeight(50),
+          minimumSize: const Size(0, 48),
           textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
@@ -99,7 +110,7 @@ class AppTheme {
         style: OutlinedButton.styleFrom(
           foregroundColor: AppColors.orangeDark,
           side: const BorderSide(color: AppColors.orange, width: 1.4),
-          minimumSize: const Size.fromHeight(50),
+          minimumSize: const Size(0, 48),
           textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
