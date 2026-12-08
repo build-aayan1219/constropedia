@@ -21,11 +21,25 @@ class AppColors {
   static const Color border = Color(0xFFE4DED6);
   static const Color success = Color(0xFF3D6B4F);
   static const Color danger = Color(0xFFB42318);
+
+  // Compatibility aliases for shared widgets
+  static const Color primary = orange;
+  static const Color primaryDark = orangeDark;
+  static const Color primarySubtle = orangeSoft;
+  static const Color primaryBorder = orangeMuted;
+  static const Color textPrimary = charcoal;
+  static const Color textSecondary = muted;
+  static const Color textOnPrimary = Colors.white;
+  static const Color surfaceMuted = background;
+  static const Color error = danger;
+  static const Color errorLight = Color(0xFFFEE4E2);
 }
 
 class AppTheme {
   static const double radius = 14;
   static const double cardElevation = 1.2;
+
+  static ThemeData get lightTheme => light();
 
   static ThemeData light() {
     const colorScheme = ColorScheme.light(

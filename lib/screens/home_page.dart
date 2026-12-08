@@ -1,14 +1,21 @@
+import 'dart:async';
+
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 
 import '../models/article.dart';
 import '../services/auth_service.dart';
 import '../services/firestore_service.dart';
-import '../widgets/app_background.dart';
-import '../widgets/app_ui.dart';
-import '../widgets/category_card.dart';
+import '../services/local_quiz_data.dart';
 import 'article_page.dart';
 import 'bookmarks_page.dart';
 import 'category_page.dart';
+import 'cement_mixture_data_page.dart';
+import 'home/home_explore_panel.dart';
+import 'home/home_hero.dart';
+import 'home/home_statement_section.dart';
+import 'home/home_tabs.dart';
+import 'home/home_tokens.dart';
 import 'quiz_history_page.dart';
 import 'quiz_page.dart';
 import 'search_page.dart';
@@ -23,6 +30,10 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   final FirestoreService _firestoreService = FirestoreService();
   final AuthService _authService = AuthService();
+  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+
+  final ScrollController _scrollController = ScrollController();
+  final GlobalKey _statementKey = GlobalKey();
 
   int _selectedTabIndex = 0; // 0: Home, 1: Categories, 2: Quiz, 3: About Us
 
@@ -34,19 +45,80 @@ class _HomeScreenState extends State<HomeScreen> {
     'Tools & Machinery',
   ];
 
+  // User profile
+  String _displayName = '';
+
+  // Term of the Day
   Article? _termOfTheDay;
   bool _loadingTerm = true;
   String? _termError;
 
+  // Real Firestore aggregate counts
+  int? _totalArticlesCount;
+  bool _loadingArticlesCount = true;
+  String? _articlesCountError;
+
+  int? _mixtureCount;
+  bool _loadingMixtureCount = true;
+  String? _mixtureCountError;
+
   Map<String, int> _categoryCounts = {};
+  bool _loadingCategoryCounts = true;
+  String? _categoryCountsError;
+
+  // Real streams
+  StreamSubscription<List<Map<String, dynamic>>>? _bookmarksSub;
   Set<String> _bookmarkedTitles = {};
+
+  StreamSubscription<List<Map<String, dynamic>>>? _quizHistorySub;
+  int? _bestQuizPercentage;
+  int _quizAttemptsCount = 0;
+  bool _loadingQuizHistory = true;
+  String? _quizHistoryError;
+
+  late final int _quizQuestionsTotal;
 
   @override
   void initState() {
     super.initState();
+    _quizQuestionsTotal = LocalQuizData.getAllQuestions().length;
+    _loadDisplayName();
     _loadTermOfTheDay();
+    _loadTotalArticlesCount();
+    _loadMixtureCount();
     _loadCategoryCounts();
     _listenBookmarks();
+    _listenQuizHistory();
+  }
+
+  @override
+  void dispose() {
+    _bookmarksSub?.cancel();
+    _quizHistorySub?.cancel();
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _loadDisplayName() async {
+    try {
+      final user = _authService.currentUser;
+      if (user?.displayName != null && user!.displayName!.trim().isNotEmpty) {
+        if (!mounted) return;
+        setState(() {
+          _displayName = user.displayName!.trim();
+        });
+        return;
+      }
+
+      final profile = await _firestoreService.getUserProfile();
+      final name = profile.data()?['name']?.toString().trim() ?? '';
+      if (!mounted) return;
+      setState(() {
+        _displayName = name;
+      });
+    } catch (e) {
+      debugPrint('Unable to load user profile: $e');
+    }
   }
 
   Future<void> _loadTermOfTheDay() async {
@@ -81,32 +153,129 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
-  Future<void> _loadCategoryCounts() async {
+  Future<void> _loadTotalArticlesCount() async {
+    setState(() {
+      _loadingArticlesCount = true;
+      _articlesCountError = null;
+    });
+
     try {
-      final map = <String, int>{};
-      for (final cat in _categories) {
-        final list = await _firestoreService.getArticlesByCategory(cat);
-        map[cat] = list.length;
-      }
+      final aggregate = await _firestore.collection('articles').count().get();
       if (!mounted) return;
       setState(() {
-        _categoryCounts = map;
+        _totalArticlesCount = aggregate.count;
+        _loadingArticlesCount = false;
       });
     } catch (e) {
-      debugPrint('Category count notice: $e');
+      if (!mounted) return;
+      setState(() {
+        _loadingArticlesCount = false;
+        _articlesCountError = e.toString();
+      });
+    }
+  }
+
+  Future<void> _loadMixtureCount() async {
+    setState(() {
+      _loadingMixtureCount = true;
+      _mixtureCountError = null;
+    });
+
+    try {
+      final aggregate = await _firestore
+          .collection('articles')
+          .doc('cement')
+          .collection('mixtureData')
+          .count()
+          .get();
+      if (!mounted) return;
+      setState(() {
+        _mixtureCount = aggregate.count;
+        _loadingMixtureCount = false;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _loadingMixtureCount = false;
+        _mixtureCountError = e.toString();
+      });
+    }
+  }
+
+  Future<void> _loadCategoryCounts() async {
+    setState(() {
+      _loadingCategoryCounts = true;
+      _categoryCountsError = null;
+    });
+
+    try {
+      final results = await Future.wait(
+        _categories.map((cat) async {
+          final snap = await _firestore
+              .collection('articles')
+              .where('category', isEqualTo: cat)
+              .count()
+              .get();
+          return MapEntry(cat, snap.count ?? 0);
+        }),
+      );
+      if (!mounted) return;
+      setState(() {
+        _categoryCounts = Map.fromEntries(results);
+        _loadingCategoryCounts = false;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _loadingCategoryCounts = false;
+        _categoryCountsError = e.toString();
+      });
     }
   }
 
   void _listenBookmarks() {
-    _firestoreService.getBookmarks().listen((bookmarks) {
-      if (!mounted) return;
-      setState(() {
-        _bookmarkedTitles = bookmarks
-            .map((b) => b['title']?.toString() ?? '')
-            .where((t) => t.isNotEmpty)
-            .toSet();
-      });
-    });
+    _bookmarksSub = _firestoreService.getBookmarks().listen(
+      (bookmarks) {
+        if (!mounted) return;
+        setState(() {
+          _bookmarkedTitles = bookmarks
+              .map((b) => b['title']?.toString() ?? '')
+              .where((t) => t.isNotEmpty)
+              .toSet();
+        });
+      },
+      onError: (e) {
+        debugPrint('Bookmark listener error: $e');
+      },
+    );
+  }
+
+  void _listenQuizHistory() {
+    _quizHistorySub = _firestoreService.getQuizHistory().listen(
+      (history) {
+        if (!mounted) return;
+        int? best;
+        for (final attempt in history) {
+          final pct = (attempt['percentage'] as num?)?.toInt() ?? 0;
+          if (best == null || pct > best) {
+            best = pct;
+          }
+        }
+        setState(() {
+          _bestQuizPercentage = best;
+          _quizAttemptsCount = history.length;
+          _loadingQuizHistory = false;
+          _quizHistoryError = null;
+        });
+      },
+      onError: (e) {
+        if (!mounted) return;
+        setState(() {
+          _loadingQuizHistory = false;
+          _quizHistoryError = e.toString();
+        });
+      },
+    );
   }
 
   Future<void> _toggleTermBookmark(Article article) async {
@@ -158,1119 +327,186 @@ class _HomeScreenState extends State<HomeScreen> {
     Navigator.pushNamedAndRemoveUntil(context, '/login', (route) => false);
   }
 
+  void _openSearch([String? initialQuery]) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => SearchPage(initialQuery: initialQuery),
+      ),
+    );
+  }
+
+  void _openBookmarks() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const BookmarksPage()),
+    );
+  }
+
+  void _openQuizHistory() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const QuizHistoryPage()),
+    );
+  }
+
+  void _openCategory(String category) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => CategoryPage(categoryName: category),
+      ),
+    );
+  }
+
+  void _openArticle(Article article) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => ArticlePage(article: article)),
+    );
+  }
+
+  void _openMixtureData() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const CementMixtureDataPage()),
+    );
+  }
+
+  void _openQuizPage() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const QuizPage()),
+    );
+  }
+
+  void _scrollToStatement() {
+    final ctx = _statementKey.currentContext;
+    if (ctx == null) return;
+    final reduceMotion = MediaQuery.disableAnimationsOf(context);
+    Scrollable.ensureVisible(
+      ctx,
+      duration: reduceMotion
+          ? Duration.zero
+          : const Duration(milliseconds: 650),
+      curve: Curves.easeInOutCubic,
+      alignment: 0.1,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // Dark fallback so the screen is never empty while the asset loads
-      backgroundColor: const Color(0xFF161514),
-      body: AppBackground(
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            // 1. Transparent Top Bar
-            _buildTransparentTopBar(),
+      backgroundColor: HomeTokens.canvasBlack,
+      body: SafeArea(
+        bottom: false,
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final width = constraints.maxWidth;
+            final isPhone = HomeTokens.isPhone(width);
+            final u = HomeTokens.unit(width);
 
-            // 2. Active Tab Content
-            Expanded(
-              child: IndexedStack(
-                index: _selectedTabIndex,
-                children: [
-                  _buildHomeTabContent(),
-                  _buildCategoriesTabContent(),
-                  _buildQuizTabContent(),
-                  _buildAboutUsTabContent(),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  // ===========================================================================
-  // TRANSPARENT TOP BAR MATCHING REFERENCE HERO
-  // ===========================================================================
-  Widget _buildTransparentTopBar() {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final isNarrow = constraints.maxWidth < 800;
-
-        if (isNarrow) {
-          // Responsive Top Bar (<800px):
-          // Top Row: Logo + App Name (Left) | Action Icons + optional Get Started (Right)
-          // Horizontally scrollable row below it for tabs: Home, Categories, Quiz, About Us
-          return Container(
-            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-            color: Colors.transparent,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
+            if (_selectedTabIndex == 0) {
+              return SingleChildScrollView(
+                controller: _scrollController,
+                physics: const BouncingScrollPhysics(),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    // Left: Logo (32x32 circle) + SizedBox(width: 10) + Text("Constropedia")
-                    Flexible(child: _buildBrandLogo()),
-                    const Spacer(),
-
-                    // Right: Get Started + Action icons with 8px spacing
-                    if (constraints.maxWidth >= 520) ...[
-                      _buildGetStartedButton(),
-                      const SizedBox(width: 8),
-                    ],
-                    _buildTopActionIcons(),
-                  ],
-                ),
-                const SizedBox(height: 12),
-
-                // Center tabs in a separate horizontally scrollable row under top bar
-                SingleChildScrollView(
-                  scrollDirection: Axis.horizontal,
-                  physics: const BouncingScrollPhysics(),
-                  child: Row(
-                    children: [
-                      _buildTextTab('Home', 0),
-                      _buildTextTab('Categories', 1),
-                      _buildTextTab('Quiz', 2),
-                      _buildTextTab('About Us', 3),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          );
-        }
-
-        // Wide Layout (>= 800px):
-        // Single Row inside padded container (horizontal padding 24, vertical 12)
-        // Left: Logo + Constropedia
-        // Center: Expanded/Flexible Row of 4 tab labels (Home, Categories, Quiz, About Us)
-        // Right: Get Started + Actions
-        return Container(
-          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-          color: Colors.transparent,
-          child: Row(
-            children: [
-              // Left: Logo (32x32 circle) + SizedBox(width: 10) + Text("Constropedia")
-              _buildBrandLogo(),
-
-              // Center: Expanded/Flexible so it can NEVER overlap left or right groups
-              Expanded(
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    _buildTextTab('Home', 0),
-                    _buildTextTab('Categories', 1),
-                    _buildTextTab('Quiz', 2),
-                    _buildTextTab('About Us', 3),
-                  ],
-                ),
-              ),
-
-              // Right: dark pill "Get Started →" + small icons with 8px spacing
-              _buildGetStartedButton(),
-              const SizedBox(width: 8),
-              _buildTopActionIcons(),
-            ],
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _buildBrandLogo() {
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Container(
-          width: 32,
-          height: 32,
-          decoration: BoxDecoration(
-            color: const Color(0xFFD97706),
-            shape: BoxShape.circle,
-            boxShadow: [
-              BoxShadow(
-                color: Colors.black.withValues(alpha: 0.35),
-                blurRadius: 6,
-                offset: const Offset(0, 2),
-              ),
-            ],
-          ),
-          child: const Icon(
-            Icons.construction_rounded,
-            size: 18,
-            color: Colors.white,
-          ),
-        ),
-        const SizedBox(width: 10),
-        const Text(
-          'Constropedia',
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 18.5,
-            fontWeight: FontWeight.w800,
-            letterSpacing: -0.3,
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildTextTab(String title, int index) {
-    final isActive = _selectedTabIndex == index;
-
-    return InkWell(
-      onTap: () {
-        setState(() {
-          _selectedTabIndex = index;
-        });
-      },
-      borderRadius: BorderRadius.circular(6),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(
-              title,
-              style: TextStyle(
-                color: isActive ? Colors.white : Colors.white70,
-                fontSize: 14.5,
-                fontWeight: isActive ? FontWeight.w700 : FontWeight.w500,
-                letterSpacing: 0.2,
-              ),
-            ),
-            const SizedBox(height: 4),
-            AnimatedContainer(
-              duration: const Duration(milliseconds: 200),
-              height: 2,
-              width: isActive ? 28 : 0,
-              decoration: BoxDecoration(
-                color: const Color(0xFFE6A65D),
-                borderRadius: BorderRadius.circular(2),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _buildGetStartedButton() {
-    return ElevatedButton(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: const Color(0xFF1E1D1C),
-        foregroundColor: Colors.white,
-        elevation: 0,
-        minimumSize: Size.zero,
-        side: BorderSide(
-          color: Colors.white.withValues(alpha: 0.20),
-          width: 0.8,
-        ),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(24),
-        ),
-      ),
-      onPressed: () {
-        setState(() {
-          _selectedTabIndex = 1; // Navigates to Categories
-        });
-      },
-      child: const Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text(
-            'Get Started',
-            style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
-          ),
-          SizedBox(width: 5),
-          Icon(Icons.arrow_forward_rounded, size: 14),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildTopActionIcons() {
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        IconButton(
-          icon: const Icon(Icons.search_rounded, color: Colors.white, size: 21),
-          tooltip: 'Search Terms',
-          padding: EdgeInsets.zero,
-          constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
-          onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(builder: (_) => const SearchPage()),
-            );
-          },
-        ),
-        const SizedBox(width: 8),
-        IconButton(
-          icon: const Icon(
-            Icons.bookmark_outline_rounded,
-            color: Colors.white,
-            size: 21,
-          ),
-          tooltip: 'Bookmarks',
-          padding: EdgeInsets.zero,
-          constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
-          onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(builder: (_) => const BookmarksPage()),
-            );
-          },
-        ),
-        const SizedBox(width: 8),
-        IconButton(
-          icon: const Icon(
-            Icons.logout_rounded,
-            color: Colors.white70,
-            size: 20,
-          ),
-          tooltip: 'Log out',
-          padding: EdgeInsets.zero,
-          constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
-          onPressed: _logout,
-        ),
-      ],
-    );
-  }
-
-  // ===========================================================================
-  // TAB 1: HOME SCREEN (ONE CONTINUOUS SCREEN OVER THE WALLPAPER)
-  // ===========================================================================
-  Widget _buildHomeTabContent() {
-    return SingleChildScrollView(
-      physics: const BouncingScrollPhysics(),
-      padding: const EdgeInsets.fromLTRB(24, 20, 24, 40),
-      child: Align(
-        alignment: Alignment.centerLeft,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 600),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              // 1. Pill tag: "Build Your Knowledge"
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.16),
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(
-                    color: Colors.white.withValues(alpha: 0.25),
-                    width: 0.8,
-                  ),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Container(
-                      width: 6,
-                      height: 6,
-                      decoration: const BoxDecoration(
-                        color: Color(0xFFE6A65D),
-                        shape: BoxShape.circle,
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    const Text(
-                      'Build Your Knowledge',
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 12,
-                        fontWeight: FontWeight.w600,
-                        letterSpacing: 0.2,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 18),
-
-              // 2. Headline in 3 lines: "Construction" / "Knowledge" (amber) / "Made Simple"
-              RichText(
-                text: const TextSpan(
-                  style: TextStyle(
-                    fontFamily: 'Roboto',
-                    fontSize: 42,
-                    fontWeight: FontWeight.w900,
-                    height: 1.12,
-                    letterSpacing: -0.8,
-                    color: Colors.white,
-                  ),
-                  children: [
-                    TextSpan(text: 'Construction\n'),
-                    TextSpan(
-                      text: 'Knowledge\n',
-                      style: TextStyle(color: Color(0xFFE6A65D)),
-                    ),
-                    TextSpan(text: 'Made Simple'),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 16),
-
-              // 3. Subtitle
-              ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 480),
-                child: Text(
-                  'A reliable reference for construction terminology, material specifications and standard practices, with quizzes to test yourself.',
-                  style: TextStyle(
-                    color: Colors.white.withValues(alpha: 0.85),
-                    fontSize: 14,
-                    height: 1.5,
-                    fontWeight: FontWeight.w400,
-                  ),
-                ),
-              ),
-              const SizedBox(height: 24),
-
-              // 4. Buttons side by side, NOT full width, 48dp high, pill-shaped
-              Wrap(
-                spacing: 12,
-                runSpacing: 12,
-                children: [
-                  SizedBox(
-                    height: 48,
-                    child: ElevatedButton(
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: const Color(0xFF1E1D1C),
-                        foregroundColor: Colors.white,
-                        elevation: 0,
-                        minimumSize: Size.zero,
-                        side: BorderSide(
-                          color: Colors.white.withValues(alpha: 0.24),
-                          width: 0.8,
-                        ),
-                        padding: const EdgeInsets.symmetric(horizontal: 22),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(30),
-                        ),
-                      ),
-                      onPressed: () {
-                        setState(() {
-                          _selectedTabIndex = 1; // Categories
-                        });
+                    HomeHeroSection(
+                      u: u,
+                      isPhone: isPhone,
+                      scrollController: _scrollController,
+                      selectedTabIndex: _selectedTabIndex,
+                      onSelectTab: (idx) => setState(() => _selectedTabIndex = idx),
+                      onSearch: () => _openSearch(),
+                      onBookmarks: _openBookmarks,
+                      onQuizHistory: _openQuizHistory,
+                      onLogout: _logout,
+                      onGetStarted: () => setState(() => _selectedTabIndex = 1),
+                      displayName: _displayName,
+                      totalArticlesCount: _totalArticlesCount,
+                      loadingArticlesCount: _loadingArticlesCount,
+                      articlesCountError: _articlesCountError,
+                      onRetryArticlesCount: _loadTotalArticlesCount,
+                      quizQuestionsTotal: _quizQuestionsTotal,
+                      categories: _categories,
+                      onOpenCategory: _openCategory,
+                      onSearchTopic: (topic) => _openSearch(topic),
+                      termOfTheDay: _termOfTheDay,
+                      loadingTerm: _loadingTerm,
+                      termError: _termError,
+                      isTermBookmarked: _termOfTheDay != null &&
+                          _bookmarkedTitles.contains(_termOfTheDay!.title),
+                      onRefreshTerm: _loadTermOfTheDay,
+                      onToggleTermBookmark: () {
+                        if (_termOfTheDay != null) {
+                          _toggleTermBookmark(_termOfTheDay!);
+                        }
                       },
-                      child: const Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Text(
-                            'Explore Categories',
-                            style: TextStyle(
-                              fontSize: 14,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                          SizedBox(width: 6),
-                          Icon(Icons.arrow_forward_rounded, size: 16),
-                        ],
-                      ),
+                      onOpenArticle: _openArticle,
                     ),
-                  ),
-                  SizedBox(
-                    height: 48,
-                    child: OutlinedButton.icon(
-                      style: OutlinedButton.styleFrom(
-                        foregroundColor: Colors.white,
-                        minimumSize: Size.zero,
-                        side: BorderSide(
-                          color: Colors.white.withValues(alpha: 0.35),
-                          width: 1,
-                        ),
-                        padding: const EdgeInsets.symmetric(horizontal: 18),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(30),
-                        ),
-                      ),
-                      onPressed: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (_) => const SearchPage()),
-                        );
-                      },
-                      icon: const Icon(Icons.search_rounded, size: 16),
-                      label: const Text(
-                        'Search Terms',
-                        style: TextStyle(
-                          fontSize: 13.5,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
+                    HomeStatementSection(
+                      u: u,
+                      isPhone: isPhone,
+                      scrollController: _scrollController,
+                      statementKey: _statementKey,
+                      onScrollToStatement: _scrollToStatement,
                     ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 28),
-
-              // 5. Frosted-glass stats strip at the bottom of the first section
-              GlassCard(
-                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-                child: Row(
-                  children: [
-                    Expanded(
-                      child: _buildGlassStat(
-                        icon: Icons.menu_book_rounded,
-                        value: '100+',
-                        label: 'Curated Entries',
-                      ),
-                    ),
-                    Container(
-                      height: 32,
-                      width: 0.8,
-                      color: Colors.white.withValues(alpha: 0.18),
-                    ),
-                    Expanded(
-                      child: _buildGlassStat(
-                        icon: Icons.category_rounded,
-                        value: '5',
-                        label: 'Categories',
-                      ),
-                    ),
-                    Container(
-                      height: 32,
-                      width: 0.8,
-                      color: Colors.white.withValues(alpha: 0.18),
-                    ),
-                    Expanded(
-                      child: _buildGlassStat(
-                        icon: Icons.quiz_rounded,
-                        value: '10',
-                        label: 'Questions/Quiz',
-                      ),
+                    HomeExplorePanel(
+                      u: u,
+                      isPhone: isPhone,
+                      scrollController: _scrollController,
+                      mixtureCount: _mixtureCount,
+                      loadingMixtureCount: _loadingMixtureCount,
+                      mixtureCountError: _mixtureCountError,
+                      onRetryMixtureCount: _loadMixtureCount,
+                      bestQuizPercentage: _bestQuizPercentage,
+                      quizAttemptsCount: _quizAttemptsCount,
+                      loadingQuizHistory: _loadingQuizHistory,
+                      quizHistoryError: _quizHistoryError,
+                      onOpenMixtureData: _openMixtureData,
+                      onOpenQuizCard: _quizAttemptsCount > 0
+                          ? _openQuizHistory
+                          : _openQuizPage,
+                      onOpenStructural: () => _openCategory('Structural'),
                     ),
                   ],
-                ),
-              ),
-              const SizedBox(height: 32),
-
-              // 6. "Term of the Day" Glass Card (On the same wallpaper)
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  const Row(
-                    children: [
-                      Icon(
-                        Icons.wb_sunny_outlined,
-                        size: 20,
-                        color: Color(0xFFE6A65D),
-                      ),
-                      SizedBox(width: 8),
-                      Text(
-                        'Term of the Day',
-                        style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.w800,
-                          color: Colors.white,
-                          letterSpacing: -0.3,
-                        ),
-                      ),
-                    ],
-                  ),
-                  IconButton(
-                    tooltip: 'Refresh term',
-                    icon: const Icon(
-                      Icons.refresh_rounded,
-                      size: 20,
-                      color: Colors.white70,
-                    ),
-                    onPressed: _loadTermOfTheDay,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 8),
-              _buildTermOfTheDayGlassCard(),
-              const SizedBox(height: 28),
-
-              // 7. "Browse by Category" Chips (On the same wallpaper)
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  const Text(
-                    'Browse by Category',
-                    style: TextStyle(
-                      fontSize: 18,
-                      fontWeight: FontWeight.w800,
-                      color: Colors.white,
-                      letterSpacing: -0.3,
-                    ),
-                  ),
-                  TextButton(
-                    onPressed: () {
-                      setState(() {
-                        _selectedTabIndex = 1; // Categories
-                      });
-                    },
-                    child: const Text(
-                      'See all →',
-                      style: TextStyle(
-                        color: Color(0xFFE6A65D),
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 8),
-              _buildBrowseCategoryGlassChips(),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget _buildGlassStat({
-    required IconData icon,
-    required String value,
-    required String label,
-  }) {
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Icon(icon, size: 17, color: const Color(0xFFFDE68A)),
-        const SizedBox(height: 4),
-        Text(
-          value,
-          style: const TextStyle(
-            color: Colors.white,
-            fontSize: 16,
-            fontWeight: FontWeight.w800,
-          ),
-        ),
-        const SizedBox(height: 1),
-        Text(
-          label,
-          textAlign: TextAlign.center,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: TextStyle(
-            color: Colors.white.withValues(alpha: 0.75),
-            fontSize: 10.5,
-            fontWeight: FontWeight.w500,
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildTermOfTheDayGlassCard() {
-    if (_loadingTerm) {
-      return const GlassCard(
-        child: SizedBox(
-          height: 90,
-          child: Center(
-            child: CircularProgressIndicator(
-              strokeWidth: 2.2,
-              color: Color(0xFFE6A65D),
-            ),
-          ),
-        ),
-      );
-    }
-
-    if (_termError != null) {
-      return GlassCard(
-        child: Text(
-          'Error loading term: $_termError',
-          style: const TextStyle(fontSize: 12.5, color: Colors.white70),
-        ),
-      );
-    }
-
-    final article = _termOfTheDay;
-    if (article == null) {
-      return const SizedBox.shrink();
-    }
-
-    final isSaved = _bookmarkedTitles.contains(article.title);
-
-    return GlassCard(
-      onTap: () {
-        Navigator.push(
-          context,
-          MaterialPageRoute(builder: (_) => ArticlePage(article: article)),
-        );
-      },
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              CategoryChip(label: article.category),
-              IconButton(
-                icon: Icon(
-                  isSaved
-                      ? Icons.bookmark_rounded
-                      : Icons.bookmark_border_rounded,
-                  color: isSaved ? const Color(0xFFE6A65D) : Colors.white60,
-                  size: 22,
-                ),
-                onPressed: () => _toggleTermBookmark(article),
-              ),
-            ],
-          ),
-          const SizedBox(height: 4),
-          Text(
-            article.title,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(
-              fontSize: 17.5,
-              fontWeight: FontWeight.w800,
-              color: Colors.white,
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            article.description.isNotEmpty
-                ? article.description
-                : 'Definition and engineering reference in Constropedia.',
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              fontSize: 12.5,
-              height: 1.45,
-              color: Colors.white.withValues(alpha: 0.82),
-            ),
-          ),
-          const SizedBox(height: 10),
-          const Row(
-            children: [
-              Text(
-                'Read more',
-                style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w700,
-                  color: Color(0xFFE6A65D),
-                ),
-              ),
-              SizedBox(width: 4),
-              Icon(
-                Icons.arrow_forward_rounded,
-                size: 14,
-                color: Color(0xFFE6A65D),
-              ),
-            ],
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildBrowseCategoryGlassChips() {
-    return SizedBox(
-      height: 42,
-      child: ListView.separated(
-        scrollDirection: Axis.horizontal,
-        itemCount: _categories.length,
-        separatorBuilder: (_, _) => const SizedBox(width: 8),
-        itemBuilder: (context, index) {
-          final cat = _categories[index];
-          final count = _categoryCounts[cat];
-
-          return GlassCard(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-            borderRadius: 22,
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (_) => CategoryPage(categoryName: cat),
                 ),
               );
-            },
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(
-                  iconForCategory(cat),
-                  size: 15,
-                  color: const Color(0xFFE6A65D),
-                ),
-                const SizedBox(width: 7),
-                Text(
-                  count != null ? '$cat ($count)' : cat,
-                  style: const TextStyle(
-                    fontSize: 12.5,
-                    fontWeight: FontWeight.w600,
-                    color: Colors.white,
-                  ),
-                ),
-              ],
-            ),
-          );
-        },
-      ),
-    );
-  }
+            }
 
-  // ===========================================================================
-  // TAB 2: CATEGORIES (ON THE SAME WALLPAPER WITH COMPACT GLASS CARDS)
-  // ===========================================================================
-  Widget _buildCategoriesTabContent() {
-    return ListView(
-      physics: const BouncingScrollPhysics(),
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-      children: [
-        const Text(
-          'Knowledge Categories',
-          style: TextStyle(
-            fontSize: 22,
-            fontWeight: FontWeight.w800,
-            color: Colors.white,
-            letterSpacing: -0.4,
-          ),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          'Select any category to browse terms, specifications and codes.',
-          style: TextStyle(
-            fontSize: 13,
-            color: Colors.white.withValues(alpha: 0.75),
-          ),
-        ),
-        const SizedBox(height: 14),
-        GridView.builder(
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          itemCount: _categories.length,
-          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 2,
-            crossAxisSpacing: 10,
-            mainAxisSpacing: 10,
-            childAspectRatio: 1.45,
-          ),
-          itemBuilder: (context, index) {
-            final cat = _categories[index];
-            final count = _categoryCounts[cat];
-            return CategoryCard(
-              title: cat,
-              icon: iconForCategory(cat),
-              entryCount: count,
+            return HomeSecondaryTabScaffold(
+              u: u,
+              isPhone: isPhone,
+              selectedTabIndex: _selectedTabIndex,
+              onSelectTab: (idx) => setState(() => _selectedTabIndex = idx),
+              onSearch: () => _openSearch(),
+              onBookmarks: _openBookmarks,
+              onLogout: _logout,
+              onGetStarted: () => setState(() => _selectedTabIndex = 1),
+              child: switch (_selectedTabIndex) {
+                1 => HomeCategoriesTab(
+                    u: u,
+                    isPhone: isPhone,
+                    categories: _categories,
+                    categoryCounts: _categoryCounts,
+                    loadingCounts: _loadingCategoryCounts,
+                    countsError: _categoryCountsError,
+                    onRetryCounts: _loadCategoryCounts,
+                    onOpenCategory: _openCategory,
+                  ),
+                2 => HomeQuizTab(
+                    u: u,
+                    isPhone: isPhone,
+                    categories: _categories,
+                    onStartQuiz: _openQuizPage,
+                    onOpenHistory: _openQuizHistory,
+                  ),
+                _ => HomeAboutTab(u: u, isPhone: isPhone),
+              },
             );
           },
-        ),
-      ],
-    );
-  }
-
-  // ===========================================================================
-  // TAB 3: QUIZ TAB (ON THE SAME WALLPAPER WITH GLASS CARDS)
-  // ===========================================================================
-  Widget _buildQuizTabContent() {
-    return ListView(
-      physics: const BouncingScrollPhysics(),
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-      children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  const Text(
-                    'Construction Quizzes',
-                    style: TextStyle(
-                      fontSize: 22,
-                      fontWeight: FontWeight.w800,
-                      color: Colors.white,
-                      letterSpacing: -0.4,
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    '10 questions per category to test your knowledge.',
-                    style: TextStyle(
-                      fontSize: 13,
-                      color: Colors.white.withValues(alpha: 0.75),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            OutlinedButton.icon(
-              style: OutlinedButton.styleFrom(
-                foregroundColor: Colors.white,
-                minimumSize: Size.zero,
-                side: BorderSide(
-                  color: Colors.white.withValues(alpha: 0.35),
-                  width: 0.8,
-                ),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(20),
-                ),
-                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-              ),
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (_) => const QuizHistoryPage()),
-                );
-              },
-              icon: const Icon(Icons.history_rounded, size: 16),
-              label: const Text('History'),
-            ),
-          ],
-        ),
-        const SizedBox(height: 16),
-        ..._categories.map((cat) {
-          return GlassCard(
-            margin: const EdgeInsets.only(bottom: 10),
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-            child: Row(
-              children: [
-                Container(
-                  width: 42,
-                  height: 42,
-                  decoration: BoxDecoration(
-                    color: const Color(0xFFD97706).withValues(alpha: 0.25),
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(
-                      color: const Color(0xFFD97706).withValues(alpha: 0.4),
-                      width: 0.8,
-                    ),
-                  ),
-                  child: Icon(
-                    iconForCategory(cat),
-                    color: const Color(0xFFFDE68A),
-                    size: 22,
-                  ),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        cat,
-                        style: const TextStyle(
-                          fontSize: 15.5,
-                          fontWeight: FontWeight.w700,
-                          color: Colors.white,
-                        ),
-                      ),
-                      const SizedBox(height: 2),
-                      Text(
-                        '10 Questions · Scored & Saved',
-                        style: TextStyle(
-                          fontSize: 11.5,
-                          color: Colors.white.withValues(alpha: 0.7),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: const Color(0xFFE6A65D),
-                    foregroundColor: const Color(0xFF1E1D1C),
-                    elevation: 0,
-                    minimumSize: Size.zero,
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 16,
-                      vertical: 8,
-                    ),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(20),
-                    ),
-                  ),
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (_) => const QuizPage()),
-                    );
-                  },
-                  child: const Text(
-                    'Start',
-                    style: TextStyle(
-                      fontSize: 12.5,
-                      fontWeight: FontWeight.w800,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          );
-        }),
-      ],
-    );
-  }
-
-  // ===========================================================================
-  // TAB 4: ABOUT US TAB (ON THE SAME WALLPAPER WITH GLASS CARDS)
-  // ===========================================================================
-  Widget _buildAboutUsTabContent() {
-    return ListView(
-      physics: const BouncingScrollPhysics(),
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 36),
-      children: [
-        GlassCard(
-          padding: const EdgeInsets.all(20),
-          child: Column(
-            children: [
-              Container(
-                width: 52,
-                height: 52,
-                decoration: const BoxDecoration(
-                  color: Color(0xFFD97706),
-                  shape: BoxShape.circle,
-                ),
-                child: const Icon(
-                  Icons.construction_rounded,
-                  size: 28,
-                  color: Colors.white,
-                ),
-              ),
-              const SizedBox(height: 12),
-              const Text(
-                'Constropedia',
-                style: TextStyle(
-                  fontSize: 21,
-                  fontWeight: FontWeight.w800,
-                  color: Colors.white,
-                ),
-              ),
-              const SizedBox(height: 2),
-              const Text(
-                'Construction Knowledge & Learning App',
-                style: TextStyle(
-                  fontSize: 12.5,
-                  fontWeight: FontWeight.w600,
-                  color: Color(0xFFE6A65D),
-                ),
-              ),
-              const SizedBox(height: 10),
-              Text(
-                'Constropedia is a curated construction knowledge platform tailored for junior engineers, diploma students, and site supervisors. It provides quick access to standardized terminology, material specifications, and field practices across five core civil engineering disciplines.',
-                textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: 12.5,
-                  height: 1.45,
-                  color: Colors.white.withValues(alpha: 0.85),
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 16),
-        const Text(
-          'Contact Us',
-          style: TextStyle(
-            fontSize: 16.5,
-            fontWeight: FontWeight.w800,
-            color: Colors.white,
-          ),
-        ),
-        const SizedBox(height: 8),
-        GlassCard(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-          child: Column(
-            children: [
-              _buildContactItem(
-                icon: Icons.phone_outlined,
-                label: 'Phone',
-                value: '+91 88 0678 0101',
-                onTap: () {
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(
-                      content: Text('Dialing: +91 88 0678 0101'),
-                      behavior: SnackBarBehavior.floating,
-                    ),
-                  );
-                },
-              ),
-              Divider(color: Colors.white.withValues(alpha: 0.12), height: 16),
-              _buildContactItem(
-                icon: Icons.email_outlined,
-                label: 'Email',
-                value: 'contact@binaryandbricks.com',
-                onTap: () {
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(
-                      content: Text(
-                        'Opening email: contact@binaryandbricks.com',
-                      ),
-                      behavior: SnackBarBehavior.floating,
-                    ),
-                  );
-                },
-              ),
-              Divider(color: Colors.white.withValues(alpha: 0.12), height: 16),
-              _buildContactItem(
-                icon: Icons.location_on_outlined,
-                label: 'Office',
-                value: 'Binary & Bricks Pvt Ltd, Pune, Maharashtra, India',
-                onTap: null,
-              ),
-              Divider(color: Colors.white.withValues(alpha: 0.12), height: 16),
-              _buildContactItem(
-                icon: Icons.schedule_rounded,
-                label: 'Hours',
-                value: 'Mon - Sat · 10:00 - 19:00 IST',
-                onTap: null,
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildContactItem({
-    required IconData icon,
-    required String label,
-    required String value,
-    required VoidCallback? onTap,
-  }) {
-    return InkWell(
-      onTap: onTap,
-      borderRadius: BorderRadius.circular(6),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: 4),
-        child: Row(
-          children: [
-            Icon(icon, color: const Color(0xFFFDE68A), size: 18),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    label,
-                    style: TextStyle(
-                      fontSize: 10.5,
-                      fontWeight: FontWeight.w500,
-                      color: Colors.white.withValues(alpha: 0.6),
-                    ),
-                  ),
-                  Text(
-                    value,
-                    style: TextStyle(
-                      fontSize: 12.5,
-                      fontWeight: FontWeight.w600,
-                      color: onTap != null
-                          ? const Color(0xFFE6A65D)
-                          : Colors.white,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            if (onTap != null)
-              Icon(
-                Icons.arrow_forward_ios_rounded,
-                size: 13,
-                color: Colors.white.withValues(alpha: 0.5),
-              ),
-          ],
         ),
       ),
     );

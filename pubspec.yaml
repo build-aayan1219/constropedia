@@ -67,6 +67,14 @@ flutter:
     - assets/
     - assets/images/
 
+  fonts:
+    - family: InterTight
+      fonts:
+        - asset: assets/fonts/InterTight-Variable.ttf
+    - family: Archivo
+      fonts:
+        - asset: assets/fonts/Archivo-Variable.ttf
+
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 
