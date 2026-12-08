@@ -5,6 +5,7 @@ import '../models/mixture_record.dart';
 import '../services/firestore_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/app_ui.dart';
+import 'component_detail_page.dart';
 
 class CementMixtureDataPage extends StatefulWidget {
   final String articleId;
@@ -26,6 +27,14 @@ class _CementMixtureDataPageState extends State<CementMixtureDataPage> {
   String? _errorMessage;
 
   String _sortBy = 'default'; // 'default', 'strength_desc', 'age_desc'
+  String _searchQuery = '';
+  final TextEditingController _searchController = TextEditingController();
+
+  @override
+  void dispose() {
+    _searchController.dispose();
+    super.dispose();
+  }
 
   @override
   void initState() {
@@ -205,41 +214,92 @@ class _CementMixtureDataPageState extends State<CementMixtureDataPage> {
       );
     }
 
-    return ListView.builder(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
-      itemCount: _records.length + 1,
-      itemBuilder: (context, index) {
-        if (index < _records.length) {
-          final record = _records[index];
-          return _buildRecordCard(record);
-        }
+    final filtered = _searchQuery.isEmpty
+        ? _records
+        : _records.where((r) {
+            final q = _searchQuery.toLowerCase();
+            return r.id.toLowerCase().contains(q) ||
+                '${r.age}'.contains(q) ||
+                r.compressiveStrength.toStringAsFixed(1).contains(q);
+          }).toList();
 
-        // Footer / Load More item
-        if (_hasMore) {
-          return Padding(
-            padding: const EdgeInsets.symmetric(vertical: 16),
-            child: Center(
-              child: _isLoadingMore
-                  ? const CircularProgressIndicator()
-                  : ElevatedButton.icon(
-                      onPressed: _loadMoreRecords,
-                      icon: const Icon(Icons.expand_more_rounded),
-                      label: const Text('Load more records'),
-                    ),
-            ),
-          );
-        }
-
-        return Padding(
-          padding: const EdgeInsets.symmetric(vertical: 20),
-          child: Center(
-            child: Text(
-              'Showing all ${_records.length} records loaded',
-              style: Theme.of(context).textTheme.bodyMedium,
+    return Column(
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+          child: TextField(
+            controller: _searchController,
+            onChanged: (val) => setState(() => _searchQuery = val.trim()),
+            decoration: InputDecoration(
+              hintText: 'Filter by record ID, age (days), or MPa...',
+              prefixIcon: const Icon(Icons.search_rounded),
+              suffixIcon: _searchQuery.isNotEmpty
+                  ? IconButton(
+                      icon: const Icon(Icons.clear_rounded),
+                      onPressed: () {
+                        _searchController.clear();
+                        setState(() => _searchQuery = '');
+                      },
+                    )
+                  : null,
             ),
           ),
-        );
-      },
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text(
+                '${filtered.length} of ${_records.length} loaded',
+                style: Theme.of(context).textTheme.labelSmall,
+              ),
+              Text(
+                'Lab Experimental Dataset',
+                style: Theme.of(context).textTheme.labelSmall,
+              ),
+            ],
+          ),
+        ),
+        Expanded(
+          child: ListView.builder(
+            padding: const EdgeInsets.fromLTRB(16, 6, 16, 24),
+            itemCount: filtered.length + 1,
+            itemBuilder: (context, index) {
+              if (index < filtered.length) {
+                final record = filtered[index];
+                return _buildRecordCard(record);
+              }
+
+              // Footer / Load More item
+              if (_hasMore) {
+                return Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 16),
+                  child: Center(
+                    child: _isLoadingMore
+                        ? const CircularProgressIndicator()
+                        : ElevatedButton.icon(
+                            onPressed: _loadMoreRecords,
+                            icon: const Icon(Icons.expand_more_rounded),
+                            label: const Text('Load more records'),
+                          ),
+                  ),
+                );
+              }
+
+              return Padding(
+                padding: const EdgeInsets.symmetric(vertical: 20),
+                child: Center(
+                  child: Text(
+                    'Showing all ${_records.length} records loaded',
+                    style: Theme.of(context).textTheme.bodyMedium,
+                  ),
+                ),
+              );
+            },
+          ),
+        ),
+      ],
     );
   }
 
@@ -302,25 +362,46 @@ class _CementMixtureDataPageState extends State<CementMixtureDataPage> {
                     const Divider(),
                     const SizedBox(height: 6),
                     ...record.components.map(
-                      (comp) => Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 5),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                          children: [
-                            Expanded(
-                              child: Text(
-                                comp.name,
-                                style: Theme.of(context).textTheme.bodyMedium,
-                              ),
+                      (comp) => InkWell(
+                        borderRadius: BorderRadius.circular(8),
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) =>
+                                  ComponentDetailPage(component: comp),
                             ),
-                            Text(
-                              '${comp.value} ${comp.unit}',
-                              style: const TextStyle(
-                                fontSize: 13,
-                                fontWeight: FontWeight.w700,
+                          );
+                        },
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(
+                            vertical: 7,
+                            horizontal: 4,
+                          ),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  comp.name,
+                                  style: Theme.of(context).textTheme.bodyMedium,
+                                ),
                               ),
-                            ),
-                          ],
+                              Text(
+                                '${comp.value} ${comp.unit}',
+                                style: const TextStyle(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                              const SizedBox(width: 6),
+                              const Icon(
+                                Icons.chevron_right_rounded,
+                                size: 16,
+                                color: AppColors.muted,
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ),
