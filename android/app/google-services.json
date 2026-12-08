@@ -12,7 +12,20 @@
           "package_name": "com.example.constropedia"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "469227179625-9mp38h69i539lumcc1uu1vqh7s0pgned.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.constropedia",
+            "certificate_hash": "994823792e4a41b124507e84baefd1fdb9d0a5e5"
+          }
+        },
+        {
+          "client_id": "469227179625-96jj92rmv8183ibbtlqfgj3dcha051ej.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyCcZtBH7S_ImS4-c-aE_TN2ncovBPqSyNI"
@@ -20,7 +33,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "469227179625-96jj92rmv8183ibbtlqfgj3dcha051ej.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "469227179625-n5kuastgop2i47nqot7tgb99jk8jr6hu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.constropedia"
+              }
+            }
+          ]
         }
       }
     }

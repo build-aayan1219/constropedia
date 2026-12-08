@@ -480,24 +480,28 @@ class _HomeHeroSectionState extends State<HomeHeroSection>
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            buildMaskedLine('BUILD', 0),
-            SizedBox(width: 8 * u),
-            Padding(
-              padding: EdgeInsets.only(top: 6 * u),
-              child: Text(
-                "('26)",
-                style: HomeTokens.interTight(
-                  size: HomeTokens.fs(13, u),
-                  weight: 500,
-                  color: HomeTokens.heroInk.withValues(alpha: 0.75),
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              buildMaskedLine('BUILD', 0),
+              SizedBox(width: 8 * u),
+              Padding(
+                padding: EdgeInsets.only(top: 6 * u),
+                child: Text(
+                  "('26)",
+                  style: HomeTokens.interTight(
+                    size: HomeTokens.fs(13, u),
+                    weight: 500,
+                    color: HomeTokens.heroInk.withValues(alpha: 0.75),
+                  ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
         buildMaskedLine('SMART', 1),
       ],
@@ -574,46 +578,53 @@ class _HomeHeroSectionState extends State<HomeHeroSection>
         color: HomeTokens.heroInk,
         borderRadius: BorderRadius.circular(8 * u),
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          // Top: Firestore real article count
-          _buildEntriesCountBlock(u),
+      child: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            // Top: Firestore real article count
+            _buildEntriesCountBlock(u),
+            SizedBox(height: 8 * u),
 
-          // Middle: 5 categories as tiny icon + name marks
-          Wrap(
-            spacing: 6 * u,
-            runSpacing: 4 * u,
-            children: widget.categories.map((cat) {
-              return InkWell(
-                onTap: () => widget.onOpenCategory(cat),
-                borderRadius: BorderRadius.circular(4),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 2),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(
-                        iconForCategory(cat),
-                        size: 11,
-                        color: HomeTokens.lightText.withValues(alpha: 0.78),
-                      ),
-                      const SizedBox(width: 3),
-                      Text(
-                        cat,
-                        style: HomeTokens.interTight(
+            // Middle: 5 categories as tiny icon + name marks
+            Wrap(
+              spacing: 6 * u,
+              runSpacing: 4 * u,
+              children: widget.categories.map((cat) {
+                return InkWell(
+                  onTap: () => widget.onOpenCategory(cat),
+                  borderRadius: BorderRadius.circular(4),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 2),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(
+                          iconForCategory(cat),
                           size: 11,
-                          weight: 500,
-                          color: HomeTokens.lightText.withValues(alpha: 0.85),
+                          color: HomeTokens.lightText.withValues(alpha: 0.78),
                         ),
-                      ),
-                    ],
+                        const SizedBox(width: 3),
+                        Flexible(
+                          child: Text(
+                            cat,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: HomeTokens.interTight(
+                              size: 11,
+                              weight: 500,
+                              color: HomeTokens.lightText.withValues(alpha: 0.85),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
-                ),
-              );
-            }).toList(),
-          ),
+                );
+              }).toList(),
+            ),
+            SizedBox(height: 8 * u),
 
           // Bottom: white "Search terms ↗" bar
           HomeHoverButton(
@@ -645,7 +656,8 @@ class _HomeHeroSectionState extends State<HomeHeroSection>
               ],
             ),
           ),
-        ],
+          ],
+        ),
       ),
     );
 
@@ -681,12 +693,13 @@ class _HomeHeroSectionState extends State<HomeHeroSection>
               ),
               Padding(
                 padding: EdgeInsets.all(12 * u),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
+                child: SingleChildScrollView(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Container(
                           height: 1,
@@ -713,9 +726,10 @@ class _HomeHeroSectionState extends State<HomeHeroSection>
                           weight: 640,
                           color: HomeTokens.lightText,
                         ),
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
             ],
@@ -1304,10 +1318,11 @@ class _TermOfTheDayCardViewState extends State<_TermOfTheDayCardView>
                     ),
                     Padding(
                       padding: EdgeInsets.all(14 * u),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
+                      child: SingleChildScrollView(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
                           Row(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -1440,8 +1455,9 @@ class _TermOfTheDayCardViewState extends State<_TermOfTheDayCardView>
                         ],
                       ),
                     ),
-                  ],
-                ),
+                  ),
+                ],
+              ),
               ),
             ],
           ),
