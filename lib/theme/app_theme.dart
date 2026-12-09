@@ -2,22 +2,23 @@ import 'package:flutter/material.dart';
 
 /// Shared construction-education palette and Material theme.
 class AppColors {
-  static const Color orange = Color(0xFFD96A1C);
-  static const Color orangeDark = Color(0xFFB45309);
-  static const Color orangeSoft = Color(0xFFF3E4D4);
-  static const Color orangeMuted = Color(0xFFE8D2B8);
+  // Warm off-white, charcoal & construction amber/gold palette (from reference)
+  static const Color orange = Color(0xFFD9A326);
+  static const Color orangeDark = Color(0xFFB38012);
+  static const Color orangeSoft = Color(0xFFFBF3DC);
+  static const Color orangeMuted = Color(0xFFEDD99E);
   
   // Warm premium palette inspired by reference design
-  static const Color gold = Color(0xFFE6A65D);
-  static const Color goldLight = Color(0xFFFDE68A);
-  static const Color goldDark = Color(0xFFB45309);
+  static const Color gold = Color(0xFFE2B447);
+  static const Color goldLight = Color(0xFFFBF3DC);
+  static const Color goldDark = Color(0xFFB38012);
   
-  static const Color background = Color(0xFFF6F3EF);
+  static const Color background = Color(0xFFF7F5F2);
   static const Color darkBackground = Color(0xFF161514);
   static const Color surface = Color(0xFFFFFFFF);
-  static const Color charcoal = Color(0xFF2B2926);
+  static const Color charcoal = Color(0xFF171717);
   static const Color charcoalDark = Color(0xFF1A1918);
-  static const Color muted = Color(0xFF6B6560);
+  static const Color muted = Color(0xFF6E6A63);
   static const Color border = Color(0xFFE4DED6);
   static const Color success = Color(0xFF3D6B4F);
   static const Color danger = Color(0xFFB42318);

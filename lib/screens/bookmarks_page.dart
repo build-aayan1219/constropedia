@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/article.dart';
 import '../services/firestore_service.dart';
-import '../widgets/app_background.dart';
+import '../theme/app_theme.dart';
 import '../widgets/app_ui.dart';
 import 'article_page.dart';
 
@@ -69,16 +69,11 @@ class _BookmarksPageState extends State<BookmarksPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF161514),
-      extendBodyBehindAppBar: true,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
         title: const Text('Bookmarks'),
-        backgroundColor: Colors.black.withValues(alpha: 0.35),
-        elevation: 0,
-        surfaceTintColor: Colors.transparent,
-        foregroundColor: Colors.white,
       ),
-      body: AppBackground(
+      body: SafeArea(
         child: StreamBuilder<List<Map<String, dynamic>>>(
           key: ValueKey(_streamGeneration),
           stream: _firestoreService.getBookmarks(),
