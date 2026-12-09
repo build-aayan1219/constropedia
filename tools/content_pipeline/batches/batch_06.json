@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fin_bathroom_waterproofing",
+    "title": "Wet-Area and Sunken Slab Waterproofing",
+    "category": "Finishing",
+    "description": "Multi-layer waterproofing of bathroom sunken slabs, walls, and floor traps prior to tiling.",
+    "content": "## Introduction and Definition\nWet-area waterproofing prevents seepage from bathrooms and utility balconies into lower-floor slabs.\n\n## Execution Sequence\n1. Clean sunken slab, grout aroundnahani/floor-trap sleeves with non-shrink grout.\n2. Apply 2 coats of flexible polymer-cementitious or PU coating (up to 300 mm on walls, 1800 mm in shower zone).\n3. Conduct a 48-hour ponding test before filling sunken area with lightweight cinder/foam concrete.\n\n## References\n- IS 3067:1988 — Damp-Proofing and Waterproofing",
+    "imageUrl": "assets/images/articles/fin_bathroom_waterproofing.jpg"
+  },
+  {
+    "id": "fin_terrace_heat_insulation",
+    "title": "Terrace Waterproofing and Brickbat Coba",
+    "category": "Finishing",
+    "description": "Sloped roof waterproofing and thermal-insulation systems protecting top slabs from rain and solar heat.",
+    "content": "## Introduction and Definition\nBrickbat coba consists of broken brickbats laid in waterproofed cement mortar to a 1:80–1:100 slope toward rainwater outlets, topped with a smooth jointless IPS finish.\n\n## Practical Considerations\n- Tuck waterproofing termination into a 25×25 mm chase (groove) in parapet walls.\n\n## References\n- CPWD Specifications — Terrace Waterproofing",
+    "imageUrl": "assets/images/articles/fin_terrace_heat_insulation.jpg"
+  },
+  {
+    "id": "fin_external_cladding",
+    "title": "ACP and Stone Facade Cladding",
+    "category": "Finishing",
+    "description": "Ventilated exterior cladding systems using Aluminium Composite Panels or dry-fixed natural stone.",
+    "content": "## Introduction and Definition\nExternal cladding protects building facades from rain and solar radiation while providing architectural expression.\n\n## Practical Considerations\n- Use fire-retardant (FR) core ACP panels for high-rise facades.\n- Anchor stone cladding mechanically with SS 304/316 cramps rather than relying solely on mortar.\n\n## References\n- NBC 2016 (Part 4) — Fire and Life Safety for Facade Cladding",
+    "imageUrl": "assets/images/articles/fin_external_cladding.jpg"
+  },
+  {
+    "id": "fin_wood_polishing",
+    "title": "Wood Primers, Stains, and Melamine Polish",
+    "category": "Finishing",
+    "description": "Surface preparation and protective clear/tinted coatings for interior timber and veneers.",
+    "content": "## Introduction and Definition\nWood polishing seals timber pores, enhances natural grain, and protects against moisture and scratches.\n\n## Types\n- **French Polish (Shellac), Melamine, and Polyurethane (PU) Clear Coats.**\n\n## Practical Considerations\n- Sand along the wood grain (120 → 220 → 320 grit) and ensure adequate ventilation during spray application.\n\n## References\n- IS 2338 — Code of Practice for Finishing of Wood and Wood-Based Materials",
+    "imageUrl": "assets/images/articles/fin_wood_polishing.jpg"
+  },
+  {
+    "id": "fin_skirting_dado",
+    "title": "Skirting and Wall Dado Work",
+    "category": "Finishing",
+    "description": "Protective lower-wall tile or stone bands shielding walls from mop water and impact.",
+    "content": "## Introduction and Definition\nSkirting (typically 75–100 mm high) forms the junction between floor and wall, while dado (900–2100 mm high) protects wet-area and corridor walls.\n\n## Practical Considerations\n- Align skirting joints with floor tile joints and finish top edges flush or with a neat bevel.\n\n## References\n- CPWD Specifications — Flooring and Dado",
+    "imageUrl": "assets/images/articles/fin_skirting_dado.jpg"
+  },
+  {
+    "id": "fin_acoustic_treatment",
+    "title": "Acoustic Wall and Ceiling Panels",
+    "category": "Finishing",
+    "description": "Sound-absorbing perforated, mineral-fibre, and fabric-wrapped panels controlling reverberation.",
+    "content": "## Introduction and Definition\nAcoustic finishes reduce echo and reverberation time in auditoriums, offices, and classrooms using porous sound-absorbing materials (rockwool, glasswool, perforated wood/gypsum).\n\n## Key Metric\n- **NRC (Noise Reduction Coefficient):** 0.0 (reflective) to 1.0 (fully absorptive).\n\n## References\n- IS 2526:1963 — Code of Practice for Acoustical Design of Auditoriums and Conference Halls",
+    "imageUrl": "assets/images/articles/fin_acoustic_treatment.jpg"
+  },
+  {
+    "id": "fin_sanitaryware_fixtures",
+    "title": "Sanitaryware and Plumbing Fixtures",
+    "category": "Finishing",
+    "description": "Vitreous china water closets, basins, and chrome-plated brass fittings installed at final fix.",
+    "content": "## Introduction and Definition\nSanitaryware fixtures are installed during the final finishing stage after tiling and waterproofing are complete.\n\n## Practical Considerations\n- Verify rough-in trap distances (S-trap/P-trap) before tiling.\n- Seal fixture perimeters with anti-fungal sanitary silicone.\n\n## References\n- IS 2556 — Vitreous Sanitary Appliances (Vitreous China)",
+    "imageUrl": "assets/images/articles/fin_sanitaryware_fixtures.jpg"
+  },
+  {
+    "id": "fin_modular_electrical_trim",
+    "title": "Concealed Electrical Conduiting and Trim",
+    "category": "Finishing",
+    "description": "Chased PVC conduits, modular switchboards, and earthing terminations for safe building power.",
+    "content": "## Introduction and Definition\nConcealed wiring runs through heavy-duty PVC conduits chased into masonry before plastering, followed by wire pulling and modular faceplate installation after painting.\n\n## Practical Considerations\n- Maintain separate conduits for power and low-voltage data/TV lines.\n- Test earth continuity and RCCB/ELCB tripping before energizing.\n\n## References\n- IS 732:2019 — Code of Practice for Electrical Wiring Installations",
+    "imageUrl": "assets/images/articles/fin_modular_electrical_trim.jpg"
+  },
+  {
+    "id": "fin_tile_adhesives_grouts",
+    "title": "Polymer-Modified Tile Adhesives and Grouts",
+    "category": "Finishing",
+    "description": "Thin-bed cementitious and epoxy adhesives engineered for high-bond tile and stone installation.",
+    "content": "## Introduction and Definition\nPolymer-modified tile adhesives replace thick sand-cement beds for low-porosity vitrified tiles and large slabs.\n\n## Classification (IS 15477)\n- **Type 1 / 2:** Standard & improved cementitious adhesives.\n- **Type 3 / 4:** High-deformability adhesives for facades and heavy-duty floors.\n\n## References\n- IS 15477:2019 — Adhesives for Use with Ceramic, Mosaic and Stone Tiles",
+    "imageUrl": "assets/images/articles/fin_tile_adhesives_grouts.jpg"
+  },
+  {
+    "id": "fin_anti_skid_paving",
+    "title": "Interlocking Concrete Paver Blocks",
+    "category": "Finishing",
+    "description": "Precast high-strength concrete blocks laid on a compacted sand bed for driveways and walkways.",
+    "content": "## Introduction and Definition\nInterlocking concrete paver blocks (ICPB) form flexible, permeable, and easily repairable external pavements.\n\n## Practical Considerations\n- Lay over a compacted WMM/GSB sub-base and 30–50 mm river sand bedding layer; compact with a plate vibrator and sweep jointing sand into gaps.\n\n## References\n- IS 15658:2021 — Precast Concrete Blocks for Paving",
+    "imageUrl": "assets/images/articles/fin_anti_skid_paving.jpg"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tm_concrete_mixer",
+    "title": "Tilting and Transit Concrete Mixers",
+    "category": "Tools & Machinery",
+    "description": "Drum mixers used for uniform batching at site or transporting ready-mixed concrete.",
+    "content": "## Introduction and Definition\nConcrete mixers blend cement, aggregates, water, and admixtures into a homogeneous mass.\n\n## Types\n- **Tilting Drum Mixer:** Small site batches (e.g., 10/7 CFT).\n- **Transit Mixer (TM):** Truck-mounted revolving drum transporting Ready-Mix Concrete (RMC) from batching plants.\n\n## Practical Considerations\n- Wash out drum thoroughly after each shift to prevent hardened concrete buildup.\n\n## References\n- IS 1791:1985 — General Requirements for Batch Type Concrete Mixers",
+    "imageUrl": "assets/images/articles/tm_concrete_mixer.jpg"
+  },
+  {
+    "id": "tm_needle_vibrator",
+    "title": "Needle and Surface Concrete Vibrators",
+    "category": "Tools & Machinery",
+    "description": "High-frequency poker vibrators used to expel entrapped air and consolidate fresh concrete.",
+    "content": "## Introduction and Definition\nNeedle (poker) vibrators immerse into fresh concrete to liquefy mortar momentarily, allowing entrapped air bubbles to escape and eliminating honeycombing.\n\n## Practical Considerations\n- Insert vertically at ~450–600 mm spacing for 5–15 seconds; withdraw slowly.\n- Do not touch reinforcement or formwork, and do not over-vibrate (causes segregation).\n\n## References\n- IS 2505:1992 — General Requirements for Concrete Vibrators (Immersion Type)",
+    "imageUrl": "assets/images/articles/tm_needle_vibrator.jpg"
+  },
+  {
+    "id": "tm_tower_crane",
+    "title": "Tower Cranes",
+    "category": "Tools & Machinery",
+    "description": "Fixed-mast slewing cranes providing high-reach vertical and horizontal material hoisting.",
+    "content": "## Introduction and Definition\nTower cranes are anchored to concrete foundations or tied into high-rise cores to hoist rebar, formwork panels, and concrete buckets across large site footprints.\n\n## Practical Considerations\n- Verify foundation anchor bolts, mast tie-ins, anemometer wind alarms, and overload limiters.\n\n## References\n- IS 13367 — Safe Use of Cranes",
+    "imageUrl": "assets/images/articles/tm_tower_crane.jpg"
+  },
+  {
+    "id": "tm_excavator",
+    "title": "Hydraulic Excavators",
+    "category": "Tools & Machinery",
+    "description": "Tracked or wheeled earthmoving machines for bulk excavation, trenching, and rock breaking.",
+    "content": "## Introduction and Definition\nHydraulic excavators use a boom, dipper stick, and bucket mounted on a 360° rotating house for bulk earthwork, foundation pits, and rock-breaker attachments.\n\n## Practical Considerations\n- Maintain safe slope/bench setbacks from excavation edges and keep workers outside the swing radius.\n\n## References\n- Manufacturer operating manuals; IS 3764 excavation safety",
+    "imageUrl": "assets/images/articles/tm_excavator.jpg"
+  },
+  {
+    "id": "tm_backhoe_loader",
+    "title": "Backhoe Loaders",
+    "category": "Tools & Machinery",
+    "description": "Versatile dual-ended machines combining a front loader bucket with a rear digging backhoe.",
+    "content": "## Introduction and Definition\nBackhoe loaders are wheeled utility machines equipped with a front shovel for loading/levelling and a rear articulated hoe for trenching and pit excavation.\n\n## Practical Considerations\n- Always deploy hydraulic stabilizers/outriggers before operating the rear backhoe.\n\n## References\n- Manufacturer operating manuals",
+    "imageUrl": "assets/images/articles/tm_backhoe_loader.jpg"
+  },
+  {
+    "id": "tm_total_station",
+    "title": "Total Station Surveying Instrument",
+    "category": "Tools & Machinery",
+    "description": "Electronic optical-EDM instrument measuring horizontal/vertical angles and slope distances.",
+    "content": "## Introduction and Definition\nA Total Station integrates an electronic theodolite with an Electronic Distance Meter (EDM) and onboard microprocessor to compute 3D coordinates (E, N, RL) for site layout.\n\n## Construction Applications\n- Setting out building grids, column centres, pile points, and as-built surveys.\n\n## References\n- Surveying textbooks (Punmia / Basak); manufacturer calibration guides",
+    "imageUrl": "assets/images/articles/tm_total_station.jpg"
+  },
+  {
+    "id": "tm_auto_level",
+    "title": "Auto Level and Levelling Staff",
+    "category": "Tools & Machinery",
+    "description": "Optical levelling instrument with an internal compensator for transferring benchmark elevations.",
+    "content": "## Introduction and Definition\nAn Auto Level establishes a horizontal line of sight using a gravity-compensated prism, used with a graduated levelling staff to measure elevation differences.\n\n## Construction Applications\n- Excavation depth checks, PCC/slab finished-floor levels (FFL), and drain gradients.\n\n## Practical Considerations\n- Perform a two-peg collimation check periodically.\n\n## References\n- IS 1492 — Metric Surveying Chains / Levelling Instruments",
+    "imageUrl": "assets/images/articles/tm_auto_level.jpg"
+  },
+  {
+    "id": "tm_rebar_cutter_bender",
+    "title": "Bar Cutting and Bending Machines",
+    "category": "Tools & Machinery",
+    "description": "Electric-mechanical machines for accurate, high-volume cutting and bending of TMT rebar.",
+    "content": "## Introduction and Definition\nPowered bar cutters and benders fabricate stirrups, hooks, and cranked bars accurately according to the Bar Bending Schedule (BBS).\n\n## Practical Considerations\n- Select mandrel pin diameters per IS 456/IS 2502 to avoid cracking TMT ribs.\n- Keep guards closed and hands clear of the shear/pinch zone.\n\n## References\n- IS 2502:1963 — Bending and Fixing of Bars",
+    "imageUrl": "assets/images/articles/tm_rebar_cutter_bender.jpg"
+  },
+  {
+    "id": "tm_plate_compactor",
+    "title": "Vibratory Plate Compactors and Rammers",
+    "category": "Tools & Machinery",
+    "description": "Walk-behind compaction equipment for granular sub-bases, trenches, and paver-block bedding.",
+    "content": "## Introduction and Definition\nPlate compactors use an eccentric vibrating weight to compact granular soils, GSB, and sand, while jumping-jack rammers deliver high-impact blows in narrow cohesive-soil trenches.\n\n## Practical Considerations\n- Compact in thin lifts (150–200 mm) at optimum moisture content (OMC).\n\n## References\n- IS 2720 (Part 7/8) — Soil Compaction Control",
+    "imageUrl": "assets/images/articles/tm_plate_compactor.jpg"
+  },
+  {
+    "id": "tm_concrete_pump",
+    "title": "Boom and Stationary Concrete Pumps",
+    "category": "Tools & Machinery",
+    "description": "Hydraulic piston pumps delivering fresh concrete through pipelines to elevated or distant pours.",
+    "content": "## Introduction and Definition\nConcrete pumps convey flowable concrete under pressure through steel/rubber pipelines—either via truck-mounted articulating booms or stationary line pumps.\n\n## Practical Considerations\n- Prime pipelines with cement slurry before pumping; never stand near pressurized clamps or hose ends during unblocking.\n\n## References\n- ACI 304.2R — Placing Concrete by Pumping Methods",
+    "imageUrl": "assets/images/articles/tm_concrete_pump.jpg"
+  }
+]

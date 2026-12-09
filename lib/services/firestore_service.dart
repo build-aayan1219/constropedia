@@ -162,6 +162,7 @@ class FirestoreService {
         .collection('bookmarks')
         .doc(title)
         .set({
+          'articleId': articleId ?? '',
           'title': title,
           'description': description,
           'content': content,
@@ -256,7 +257,7 @@ class FirestoreService {
         .collection('articles')
         .doc(articleId)
         .collection('mixtureData')
-        .orderBy('recordId')
+        .orderBy(FieldPath.documentId)
         .limit(limit);
 
     if (startAfter != null) {

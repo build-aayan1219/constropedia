@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mat_construction_water",
+    "title": "Mixing and Curing Water",
+    "category": "Materials",
+    "description": "Clean water free from deleterious impurities used for concrete hydration, mortar mixing, and curing.",
+    "content": "## Introduction and Definition\nWater is an essential reactant in cement hydration and provides the fluidity needed for mixing and placing concrete. Generally, water fit for drinking (potable water) is suitable for making concrete.\n\n## Properties and Characteristics\n- **pH Value:** Not less than 6.0 (IS 456:2000).\n- **Permissible Limits:** Strict limits on chlorides (≤ 500 mg/L for RCC), sulfates (≤ 400 mg/L), suspended solids (≤ 2000 mg/L), and organic matter.\n\n## Construction Applications\n- Batching structural concrete and masonry mortar\n- Moist curing of slabs, columns, and plastered surfaces\n\n## Advantages and Limitations\n- **Limitations:** Seawater or brackish water accelerates steel reinforcement corrosion and causes efflorescence.\n\n## Practical Considerations and Safety\n- Test borewell or site water in a laboratory before starting concreting.\n- Use the same clean water source for curing to avoid staining.\n\n## References\n- IS 456:2000 (Clause 5.4) — Water Quality Requirements",
+    "imageUrl": "assets/images/articles/mat_construction_water.jpg"
+  },
+  {
+    "id": "mat_lime_mortar",
+    "title": "Hydrated Lime and Lime Mortar",
+    "category": "Materials",
+    "description": "Traditional breathable binder used in heritage conservation, masonry, and lime-pozzolana plasters.",
+    "content": "## Introduction and Definition\nLime is produced by calcining limestone (CaCO₃) to quicklime (CaO) and slaking it with water to form hydrated lime (Ca(OH)₂). It hardens by absorbing carbon dioxide from the air (carbonation) or by hydraulic reaction.\n\n## Types and Classification\n- **Fat / High-Calcium Lime (Class C):** High plasticity, sets by carbonation.\n- **Hydraulic Lime (Class A/B):** Contains clay impurities; sets underwater and gains higher strength.\n\n## Construction Applications\n- Restoration of heritage masonry structures\n- Bedding and pointing mortar where flexibility and breathability are required\n\n## Advantages and Limitations\n- **Advantages:** Self-healing of micro-cracks, high workability, and vapour permeability.\n- **Limitations:** Slower strength gain and lower early strength than Portland cement.\n\n## Practical Considerations and Safety\n- Quicklime slaking is strongly exothermic; wear goggles and alkali-resistant gloves.\n\n## References\n- IS 712:1984 — Specification for Building Limes",
+    "imageUrl": "assets/images/articles/mat_lime_mortar.jpg"
+  },
+  {
+    "id": "mat_timber_plywood",
+    "title": "Structural Timber and Marine Plywood",
+    "category": "Materials",
+    "description": "Engineered wood panels and seasoned timber used for formwork, joinery, and structural framing.",
+    "content": "## Introduction and Definition\nTimber and plywood are renewable construction materials. Marine and shuttering plywood (BWP/BWR grades) are cross-laminated veneer sheets bonded with phenol-formaldehyde resin to resist moisture.\n\n## Types and Classification\n- **BWP (Boiling Water Proof) / Marine Plywood:** IS 710; suitable for wet conditions.\n- **Shuttering Plywood:** IS 4990; film-faced or plain panels for concrete formwork.\n- **Seasoned Hardwood:** Sal, Teak, or Pine for frames and roof battens.\n\n## Construction Applications\n- Concrete slab and column formwork\n- Flush doors, cabinetry, and interior partitions\n\n## Advantages and Limitations\n- **Advantages:** High strength-to-weight ratio, easy workability, and multiple formwork reuses.\n- **Limitations:** Susceptible to termite attack, warping, and fire if untreated.\n\n## Practical Considerations and Safety\n- Apply shuttering release oil before concreting and seal cut edges.\n- Store flat on level bearers under cover.\n\n## References\n- IS 4990:2011 — Plywood for Concrete Shuttering Work\n- IS 710:2010 — Marine Plywood",
+    "imageUrl": "assets/images/articles/mat_timber_plywood.jpg"
+  },
+  {
+    "id": "mat_bitumen_asphalt",
+    "title": "Bitumen and Asphaltic Materials",
+    "category": "Materials",
+    "description": "Viscous petroleum binder used in road pavements, damp-proof courses, and roof waterproofing.",
+    "content": "## Introduction and Definition\nBitumen is a dark, viscous hydrocarbon binder obtained from crude oil refining. When mixed with graded mineral aggregates, it forms asphaltic concrete for flexible pavements.\n\n## Types and Classification\n- **Viscosity Grade (VG) Bitumen:** VG-10, VG-20, VG-30, VG-40 (IS 73).\n- **Bitumen Emulsions & Cutbacks:** Liquid forms for cold tack coats and prime coats.\n- **Polymer Modified Bitumen (PMB):** Enhanced rutting and fatigue resistance.\n\n## Construction Applications\n- Flexible road wearing courses (BC, DBM) and surface dressing\n- Damp-proof courses (DPC) andAPP/SBS waterproofing membranes\n\n## Practical Considerations and Safety\n- Control heating temperatures strictly to prevent binder oxidation.\n- Use heat-resistant gloves, aprons, and face shields when handling hot bitumen.\n\n## References\n- IS 73:2013 — Paving Bitumen Specification",
+    "imageUrl": "assets/images/articles/mat_bitumen_asphalt.jpg"
+  },
+  {
+    "id": "mat_waterproofing_membranes",
+    "title": "Waterproofing Membranes and Coatings",
+    "category": "Materials",
+    "description": "Sheet and liquid-applied barrier systems protecting structures from water ingress and dampness.",
+    "content": "## Introduction and Definition\nWaterproofing membranes form a continuous, impervious barrier over concrete or masonry to prevent moisture penetration, rebar corrosion, and interior dampness.\n\n## Types and Classification\n- **Sheet Membranes:** APP/SBS modified bituminous sheets, HDPE, and TPO/PVC membranes.\n- **Liquid-Applied Coatings:** Two-component acrylic-cementitious, polyurethane (PU), and elastomeric coatings.\n- **Crystalline Admixtures/Coatings:** Penetrate concrete pores to block water pathways.\n\n## Construction Applications\n- Basements, retaining walls, terraces, podiums, and wet areas\n\n## Practical Considerations and Safety\n- Clean, dry, and prime the substrate; provide fillets at wall-floor junctions.\n- Perform a 24–72 hour ponding test before laying protective screed.\n\n## References\n- IS 3067:1988 — Code of Practice for General Design Details and Preparatory Work for Damp-Proofing and Waterproofing",
+    "imageUrl": "assets/images/articles/mat_waterproofing_membranes.jpg"
+  },
+  {
+    "id": "mat_geotextiles",
+    "title": "Geotextiles and Geosynthetics",
+    "category": "Materials",
+    "description": "Permeable synthetic fabrics used in civil engineering for soil separation, filtration, and reinforcement.",
+    "content": "## Introduction and Definition\nGeotextiles are permeable polymeric fabrics (typically polypropylene or polyester) placed in contact with soil, rock, or earth to improve geotechnical performance.\n\n## Types and Classification\n- **Woven Geotextiles:** High tensile strength for soil reinforcement and stabilization.\n- **Non-Woven (Needle-Punched):** High permeability for filtration and drainage.\n- **Geogrids & Geomembranes:** Related geosynthetics for retaining walls and landfill liners.\n\n## Construction Applications\n- Subgrade separation beneath roads and railway tracks\n- French drains,gabion backfills, and erosion control\n\n## Practical Considerations and Safety\n- Overlap adjacent rolls by at least 300–500 mm or sew seams.\n- Avoid dragging heavy equipment directly over exposed fabric.\n\n## References\n- IRC:SP:59 — Guidelines for Use of Geotextiles in Road Pavements",
+    "imageUrl": "assets/images/articles/mat_geotextiles.jpg"
+  },
+  {
+    "id": "mat_architectural_glass",
+    "title": "Architectural and Toughened Glass",
+    "category": "Materials",
+    "description": "Processed flat glass products engineered for daylighting, thermal control, and impact safety.",
+    "content": "## Introduction and Definition\nArchitectural glass is manufactured using the float process and subsequently heat-treated, laminated, or coated to meet structural, acoustic, and energy-efficiency requirements.\n\n## Types and Classification\n- **Annealed (Float) Glass:** Standard glass; breaks into sharp shards.\n- **Toughened (Tempered) Glass:** 4–5× stronger; shatters into small blunt granules.\n- **Laminated Safety Glass:** Two panes bonded with a PVB/SGP interlayer; remains intact when cracked.\n- **Double-Glazed Units (DGU):** Sealed air/argon cavity for thermal and acoustic insulation.\n\n## Construction Applications\n- Curtain walls, windows, balustrades, skylights, and office partitions\n\n## Practical Considerations and Safety\n- Toughened glass cannot be cut or drilled after tempering.\n- Use suction lifters and cut-resistant gloves during installation.\n\n## References\n- IS 2553 (Part 1):2018 — Safety Glass Specification",
+    "imageUrl": "assets/images/articles/mat_architectural_glass.jpg"
+  },
+  {
+    "id": "mat_aluminum_sections",
+    "title": "Architectural Aluminium Sections",
+    "category": "Materials",
+    "description": "Lightweight extruded aluminium alloys used for windows, curtain walls, and facade framing.",
+    "content": "## Introduction and Definition\nArchitectural aluminium sections are extruded from corrosion-resistant aluminium alloys (commonly 6063-T5/T6) and finished with anodizing or powder coating.\n\n## Properties and Characteristics\n- Density ~2.7 g/cm³ (about one-third of steel).\n- Naturally forms a protective oxide film; does not rust.\n\n## Construction Applications\n- Sliding and casement window frames, curtain wall mullions, and partition framing\n\n## Practical Considerations and Safety\n- Isolate aluminium from direct contact with wet cement/alkalis or dissimilar metals (steel/copper) using dielectric tapes to prevent galvanic corrosion.\n\n## References\n- IS 733:1983 — Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections",
+    "imageUrl": "assets/images/articles/mat_aluminum_sections.jpg"
+  },
+  {
+    "id": "mat_pvc_cpvc_pipes",
+    "title": "PVC, uPVC, and CPVC Piping",
+    "category": "Materials",
+    "description": "Thermoplastic piping systems used for cold water supply, hot water distribution, and drainage.",
+    "content": "## Introduction and Definition\nThermoplastic pipes have largely replaced galvanized iron in building plumbing due to their corrosion immunity, smooth bore, and ease of jointing.\n\n## Types and Classification\n- **uPVC (Unplasticized PVC):** Cold water supply and soil/waste/rainwater (SWR) drainage.\n- **CPVC (Chlorinated PVC):** Rated for hot and cold potable water up to ~82 °C (IS 15778).\n\n## Construction Applications\n- Concealed and exposed domestic water lines, SWR stacks, and electrical conduits\n\n## Practical Considerations and Safety\n- Use the correct solvent cement (uPVC vs CPVC) and allow full curing before pressure testing.\n- Protect exposed PVC pipes from prolonged UV exposure.\n\n## References\n- IS 4985:2021 — Unplasticized PVC Pipes for Water Supplies\n- IS 15778:2007 — CPVC Pipes for Potable Hot and Cold Water",
+    "imageUrl": "assets/images/articles/mat_pvc_cpvc_pipes.jpg"
+  },
+  {
+    "id": "mat_epoxy_grouts",
+    "title": "Epoxy Resins and Non-Shrink Grouts",
+    "category": "Materials",
+    "description": "High-strength polymer and cementitious grouts used for precision anchoring, baseplates, and repairs.",
+    "content": "## Introduction and Definition\nEpoxy resins and non-shrink cementitious grouts are specialized materials formulated to fill voids without shrinkage, achieving high early compressive and bond strengths.\n\n## Types and Classification\n- **Non-Shrink Cementitious Grout:** Free-flowing, expansive grout for machine baseplates and column pockets.\n- **Epoxy Grout / Injection Resin:** Two- or three-component thermosetting polymer for chemical resistance, rebar anchoring, and structural crack injection.\n\n## Construction Applications\n- Grouting steel column baseplates and heavy machinery\n- Post-installed chemical anchors and structural concrete repair\n\n## Practical Considerations and Safety\n- Strictly observe pot life and mixing ratios; wear nitrile gloves and eye protection.\n\n## References\n- ASTM C1107 — Packaged Dry, Hydraulic-Cement Grout (Nonshrink)",
+    "imageUrl": "assets/images/articles/mat_epoxy_grouts.jpg"
+  }
+]
