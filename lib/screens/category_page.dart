@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/article.dart';
 import '../services/firestore_service.dart';
-import '../widgets/app_background.dart';
+import '../theme/app_theme.dart';
 import '../widgets/app_ui.dart';
 import 'article_page.dart';
 
@@ -15,19 +15,12 @@ class CategoryPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final firestoreService = FirestoreService();
 
-    // AppBackground already applies SafeArea around its child.
-    // extendBodyBehindAppBar + transparent AppBar lets the wallpaper show behind the bar.
     return Scaffold(
-      backgroundColor: const Color(0xFF161514),
-      extendBodyBehindAppBar: true,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
         title: Text(categoryName),
-        backgroundColor: Colors.black.withValues(alpha: 0.35),
-        elevation: 0,
-        surfaceTintColor: Colors.transparent,
-        foregroundColor: Colors.white,
       ),
-      body: AppBackground(
+      body: SafeArea(
         child: FutureBuilder<List<Article>>(
           future: firestoreService.getArticlesByCategory(categoryName),
           builder: (context, snapshot) {

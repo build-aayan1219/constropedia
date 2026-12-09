@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import '../models/article.dart';
 import '../services/firestore_service.dart';
 import '../theme/app_theme.dart';
+import '../widgets/preset_avatars.dart';
 import 'article_page.dart';
 import 'bookmarks_page.dart';
 import 'category_page.dart';
@@ -166,15 +167,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ),
                 IconButton(
-                  tooltip: 'Search',
-                  onPressed: _openSearch,
-                  icon: const Icon(Icons.search_rounded),
-                  style: IconButton.styleFrom(
-                    minimumSize: const Size(48, 48),
-                    foregroundColor: AppColors.charcoal,
-                  ),
-                ),
-                IconButton(
                   tooltip: 'Bookmarks',
                   onPressed: () {
                     Navigator.push(
@@ -201,18 +193,16 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               child: Row(
                 children: [
-                  Container(
-                    width: 48,
-                    height: 48,
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.12),
-                      shape: BoxShape.circle,
-                    ),
-                    child: const Icon(
-                      Icons.engineering_rounded,
-                      color: Colors.white,
-                      size: 24,
-                    ),
+                  StreamBuilder(
+                    stream: _firestoreService.getUserProfileStream(),
+                    builder: (context, profileSnap) {
+                      final avatarId =
+                          profileSnap.data?.data()?['avatarId'] as String?;
+                      return UserAvatarCircle(
+                        avatarId: avatarId,
+                        radius: 24,
+                      );
+                    },
                   ),
                   const SizedBox(width: 14),
                   Expanded(

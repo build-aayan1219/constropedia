@@ -42,6 +42,25 @@ class FirestoreService {
     return await _firestore.collection('users').doc(user.uid).get();
   }
 
+  Stream<DocumentSnapshot<Map<String, dynamic>>> getUserProfileStream() {
+    final user = _auth.currentUser;
+    if (user == null) {
+      return const Stream.empty();
+    }
+    return _firestore.collection('users').doc(user.uid).snapshots();
+  }
+
+  Future<void> updateUserAvatar(String avatarId) async {
+    final user = _auth.currentUser;
+    if (user == null) {
+      throw Exception('User is not logged in');
+    }
+    await _firestore.collection('users').doc(user.uid).set(
+      {'avatarId': avatarId},
+      SetOptions(merge: true),
+    );
+  }
+
   // ==================================================
   // INITIAL DATA CHECK
   // ==================================================

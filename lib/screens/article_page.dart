@@ -194,7 +194,9 @@ class _ArticlePageState extends State<ArticlePage> {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const CementMixtureDataPage(),
+                      builder: (context) => CementMixtureDataPage(
+                        articleId: _isCementArticle ? 'cement' : widget.article.id,
+                      ),
                     ),
                   );
                 },
@@ -327,13 +329,6 @@ class _ArticlePageState extends State<ArticlePage> {
                     title: 'Concrete Mixture Lab Dataset',
                     subtitle:
                         'Explore 1,030 laboratory concrete mix records (cement, SCMs, aggregates, water, curing age & compressive strength).',
-                  ),
-                  const SizedBox(height: 24),
-                ] else ...[
-                  _buildMixtureLinkCard(
-                    title: 'Learning Resources',
-                    subtitle:
-                        'Explore the 1,030-record Concrete Mixture Lab Dataset or test your knowledge with category quizzes.',
                   ),
                   const SizedBox(height: 24),
                 ],

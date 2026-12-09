@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/article.dart';
 import '../services/firestore_service.dart';
-import '../widgets/app_background.dart';
+import '../theme/app_theme.dart';
 import '../widgets/app_ui.dart';
 import 'article_page.dart';
 
@@ -97,27 +97,21 @@ class _SearchPageState extends State<SearchPage> {
     final results = _filteredArticles;
 
     return Scaffold(
-      backgroundColor: const Color(0xFF161514),
-      extendBodyBehindAppBar: true,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
         title: const Text('Search'),
-        backgroundColor: Colors.black.withValues(alpha: 0.35),
-        elevation: 0,
-        surfaceTintColor: Colors.transparent,
-        foregroundColor: Colors.white,
       ),
-      body: AppBackground(
+      body: SafeArea(
         child: Column(
           children: [
-            // Top padding so the search field clears the transparent AppBar
-            SizedBox(height: kToolbarHeight + 8),
+            const SizedBox(height: 8),
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
               child: TextField(
                 controller: _searchController,
                 autofocus: true,
                 textInputAction: TextInputAction.search,
-                style: const TextStyle(color: Colors.white),
+                style: const TextStyle(color: AppColors.charcoal),
                 decoration: InputDecoration(
                   hintText: 'Search construction terms...',
                   hintStyle: TextStyle(color: Colors.white.withValues(alpha: 0.55)),
