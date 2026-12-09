@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../models/mixture_record.dart';
 import '../services/firestore_service.dart';
 import '../theme/app_theme.dart';
+import '../widgets/article_image.dart';
 import '../widgets/app_ui.dart';
 import 'article_page.dart';
 
@@ -86,6 +87,8 @@ class ComponentDetailPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final relatedId = _relatedArticleId(component.fieldName);
+    final componentAsset =
+        ArticleImageResolver.localAssetPathForComponent(component.fieldName);
     return Scaffold(
       appBar: AppBar(title: Text(component.name)),
       body: SingleChildScrollView(
@@ -93,6 +96,19 @@ class ComponentDetailPage extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            if (componentAsset != null) ...[
+              ClipRRect(
+                borderRadius: BorderRadius.circular(AppTheme.radius),
+                child: Image.asset(
+                  componentAsset,
+                  width: double.infinity,
+                  height: 180,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                ),
+              ),
+              const SizedBox(height: 16),
+            ],
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(20),

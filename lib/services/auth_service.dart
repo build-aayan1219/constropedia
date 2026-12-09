@@ -6,6 +6,13 @@ import 'package:google_sign_in/google_sign_in.dart';
 class AuthService {
   final FirebaseAuth _auth = FirebaseAuth.instance;
   final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+  static bool _googleInitialized = false;
+
+  Future<void> _ensureGoogleInitialized() async {
+    if (_googleInitialized) return;
+    await GoogleSignIn.instance.initialize();
+    _googleInitialized = true;
+  }
 
   // Stream of auth state changes for real-time authentication
   Stream<User?> get authStateChanges => _auth.authStateChanges();
@@ -24,24 +31,27 @@ class AuthService {
         googleProvider.setCustomParameters({'prompt': 'select_account'});
         userCredential = await _auth.signInWithPopup(googleProvider);
       } else {
-        // Native Android / iOS Google Sign In (google_sign_in 6.x)
-        final GoogleSignIn googleSignIn = GoogleSignIn(
-          scopes: ['email', 'profile'],
-        );
+        // Native Android / iOS Google Sign In (google_sign_in 7.2.0)
+        await _ensureGoogleInitialized();
 
         // Ensure user is prompted to pick an account
-        await googleSignIn.signOut();
+        await GoogleSignIn.instance.signOut();
 
-        final GoogleSignInAccount? googleUser = await googleSignIn.signIn();
-        if (googleUser == null) {
-          return null;
+        final GoogleSignInAccount googleUser;
+        try {
+          googleUser = await GoogleSignIn.instance.authenticate(
+            scopeHint: ['email', 'profile'],
+          );
+        } on GoogleSignInException catch (e) {
+          if (e.code == GoogleSignInExceptionCode.canceled) {
+            return null;
+          }
+          rethrow;
         }
 
-        final GoogleSignInAuthentication googleAuth =
-            await googleUser.authentication;
+        final GoogleSignInAuthentication googleAuth = googleUser.authentication;
 
         final OAuthCredential credential = GoogleAuthProvider.credential(
-          accessToken: googleAuth.accessToken,
           idToken: googleAuth.idToken,
         );
 
@@ -115,10 +125,8 @@ class AuthService {
   Future<void> signOut() async {
     if (!kIsWeb) {
       try {
-        final GoogleSignIn googleSignIn = GoogleSignIn();
-        if (await googleSignIn.isSignedIn()) {
-          await googleSignIn.signOut();
-        }
+        await _ensureGoogleInitialized();
+        await GoogleSignIn.instance.signOut();
       } catch (e) {
         debugPrint('Error signing out of Google: $e');
       }

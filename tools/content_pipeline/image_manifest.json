@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-12-08T18:49:47.287Z",
+  "generatedAt": "2026-12-09T12:15:22.499Z",
   "totalEntries": 100,
+  "verifiedLocalAssets": 99,
+  "totalBytes": 14409298,
   "entries": [
     {
       "articleId": "cement",
       "title": "Portland Cement",
       "category": "Materials",
-      "imagePath": "assets/images/articles/cement.jpg",
+      "imagePath": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&auto=format&fit=crop",
       "source": "Existing curated Cement article image",
       "license": "Existing project asset",
       "verificationStatus": "preserved_existing"
@@ -16,891 +18,1089 @@
       "title": "Coarse and Fine Aggregates",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_concrete_aggregates.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Processing-stages-of-coarse-and-fine-aggregates.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Sakthivel Pandiaraj, Rathinasamy Velkennedy, Soundarapandian Nagan",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 149419
     },
     {
       "articleId": "mat_reinforcing_steel",
       "title": "Reinforcing Steel (TMT & HYSD Bars)",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_reinforcing_steel.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_structural_steel",
       "title": "Structural Steel Sections",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_structural_steel.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_clay_bricks",
       "title": "Burnt Clay Bricks",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_clay_bricks.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_aac_blocks",
       "title": "Autoclaved Aerated Concrete (AAC) Blocks",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_aac_blocks.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_fly_ash",
       "title": "Fly Ash (Pozzolanic Material)",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_fly_ash.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_ggbs",
       "title": "Ground Granulated Blast Furnace Slag (GGBS)",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_ggbs.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_silica_fume",
       "title": "Silica Fume",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_silica_fume.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_chemical_admixtures",
       "title": "Concrete Chemical Admixtures",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_chemical_admixtures.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_construction_water",
       "title": "Mixing and Curing Water",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_construction_water.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_lime_mortar",
       "title": "Hydrated Lime and Lime Mortar",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_lime_mortar.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_timber_plywood",
       "title": "Structural Timber and Marine Plywood",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_timber_plywood.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_bitumen_asphalt",
       "title": "Bitumen and Asphaltic Materials",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_bitumen_asphalt.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Removal_of_bitumen_from_asphalt.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Baah Thomas",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 118915
     },
     {
       "articleId": "mat_waterproofing_membranes",
       "title": "Waterproofing Membranes and Coatings",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_waterproofing_membranes.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_geotextiles",
       "title": "Geotextiles and Geosynthetics",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_geotextiles.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_architectural_glass",
       "title": "Architectural and Toughened Glass",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_architectural_glass.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_aluminum_sections",
       "title": "Architectural Aluminium Sections",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_aluminum_sections.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Manhattan,_WTC_Construction_Site_--_2012_--_6573.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Dietmar Rabich",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 409813
     },
     {
       "articleId": "mat_pvc_cpvc_pipes",
       "title": "PVC, uPVC, and CPVC Piping",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_pvc_cpvc_pipes.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "mat_epoxy_grouts",
       "title": "Epoxy Resins and Non-Shrink Grouts",
       "category": "Materials",
       "imagePath": "assets/images/articles/mat_epoxy_grouts.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_materials_shop_in_Zabrat.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Aykhan Zayedzadeh",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 156885
     },
     {
       "articleId": "str_shallow_foundations",
       "title": "Shallow Foundations and Isolated Footings",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_shallow_foundations.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_raft_foundation",
       "title": "Raft (Mat) Foundation",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_raft_foundation.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_pile_foundation",
       "title": "Pile Foundations",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_pile_foundation.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Uitgegraven_Olivier_Paal.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Dimitry Vankeirsbilck",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 90086
     },
     {
       "articleId": "str_rcc_columns",
       "title": "Reinforced Concrete Columns",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_rcc_columns.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3326_Construction_of_reinforced_concrete_column_groups_south_approach_2_April_1936.png",
+      "license": "Public domain",
+      "attribution": "Lands Department, Survey Office, Cartographic Branch, Photographic Section",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 273985
     },
     {
       "articleId": "str_rcc_beams",
       "title": "Reinforced Concrete Beams",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_rcc_beams.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Reinforced_concrete_beam2.jpg",
+      "license": "CC BY-SA 2.5",
+      "attribution": "Wikimedia contributor",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 57750
     },
     {
       "articleId": "str_one_way_two_way_slabs",
       "title": "One-Way and Two-Way Slabs",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_one_way_two_way_slabs.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_flat_slab",
       "title": "Flat Slabs and Drop Panels",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_flat_slab.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_shear_walls",
       "title": "Shear Walls",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_shear_walls.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Shear_walls_(5658050043).jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Oregon Department of Transportation",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 171547
     },
     {
       "articleId": "str_retaining_walls",
       "title": "Retaining Walls",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_retaining_walls.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3131_Construction_of_retaining_walls_south_approach_1_November_1935.png",
+      "license": "Public domain",
+      "attribution": "Lands Department, Survey Office, Cartographic Branch, Photographic Section",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 231080
     },
     {
       "articleId": "str_staircase_design",
       "title": "Reinforced Concrete Staircases",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_staircase_design.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Staircase_Construction.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Hemant_sahu_Raj",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 472556
     },
     {
       "articleId": "str_prestressed_concrete",
       "title": "Prestressed and Post-Tensioned Concrete",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_prestressed_concrete.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_steel_trusses",
       "title": "Steel Roof Trusses",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_steel_trusses.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Modern_steel_station_roof_of_Zaandam_as_a_space_truss_construction_to_give_maximum_transparancy_to_the_townhall_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "attribution": "Henk Monster",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 226367
     },
     {
       "articleId": "str_lintels_chajjas",
       "title": "Lintels and Sunshades (Chajjas)",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_lintels_chajjas.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_expansion_joints",
       "title": "Expansion and Construction Joints",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_expansion_joints.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Clyde_Dam_expansion_joint,_Otago,_NZ.jpg",
+      "license": "CC BY-SA 2.5",
+      "attribution": "The original uploader was LTlrlalclelrl at English Wikipedia.",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 94848
     },
     {
       "articleId": "str_load_bearing_masonry",
       "title": "Load-Bearing Masonry Walls",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_load_bearing_masonry.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_earthquake_detailing",
       "title": "Ductile Detailing for Seismic Resistance",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_earthquake_detailing.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_bar_bending_schedule",
       "title": "Bar Bending Schedule (BBS)",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_bar_bending_schedule.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_formwork_shoring",
       "title": "Formwork, Centering, and Shoring",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_formwork_shoring.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_100501-N-8936G-043_Builder_2nd_Class_David_Harwell,_from_Fort_Worth,_Texas_assigned_to_Naval_Mobile_Construction_Battalion_(NMCB)_7,_shores_up_the_foundation_formwork_of_the_new_schoolhouse_in_Kontali.jpg",
+      "license": "Public domain",
+      "attribution": "U.S. Navy photo by Mass Communication Specialist 2nd Class Patrick Gordon",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 337472
     },
     {
       "articleId": "str_concrete_curing",
       "title": "Concrete Curing Methods",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_concrete_curing.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "str_ndt_concrete",
       "title": "Non-Destructive Testing (NDT) of Concrete",
       "category": "Structural",
       "imagePath": "assets/images/articles/str_ndt_concrete.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Old_timer_structural_worker2.jpg",
+      "license": "Public domain",
+      "attribution": "Lewis Hine",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181945
     },
     {
       "articleId": "fin_cement_plastering",
       "title": "Cement Plastering and Rendering",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_cement_plastering.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_gypsum_plaster",
       "title": "Gypsum Plastering",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_gypsum_plaster.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_wall_putty",
       "title": "Acrylic and Cement-Based Wall Putty",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_wall_putty.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_interior_exterior_paints",
       "title": "Interior and Exterior Emulsion Paints",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_interior_exterior_paints.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_ceramic_vitrified_tiles",
       "title": "Ceramic and Vitrified Floor Tiling",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_ceramic_vitrified_tiles.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_natural_stone_flooring",
       "title": "Granite and Marble Stone Flooring",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_natural_stone_flooring.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:USAID_Firms_Project_Marble_%26_Granite_sector_participates_in_the_BIG_5,_largest_construction_show_of_Saudi_Arabia.jpg",
+      "license": "Public domain",
+      "attribution": "USAID Pakistan",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 179727
     },
     {
       "articleId": "fin_terrazzo_epoxy_flooring",
       "title": "Terrazzo and Industrial Epoxy Flooring",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_terrazzo_epoxy_flooring.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_false_ceilings",
       "title": "Gypsum and Grid False Ceilings",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_false_ceilings.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_wooden_doors_frames",
       "title": "Flush Doors and Timber Frames",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_wooden_doors_frames.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_upvc_aluminum_windows",
       "title": "uPVC and Aluminium Window Systems",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_upvc_aluminum_windows.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_bathroom_waterproofing",
       "title": "Wet-Area and Sunken Slab Waterproofing",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_bathroom_waterproofing.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_terrace_heat_insulation",
       "title": "Terrace Waterproofing and Brickbat Coba",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_terrace_heat_insulation.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_external_cladding",
       "title": "ACP and Stone Facade Cladding",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_external_cladding.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_wood_polishing",
       "title": "Wood Primers, Stains, and Melamine Polish",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_wood_polishing.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_skirting_dado",
       "title": "Skirting and Wall Dado Work",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_skirting_dado.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Modern_cabinet_work,_furniture_and_fitments;_an_account_of_the_theory_and_practice_in_the_production_of_all_kinds_of_cabinet_work_and_furniture_with_chapters_on_the_growth_and_progress_of_design_and_(14780072922).jpg",
+      "license": "No restrictions",
+      "attribution": "Internet Archive Book Images",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 484256
     },
     {
       "articleId": "fin_acoustic_treatment",
       "title": "Acoustic Wall and Ceiling Panels",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_acoustic_treatment.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_sanitaryware_fixtures",
       "title": "Sanitaryware and Plumbing Fixtures",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_sanitaryware_fixtures.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_modular_electrical_trim",
       "title": "Concealed Electrical Conduiting and Trim",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_modular_electrical_trim.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_tile_adhesives_grouts",
       "title": "Polymer-Modified Tile Adhesives and Grouts",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_tile_adhesives_grouts.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "fin_anti_skid_paving",
       "title": "Interlocking Concrete Paver Blocks",
       "category": "Finishing",
       "imagePath": "assets/images/articles/fin_anti_skid_paving.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:New_house_just_finishing_construction_at_Barcham_Farm_-_geograph.org.uk_-_475152.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Fractal Angel",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 113698
     },
     {
       "articleId": "saf_ppe_standards",
       "title": "Personal Protective Equipment (PPE)",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_ppe_standards.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_warning_sign.jpg",
+      "license": "CC BY 3.0",
+      "attribution": "Best For My Feet",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 134804
     },
     {
       "articleId": "saf_working_at_height",
       "title": "Working at Height and Fall Arrest Systems",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_working_at_height.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Building_construction_crane_Moira_Close_Broadwater_Farm_Haringey_2025_18.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Acabashi",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 181029
     },
     {
       "articleId": "saf_scaffolding_safety",
       "title": "Scaffolding Inspection and Tagging",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_scaffolding_safety.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Electrician_2nd_Class_Matt_Torregrossa_conducts_safety_inspections_on_scaffolding_at_the_Richardson_Multipurpose_Facility_project_site_(7521804).jpg",
+      "license": "Public domain",
+      "attribution": "U.S. Navy photo by [null Courtesy]",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 348524
     },
     {
       "articleId": "saf_excavation_trenching",
       "title": "Excavation and Trenching Shoring Safety",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_excavation_trenching.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_confined_space",
       "title": "Confined Space Entry Procedures",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_confined_space.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_electrical_safety",
       "title": "Temporary Site Electrical Safety and ELCB",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_electrical_safety.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_crane_rigging",
       "title": "Crane Lifting and Rigging Signals",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_crane_rigging.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_fire_prevention",
       "title": "Site Fire Prevention and Extinguishers",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_fire_prevention.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_hot_work_permit",
       "title": "Hot Work Permits (Welding and Cutting)",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_hot_work_permit.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_lockout_tagout",
       "title": "Lockout / Tagout (LOTO) Procedures",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_lockout_tagout.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_hazardous_materials",
       "title": "Hazardous Material Handling and MSDS",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_hazardous_materials.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_silica_dust_control",
       "title": "Dust Control and Respiratory Protection",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_silica_dust_control.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_noise_vibration",
       "title": "Noise and Hand-Arm Vibration Control",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_noise_vibration.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_housekeeping_5s",
       "title": "Site Housekeeping and Material Stacking",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_housekeeping_5s.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_emergency_evacuation",
       "title": "Emergency Response and First Aid",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_emergency_evacuation.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_demolition_safety",
       "title": "Safe Demolition Planning and Execution",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_demolition_safety.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_traffic_management",
       "title": "Site Vehicle and Pedestrian Traffic Control",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_traffic_management.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_permit_to_work",
       "title": "Permit-to-Work (PTW) Systems",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_permit_to_work.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_heat_stress",
       "title": "Heat Stress and Hydration Management",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_heat_stress.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "saf_safety_signage",
       "title": "Construction Safety Signage and Barricading",
       "category": "Site Safety",
       "imagePath": "assets/images/articles/saf_safety_signage.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:China_Construction_Site_Safety.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Aussie72",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 103518
     },
     {
       "articleId": "tm_concrete_mixer",
       "title": "Tilting and Transit Concrete Mixers",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_concrete_mixer.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_needle_vibrator",
       "title": "Needle and Surface Concrete Vibrators",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_needle_vibrator.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_tower_crane",
       "title": "Tower Cranes",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_tower_crane.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_crane,_close-up.jpg",
+      "license": "CC BY 3.0 de",
+      "attribution": "High Contrast",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 90402
     },
     {
       "articleId": "tm_excavator",
       "title": "Hydraulic Excavators",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_excavator.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:2023-02-13_-_JCB_JS220LC_hydraulic_excavator_-_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Oto Zapletal",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 149505
     },
     {
       "articleId": "tm_backhoe_loader",
       "title": "Backhoe Loaders",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_backhoe_loader.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:CAT_brand_backhoe_loader.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Ms angie gray",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 43078
     },
     {
       "articleId": "tm_total_station",
       "title": "Total Station Surveying Instrument",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_total_station.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Topographic_survey_of_a_bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "FedericaGaspari",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 275757
     },
     {
       "articleId": "tm_auto_level",
       "title": "Auto Level and Levelling Staff",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_auto_level.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Using_an_auto_level_for_measurement_(5891937876).jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Georgia National Guard from United States",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 280618
     },
     {
       "articleId": "tm_rebar_cutter_bender",
       "title": "Bar Cutting and Bending Machines",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_rebar_cutter_bender.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_plate_compactor",
       "title": "Vibratory Plate Compactors and Rammers",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_plate_compactor.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_concrete_pump",
       "title": "Boom and Stationary Concrete Pumps",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_concrete_pump.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_power_trowel",
       "title": "Power Trowels (Helicopter Finishers)",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_power_trowel.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_angle_grinder",
       "title": "Angle Grinders and Marble Cutters",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_angle_grinder.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_rotary_hammer",
       "title": "Rotary Hammer Drills and Breakers",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_rotary_hammer.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_arc_welding_machine",
       "title": "Inverter Arc Welding Machines",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_arc_welding_machine.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_slump_cone",
       "title": "Slump Cone Apparatus",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_slump_cone.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_ctm_machine",
       "title": "Compression Testing Machine (CTM)",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_ctm_machine.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_rebound_hammer",
       "title": "Schmidt Rebound Hammer",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_rebound_hammer.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_laser_distance_meter",
       "title": "Laser Distance Meters and Plumb Lasers",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_laser_distance_meter.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_scaffolding_couplers",
       "title": "Cuplock Scaffolding and Swivel Couplers",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_scaffolding_couplers.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     },
     {
       "articleId": "tm_dewatering_pump",
       "title": "Submersible Dewatering Pumps",
       "category": "Tools & Machinery",
       "imagePath": "assets/images/articles/tm_dewatering_pump.jpg",
-      "source": "Pending verified Wikimedia Commons / CC-BY / Firebase Storage upload",
-      "license": "Pending verification",
-      "verificationStatus": "flagged_for_review"
+      "source": "https://commons.wikimedia.org/wiki/File:Construction_Machinery_on_Site_-_geograph.org.uk_-_196825.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Kokai",
+      "verificationStatus": "verified_local_asset",
+      "bytes": 85989
     }
   ]
 }

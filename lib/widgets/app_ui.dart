@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../models/article.dart';
 import '../theme/app_theme.dart';
 import 'app_background.dart';
+import 'article_image.dart';
 
 class AppSectionHeader extends StatelessWidget {
   final String title;
@@ -18,7 +19,6 @@ class AppSectionHeader extends StatelessWidget {
         Text(
           title,
           style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                color: Colors.white,
                 fontWeight: FontWeight.bold,
               ),
         ),
@@ -26,9 +26,7 @@ class AppSectionHeader extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             subtitle!,
-            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                  color: Colors.white70,
-                ),
+            style: Theme.of(context).textTheme.bodyMedium,
           ),
         ],
       ],
@@ -237,8 +235,12 @@ class ArticleListCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final hasThumb =
-        article.imageUrl != null && article.imageUrl!.trim().isNotEmpty;
+    final url = article.imageUrl?.trim() ?? '';
+    final hasNetworkThumb =
+        url.startsWith('http://') || url.startsWith('https://');
+    final localAsset = url.startsWith('assets/')
+        ? url
+        : ArticleImageResolver.localAssetPathForArticle(article.id);
 
     return GlassCard(
       borderRadius: 16,
@@ -258,23 +260,47 @@ class ArticleListCard extends StatelessWidget {
                   width: 72,
                   height: 72,
                   color: const Color(0xFFD97706).withValues(alpha: 0.22),
-                  child: hasThumb
+                  child: hasNetworkThumb
                       ? Image.network(
-                          article.imageUrl!,
+                          url,
                           width: 72,
                           height: 72,
                           fit: BoxFit.cover,
-                          errorBuilder: (_, _, _) => Icon(
-                            leadingIcon,
-                            color: const Color(0xFFFDE68A),
-                            size: 26,
-                          ),
+                          errorBuilder: (_, _, _) => localAsset != null
+                              ? Image.asset(
+                                  localAsset,
+                                  width: 72,
+                                  height: 72,
+                                  fit: BoxFit.cover,
+                                  errorBuilder: (_, _, _) => Icon(
+                                    leadingIcon,
+                                    color: const Color(0xFFFDE68A),
+                                    size: 26,
+                                  ),
+                                )
+                              : Icon(
+                                  leadingIcon,
+                                  color: const Color(0xFFFDE68A),
+                                  size: 26,
+                                ),
                         )
-                      : Icon(
-                          leadingIcon,
-                          color: const Color(0xFFFDE68A),
-                          size: 26,
-                        ),
+                      : localAsset != null
+                          ? Image.asset(
+                              localAsset,
+                              width: 72,
+                              height: 72,
+                              fit: BoxFit.cover,
+                              errorBuilder: (_, _, _) => Icon(
+                                leadingIcon,
+                                color: const Color(0xFFFDE68A),
+                                size: 26,
+                              ),
+                            )
+                          : Icon(
+                              leadingIcon,
+                              color: const Color(0xFFFDE68A),
+                              size: 26,
+                            ),
                 ),
               ),
               const SizedBox(width: 12),

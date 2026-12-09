@@ -49,6 +49,7 @@ class AppTheme {
   static const double cardElevation = 1.2;
 
   static ThemeData get lightTheme => light();
+  static ThemeData get darkTheme => dark();
 
   static ThemeData light() {
     const colorScheme = ColorScheme.light(
@@ -58,6 +59,7 @@ class AppTheme {
       onSecondary: Colors.white,
       surface: AppColors.surface,
       onSurface: AppColors.charcoal,
+      onSurfaceVariant: AppColors.muted,
       error: AppColors.danger,
       onError: Colors.white,
     );
@@ -65,31 +67,30 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
-      // Dark fallback — each screen that uses AppBackground sets its own scaffold color
-      scaffoldBackgroundColor: const Color(0xFF161514),
-      canvasColor: const Color(0xFF161514),
+      scaffoldBackgroundColor: AppColors.background,
+      canvasColor: AppColors.background,
       fontFamily: 'Roboto',
       appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.transparent,
-        foregroundColor: Colors.white,
+        backgroundColor: AppColors.surface,
+        foregroundColor: AppColors.charcoal,
         elevation: 0,
         surfaceTintColor: Colors.transparent,
         scrolledUnderElevation: 0,
         centerTitle: false,
-        iconTheme: IconThemeData(color: Colors.white),
+        iconTheme: IconThemeData(color: AppColors.charcoal),
         titleTextStyle: TextStyle(
-          color: Colors.white,
+          color: AppColors.charcoal,
           fontSize: 20,
           fontWeight: FontWeight.w700,
         ),
       ),
       cardTheme: CardThemeData(
-        color: const Color(0x73000000), // ~45% black
-        elevation: 0,
+        color: AppColors.surface,
+        elevation: 0.8,
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(18),
-          side: const BorderSide(color: Color(0x26FFFFFF), width: 1), // 15% white
+          borderRadius: BorderRadius.circular(16),
+          side: const BorderSide(color: AppColors.border, width: 1),
         ),
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
@@ -196,6 +197,114 @@ class AppTheme {
           fontSize: 12,
           fontWeight: FontWeight.w600,
           color: AppColors.muted,
+        ),
+      ),
+    );
+  }
+
+  static ThemeData dark() {
+    const darkSurface = Color(0xFF1F1D1B);
+    const darkBg = Color(0xFF141312);
+    const darkText = Color(0xFFF3F1EE);
+    const darkMuted = Color(0xFFB5AEA6);
+    const darkBorder = Color(0x26FFFFFF);
+
+    const colorScheme = ColorScheme.dark(
+      primary: AppColors.orange,
+      onPrimary: Colors.white,
+      secondary: AppColors.gold,
+      onSecondary: AppColors.charcoalDark,
+      surface: darkSurface,
+      onSurface: darkText,
+      onSurfaceVariant: darkMuted,
+      error: AppColors.danger,
+      onError: Colors.white,
+    );
+
+    return ThemeData(
+      useMaterial3: true,
+      colorScheme: colorScheme,
+      scaffoldBackgroundColor: darkBg,
+      canvasColor: darkBg,
+      fontFamily: 'Roboto',
+      appBarTheme: const AppBarTheme(
+        backgroundColor: darkSurface,
+        foregroundColor: darkText,
+        elevation: 0,
+        surfaceTintColor: Colors.transparent,
+        scrolledUnderElevation: 0,
+        centerTitle: false,
+        iconTheme: IconThemeData(color: darkText),
+        titleTextStyle: TextStyle(
+          color: darkText,
+          fontSize: 20,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+      cardTheme: CardThemeData(
+        color: darkSurface,
+        elevation: 0,
+        margin: EdgeInsets.zero,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: const BorderSide(color: darkBorder, width: 1),
+        ),
+      ),
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: AppColors.orange,
+          foregroundColor: Colors.white,
+          elevation: 0,
+          minimumSize: const Size(0, 48),
+          textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(12),
+          ),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: AppColors.gold,
+          side: const BorderSide(color: AppColors.orange, width: 1.4),
+          minimumSize: const Size(0, 48),
+          textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(12),
+          ),
+        ),
+      ),
+      dividerColor: darkBorder,
+      textTheme: const TextTheme(
+        headlineMedium: TextStyle(
+          fontSize: 26,
+          fontWeight: FontWeight.w800,
+          color: darkText,
+          height: 1.2,
+        ),
+        titleLarge: TextStyle(
+          fontSize: 20,
+          fontWeight: FontWeight.w700,
+          color: darkText,
+        ),
+        titleMedium: TextStyle(
+          fontSize: 16,
+          fontWeight: FontWeight.w700,
+          color: darkText,
+        ),
+        bodyLarge: TextStyle(
+          fontSize: 15,
+          height: 1.55,
+          color: darkText,
+        ),
+        bodyMedium: TextStyle(
+          fontSize: 14,
+          height: 1.5,
+          color: darkMuted,
+        ),
+        labelSmall: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+          color: darkMuted,
         ),
       ),
     );
