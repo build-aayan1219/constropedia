@@ -41,10 +41,8 @@ class CategoryPage extends StatelessWidget {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Extra top padding so content clears the transparent AppBar
-                const SizedBox(height: kToolbarHeight + 8),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
                   child: Text(
                     '${descriptionForCategory(categoryName)} ${articles.length} ${articles.length == 1 ? 'term' : 'terms'}.',
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
