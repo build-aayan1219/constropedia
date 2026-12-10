@@ -155,6 +155,16 @@ class _HomeScreenState extends State<HomeScreen> {
             // Top Header
             Row(
               children: [
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(8),
+                  child: Image.asset(
+                    'assets/images/constropedia_logo.jpg',
+                    width: 32,
+                    height: 32,
+                    fit: BoxFit.cover,
+                  ),
+                ),
+                const SizedBox(width: 10),
                 const Expanded(
                   child: Text(
                     'Constropedia',

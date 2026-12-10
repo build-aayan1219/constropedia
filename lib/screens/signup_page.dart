@@ -224,6 +224,7 @@ class _SignupPageState extends State<SignupPage> {
                           const SizedBox(height: 18),
                           TextFormField(
                             controller: nameController,
+                            style: const TextStyle(color: Color(0xFF1A1A1A)),
                             textInputAction: TextInputAction.next,
                             decoration: const InputDecoration(
                               labelText: 'Full Name',
@@ -240,6 +241,7 @@ class _SignupPageState extends State<SignupPage> {
                           const SizedBox(height: 12),
                           TextFormField(
                             controller: emailController,
+                            style: const TextStyle(color: Color(0xFF1A1A1A)),
                             keyboardType: TextInputType.emailAddress,
                             textInputAction: TextInputAction.next,
                             decoration: const InputDecoration(
@@ -261,6 +263,7 @@ class _SignupPageState extends State<SignupPage> {
                           const SizedBox(height: 12),
                           TextFormField(
                             controller: passwordController,
+                            style: const TextStyle(color: Color(0xFF1A1A1A)),
                             obscureText: obscurePassword,
                             textInputAction: TextInputAction.next,
                             decoration: InputDecoration(
@@ -290,6 +293,7 @@ class _SignupPageState extends State<SignupPage> {
                           const SizedBox(height: 12),
                           TextFormField(
                             controller: confirmPasswordController,
+                            style: const TextStyle(color: Color(0xFF1A1A1A)),
                             obscureText: obscureConfirmPassword,
                             textInputAction: TextInputAction.done,
                             onFieldSubmitted: (_) => signup(),

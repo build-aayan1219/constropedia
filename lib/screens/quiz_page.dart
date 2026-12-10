@@ -295,9 +295,11 @@ class _QuizPageState extends State<QuizPage> {
           const SizedBox(height: 22),
           Text(
             question.question,
-            style: Theme.of(
-              context,
-            ).textTheme.titleLarge?.copyWith(height: 1.35),
+            style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                  height: 1.35,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.charcoal,
+                ),
           ),
           const SizedBox(height: 18),
           Expanded(
