@@ -262,7 +262,19 @@ class _CementMixtureDataPageState extends State<CementMixtureDataPage> {
           ),
         ),
         Expanded(
-          child: ListView.builder(
+          child: filtered.isEmpty
+              ? AppEmptyState(
+                  icon: Icons.filter_list_off_rounded,
+                  title: 'No matching records',
+                  message:
+                      'No mixture records match "$_searchQuery".',
+                  actionLabel: 'Clear filter',
+                  onAction: () {
+                    _searchController.clear();
+                    setState(() => _searchQuery = '');
+                  },
+                )
+              : ListView.builder(
             padding: const EdgeInsets.fromLTRB(16, 6, 16, 24),
             itemCount: filtered.length + 1,
             itemBuilder: (context, index) {

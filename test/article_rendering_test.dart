@@ -24,7 +24,10 @@ void main() {
         ArticleImageResolver.localAssetPathForArticle('mat_fly_ash'),
         'assets/images/articles/mat_fly_ash.jpg',
       );
-      expect(ArticleImageResolver.localAssetPathForArticle('cement'), isNull);
+      expect(
+        ArticleImageResolver.localAssetPathForArticle('cement'),
+        'assets/images/articles/cement.jpg',
+      );
     });
 
     test('Resolves component image assets', () {

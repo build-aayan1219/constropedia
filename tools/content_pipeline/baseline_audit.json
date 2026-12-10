@@ -1,0 +1,730 @@
+{
+  "generatedAt": "2026-12-10T18:28:31.854Z",
+  "totalArticles": 100,
+  "totalOriginalWords": 8243,
+  "avgWordsPerArticle": 82,
+  "byCategory": {
+    "Materials": {
+      "count": 20,
+      "words": 3174
+    },
+    "Structural": {
+      "count": 20,
+      "words": 1533
+    },
+    "Finishing": {
+      "count": 20,
+      "words": 1224
+    },
+    "Site Safety": {
+      "count": 20,
+      "words": 1171
+    },
+    "Tools & Machinery": {
+      "count": 20,
+      "words": 1141
+    }
+  },
+  "articles": [
+    {
+      "id": "cement",
+      "title": "Portland Cement",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 324
+    },
+    {
+      "id": "mat_concrete_aggregates",
+      "title": "Coarse and Fine Aggregates",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 223
+    },
+    {
+      "id": "mat_reinforcing_steel",
+      "title": "Reinforcing Steel (TMT & HYSD Bars)",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 199
+    },
+    {
+      "id": "mat_structural_steel",
+      "title": "Structural Steel Sections",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 183
+    },
+    {
+      "id": "mat_clay_bricks",
+      "title": "Burnt Clay Bricks",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 197
+    },
+    {
+      "id": "mat_aac_blocks",
+      "title": "Autoclaved Aerated Concrete (AAC) Blocks",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 164
+    },
+    {
+      "id": "mat_fly_ash",
+      "title": "Fly Ash (Pozzolanic Material)",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 182
+    },
+    {
+      "id": "mat_ggbs",
+      "title": "Ground Granulated Blast Furnace Slag (GGBS)",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 150
+    },
+    {
+      "id": "mat_silica_fume",
+      "title": "Silica Fume",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 135
+    },
+    {
+      "id": "mat_chemical_admixtures",
+      "title": "Concrete Chemical Admixtures",
+      "category": "Materials",
+      "batch": "batch_01.json",
+      "originalWordCount": 156
+    },
+    {
+      "id": "mat_construction_water",
+      "title": "Mixing and Curing Water",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 147
+    },
+    {
+      "id": "mat_lime_mortar",
+      "title": "Hydrated Lime and Lime Mortar",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 140
+    },
+    {
+      "id": "mat_timber_plywood",
+      "title": "Structural Timber and Marine Plywood",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 153
+    },
+    {
+      "id": "mat_bitumen_asphalt",
+      "title": "Bitumen and Asphaltic Materials",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 123
+    },
+    {
+      "id": "mat_waterproofing_membranes",
+      "title": "Waterproofing Membranes and Coatings",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 119
+    },
+    {
+      "id": "mat_geotextiles",
+      "title": "Geotextiles and Geosynthetics",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 118
+    },
+    {
+      "id": "mat_architectural_glass",
+      "title": "Architectural and Toughened Glass",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 124
+    },
+    {
+      "id": "mat_aluminum_sections",
+      "title": "Architectural Aluminium Sections",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 99
+    },
+    {
+      "id": "mat_pvc_cpvc_pipes",
+      "title": "PVC, uPVC, and CPVC Piping",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 126
+    },
+    {
+      "id": "mat_epoxy_grouts",
+      "title": "Epoxy Resins and Non-Shrink Grouts",
+      "category": "Materials",
+      "batch": "batch_02.json",
+      "originalWordCount": 112
+    },
+    {
+      "id": "str_shallow_foundations",
+      "title": "Shallow Foundations and Isolated Footings",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 142
+    },
+    {
+      "id": "str_raft_foundation",
+      "title": "Raft (Mat) Foundation",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 105
+    },
+    {
+      "id": "str_pile_foundation",
+      "title": "Pile Foundations",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 121
+    },
+    {
+      "id": "str_rcc_columns",
+      "title": "Reinforced Concrete Columns",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 97
+    },
+    {
+      "id": "str_rcc_beams",
+      "title": "Reinforced Concrete Beams",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 81
+    },
+    {
+      "id": "str_one_way_two_way_slabs",
+      "title": "One-Way and Two-Way Slabs",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 95
+    },
+    {
+      "id": "str_flat_slab",
+      "title": "Flat Slabs and Drop Panels",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 65
+    },
+    {
+      "id": "str_shear_walls",
+      "title": "Shear Walls",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 71
+    },
+    {
+      "id": "str_retaining_walls",
+      "title": "Retaining Walls",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 66
+    },
+    {
+      "id": "str_staircase_design",
+      "title": "Reinforced Concrete Staircases",
+      "category": "Structural",
+      "batch": "batch_03.json",
+      "originalWordCount": 60
+    },
+    {
+      "id": "str_prestressed_concrete",
+      "title": "Prestressed and Post-Tensioned Concrete",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 76
+    },
+    {
+      "id": "str_steel_trusses",
+      "title": "Steel Roof Trusses",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 61
+    },
+    {
+      "id": "str_lintels_chajjas",
+      "title": "Lintels and Sunshades (Chajjas)",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 64
+    },
+    {
+      "id": "str_expansion_joints",
+      "title": "Expansion and Construction Joints",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 57
+    },
+    {
+      "id": "str_load_bearing_masonry",
+      "title": "Load-Bearing Masonry Walls",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 52
+    },
+    {
+      "id": "str_earthquake_detailing",
+      "title": "Ductile Detailing for Seismic Resistance",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 61
+    },
+    {
+      "id": "str_bar_bending_schedule",
+      "title": "Bar Bending Schedule (BBS)",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 66
+    },
+    {
+      "id": "str_formwork_shoring",
+      "title": "Formwork, Centering, and Shoring",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 66
+    },
+    {
+      "id": "str_concrete_curing",
+      "title": "Concrete Curing Methods",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 65
+    },
+    {
+      "id": "str_ndt_concrete",
+      "title": "Non-Destructive Testing (NDT) of Concrete",
+      "category": "Structural",
+      "batch": "batch_04.json",
+      "originalWordCount": 62
+    },
+    {
+      "id": "fin_cement_plastering",
+      "title": "Cement Plastering and Rendering",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 77
+    },
+    {
+      "id": "fin_gypsum_plaster",
+      "title": "Gypsum Plastering",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 63
+    },
+    {
+      "id": "fin_wall_putty",
+      "title": "Acrylic and Cement-Based Wall Putty",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 79
+    },
+    {
+      "id": "fin_interior_exterior_paints",
+      "title": "Interior and Exterior Emulsion Paints",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 55
+    },
+    {
+      "id": "fin_ceramic_vitrified_tiles",
+      "title": "Ceramic and Vitrified Floor Tiling",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 65
+    },
+    {
+      "id": "fin_natural_stone_flooring",
+      "title": "Granite and Marble Stone Flooring",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 65
+    },
+    {
+      "id": "fin_terrazzo_epoxy_flooring",
+      "title": "Terrazzo and Industrial Epoxy Flooring",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 63
+    },
+    {
+      "id": "fin_false_ceilings",
+      "title": "Gypsum and Grid False Ceilings",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "fin_wooden_doors_frames",
+      "title": "Flush Doors and Timber Frames",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 54
+    },
+    {
+      "id": "fin_upvc_aluminum_windows",
+      "title": "uPVC and Aluminium Window Systems",
+      "category": "Finishing",
+      "batch": "batch_05.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "fin_bathroom_waterproofing",
+      "title": "Wet-Area and Sunken Slab Waterproofing",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 73
+    },
+    {
+      "id": "fin_terrace_heat_insulation",
+      "title": "Terrace Waterproofing and Brickbat Coba",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 53
+    },
+    {
+      "id": "fin_external_cladding",
+      "title": "ACP and Stone Facade Cladding",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 61
+    },
+    {
+      "id": "fin_wood_polishing",
+      "title": "Wood Primers, Stains, and Melamine Polish",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 68
+    },
+    {
+      "id": "fin_skirting_dado",
+      "title": "Skirting and Wall Dado Work",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "fin_acoustic_treatment",
+      "title": "Acoustic Wall and Ceiling Panels",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 55
+    },
+    {
+      "id": "fin_sanitaryware_fixtures",
+      "title": "Sanitaryware and Plumbing Fixtures",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 49
+    },
+    {
+      "id": "fin_modular_electrical_trim",
+      "title": "Concealed Electrical Conduiting and Trim",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 61
+    },
+    {
+      "id": "fin_tile_adhesives_grouts",
+      "title": "Polymer-Modified Tile Adhesives and Grouts",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 59
+    },
+    {
+      "id": "fin_anti_skid_paving",
+      "title": "Interlocking Concrete Paver Blocks",
+      "category": "Finishing",
+      "batch": "batch_06.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "saf_ppe_standards",
+      "title": "Personal Protective Equipment (PPE)",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 71
+    },
+    {
+      "id": "saf_working_at_height",
+      "title": "Working at Height and Fall Arrest Systems",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 66
+    },
+    {
+      "id": "saf_scaffolding_safety",
+      "title": "Scaffolding Inspection and Tagging",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 65
+    },
+    {
+      "id": "saf_excavation_trenching",
+      "title": "Excavation and Trenching Shoring Safety",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 70
+    },
+    {
+      "id": "saf_confined_space",
+      "title": "Confined Space Entry Procedures",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 61
+    },
+    {
+      "id": "saf_electrical_safety",
+      "title": "Temporary Site Electrical Safety and ELCB",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "saf_crane_rigging",
+      "title": "Crane Lifting and Rigging Signals",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 64
+    },
+    {
+      "id": "saf_fire_prevention",
+      "title": "Site Fire Prevention and Extinguishers",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 57
+    },
+    {
+      "id": "saf_hot_work_permit",
+      "title": "Hot Work Permits (Welding and Cutting)",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 72
+    },
+    {
+      "id": "saf_lockout_tagout",
+      "title": "Lockout / Tagout (LOTO) Procedures",
+      "category": "Site Safety",
+      "batch": "batch_07.json",
+      "originalWordCount": 60
+    },
+    {
+      "id": "saf_hazardous_materials",
+      "title": "Hazardous Material Handling and MSDS",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 50
+    },
+    {
+      "id": "saf_silica_dust_control",
+      "title": "Dust Control and Respiratory Protection",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 49
+    },
+    {
+      "id": "saf_noise_vibration",
+      "title": "Noise and Hand-Arm Vibration Control",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 53
+    },
+    {
+      "id": "saf_housekeeping_5s",
+      "title": "Site Housekeeping and Material Stacking",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 60
+    },
+    {
+      "id": "saf_emergency_evacuation",
+      "title": "Emergency Response and First Aid",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 58
+    },
+    {
+      "id": "saf_demolition_safety",
+      "title": "Safe Demolition Planning and Execution",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 55
+    },
+    {
+      "id": "saf_traffic_management",
+      "title": "Site Vehicle and Pedestrian Traffic Control",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 45
+    },
+    {
+      "id": "saf_permit_to_work",
+      "title": "Permit-to-Work (PTW) Systems",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "saf_heat_stress",
+      "title": "Heat Stress and Hydration Management",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 49
+    },
+    {
+      "id": "saf_safety_signage",
+      "title": "Construction Safety Signage and Barricading",
+      "category": "Site Safety",
+      "batch": "batch_08.json",
+      "originalWordCount": 54
+    },
+    {
+      "id": "tm_concrete_mixer",
+      "title": "Tilting and Transit Concrete Mixers",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 71
+    },
+    {
+      "id": "tm_needle_vibrator",
+      "title": "Needle and Surface Concrete Vibrators",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 65
+    },
+    {
+      "id": "tm_tower_crane",
+      "title": "Tower Cranes",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 54
+    },
+    {
+      "id": "tm_excavator",
+      "title": "Hydraulic Excavators",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 55
+    },
+    {
+      "id": "tm_backhoe_loader",
+      "title": "Backhoe Loaders",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 46
+    },
+    {
+      "id": "tm_total_station",
+      "title": "Total Station Surveying Instrument",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 56
+    },
+    {
+      "id": "tm_auto_level",
+      "title": "Auto Level and Levelling Staff",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 63
+    },
+    {
+      "id": "tm_rebar_cutter_bender",
+      "title": "Bar Cutting and Bending Machines",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 62
+    },
+    {
+      "id": "tm_plate_compactor",
+      "title": "Vibratory Plate Compactors and Rammers",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 54
+    },
+    {
+      "id": "tm_concrete_pump",
+      "title": "Boom and Stationary Concrete Pumps",
+      "category": "Tools & Machinery",
+      "batch": "batch_09.json",
+      "originalWordCount": 54
+    },
+    {
+      "id": "tm_power_trowel",
+      "title": "Power Trowels (Helicopter Finishers)",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 59
+    },
+    {
+      "id": "tm_angle_grinder",
+      "title": "Angle Grinders and Marble Cutters",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 53
+    },
+    {
+      "id": "tm_rotary_hammer",
+      "title": "Rotary Hammer Drills and Breakers",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 49
+    },
+    {
+      "id": "tm_arc_welding_machine",
+      "title": "Inverter Arc Welding Machines",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 57
+    },
+    {
+      "id": "tm_slump_cone",
+      "title": "Slump Cone Apparatus",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 67
+    },
+    {
+      "id": "tm_ctm_machine",
+      "title": "Compression Testing Machine (CTM)",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 58
+    },
+    {
+      "id": "tm_rebound_hammer",
+      "title": "Schmidt Rebound Hammer",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 58
+    },
+    {
+      "id": "tm_laser_distance_meter",
+      "title": "Laser Distance Meters and Plumb Lasers",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 48
+    },
+    {
+      "id": "tm_scaffolding_couplers",
+      "title": "Cuplock Scaffolding and Swivel Couplers",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 53
+    },
+    {
+      "id": "tm_dewatering_pump",
+      "title": "Submersible Dewatering Pumps",
+      "category": "Tools & Machinery",
+      "batch": "batch_10.json",
+      "originalWordCount": 59
+    }
+  ]
+}

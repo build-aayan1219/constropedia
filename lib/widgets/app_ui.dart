@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../models/article.dart';
 import '../theme/app_theme.dart';
-import 'app_background.dart';
 import 'article_image.dart';
 
 class AppSectionHeader extends StatelessWidget {
@@ -207,17 +206,19 @@ class CategoryChip extends StatelessWidget {
     }
 
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
-        color: AppColors.orangeSoft,
-        borderRadius: BorderRadius.circular(20),
+        color: const Color(0xFFFFF3D6),
+        borderRadius: BorderRadius.circular(16),
       ),
       child: Text(
         label,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
         style: const TextStyle(
-          fontSize: 12,
+          fontSize: 11,
           fontWeight: FontWeight.w700,
-          color: AppColors.orangeDark,
+          color: Color(0xFF805400),
         ),
       ),
     );
@@ -238,6 +239,18 @@ class ArticleListCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final cardBg =
+        isDark ? const Color(0x73000000) : const Color(0xFF90908E);
+    final borderColor =
+        isDark ? Colors.white.withValues(alpha: 0.15) : const Color(0x33111111);
+    final titleColor = isDark ? const Color(0xFFF3F1EE) : const Color(0xFF111111);
+    final descColor = isDark
+        ? Colors.white.withValues(alpha: 0.78)
+        : const Color(0xFF202020);
+    final arrowColor =
+        isDark ? Colors.white.withValues(alpha: 0.70) : const Color(0xFF252525);
+
     final url = article.imageUrl?.trim() ?? '';
     final hasNetworkThumb =
         url.startsWith('http://') || url.startsWith('https://');
@@ -245,31 +258,56 @@ class ArticleListCard extends StatelessWidget {
         ? url
         : ArticleImageResolver.localAssetPathForArticle(article.id);
 
-    return GlassCard(
-      borderRadius: 16,
-      padding: EdgeInsets.zero,
-      onTap: onTap,
-      child: SizedBox(
-        height: 104,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              // Compact fixed thumbnail or icon (72x72)
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Container(
-                  width: 72,
-                  height: 72,
-                  color: const Color(0xFFD97706).withValues(alpha: 0.22),
-                  child: hasNetworkThumb
-                      ? Image.network(
-                          url,
-                          width: 72,
-                          height: 72,
-                          fit: BoxFit.cover,
-                          errorBuilder: (_, _, _) => localAsset != null
+    return Container(
+      decoration: BoxDecoration(
+        color: cardBg,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: borderColor, width: 1),
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(16),
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 104),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  // Compact fixed thumbnail or icon (72x72)
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(10),
+                    child: Container(
+                      width: 72,
+                      height: 72,
+                      color: const Color(0xFFD97706).withValues(alpha: 0.22),
+                      child: hasNetworkThumb
+                          ? Image.network(
+                              url,
+                              width: 72,
+                              height: 72,
+                              fit: BoxFit.cover,
+                              errorBuilder: (_, _, _) => localAsset != null
+                                  ? Image.asset(
+                                      localAsset,
+                                      width: 72,
+                                      height: 72,
+                                      fit: BoxFit.cover,
+                                      errorBuilder: (_, _, _) => Icon(
+                                        leadingIcon,
+                                        color: const Color(0xFFFDE68A),
+                                        size: 26,
+                                      ),
+                                    )
+                                  : Icon(
+                                      leadingIcon,
+                                      color: const Color(0xFFFDE68A),
+                                      size: 26,
+                                    ),
+                            )
+                          : localAsset != null
                               ? Image.asset(
                                   localAsset,
                                   width: 72,
@@ -286,73 +324,54 @@ class ArticleListCard extends StatelessWidget {
                                   color: const Color(0xFFFDE68A),
                                   size: 26,
                                 ),
-                        )
-                      : localAsset != null
-                          ? Image.asset(
-                              localAsset,
-                              width: 72,
-                              height: 72,
-                              fit: BoxFit.cover,
-                              errorBuilder: (_, _, _) => Icon(
-                                leadingIcon,
-                                color: const Color(0xFFFDE68A),
-                                size: 26,
-                              ),
-                            )
-                          : Icon(
-                              leadingIcon,
-                              color: const Color(0xFFFDE68A),
-                              size: 26,
-                            ),
-                ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Row(
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Expanded(
-                          child: Text(
-                            article.title,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(
-                              fontSize: 15,
-                              fontWeight: FontWeight.w700,
-                              color: AppColors.charcoal,
-                            ),
+                        Text(
+                          article.title,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            fontSize: 15,
+                            fontWeight: FontWeight.w700,
+                            height: 1.25,
+                            color: titleColor,
                           ),
                         ),
-                        const SizedBox(width: 4),
-                        CategoryChip(label: article.category),
+                        const SizedBox(height: 4),
+                        Text(
+                          article.description.isNotEmpty
+                              ? article.description
+                              : 'No description available.',
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            fontSize: 12.5,
+                            height: 1.35,
+                            color: descColor,
+                          ),
+                        ),
+                        if (article.category.trim().isNotEmpty) ...[
+                          const SizedBox(height: 6),
+                          CategoryChip(label: article.category),
+                        ],
                       ],
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      article.description.isNotEmpty
-                          ? article.description
-                          : 'No description available.',
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
-                        fontSize: 12.5,
-                        height: 1.35,
-                        color: AppColors.muted,
-                      ),
-                    ),
-                  ],
-                ),
+                  ),
+                  const SizedBox(width: 4),
+                  Icon(
+                    Icons.chevron_right_rounded,
+                    size: 20,
+                    color: arrowColor,
+                  ),
+                ],
               ),
-              const SizedBox(width: 4),
-              const Icon(
-                Icons.chevron_right_rounded,
-                size: 20,
-                color: AppColors.muted,
-              ),
-            ],
+            ),
           ),
         ),
       ),
