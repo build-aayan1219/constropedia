@@ -21,6 +21,7 @@ class CategoryPage extends StatelessWidget {
         title: Text(categoryName),
       ),
       body: SafeArea(
+        top: false,
         child: FutureBuilder<List<Article>>(
           future: firestoreService.getArticlesByCategory(categoryName),
           builder: (context, snapshot) {
