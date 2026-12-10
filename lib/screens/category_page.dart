@@ -21,6 +21,7 @@ class CategoryPage extends StatelessWidget {
         title: Text(categoryName),
       ),
       body: SafeArea(
+        top: false,
         child: FutureBuilder<List<Article>>(
           future: firestoreService.getArticlesByCategory(categoryName),
           builder: (context, snapshot) {
@@ -40,14 +41,13 @@ class CategoryPage extends StatelessWidget {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Extra top padding so content clears the transparent AppBar
-                const SizedBox(height: kToolbarHeight + 8),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 4),
-                  child: AppSectionHeader(
-                    title: categoryName,
-                    subtitle:
-                        '${descriptionForCategory(categoryName)} ${articles.length} ${articles.length == 1 ? 'term' : 'terms'}.',
+                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
+                  child: Text(
+                    '${descriptionForCategory(categoryName)} ${articles.length} ${articles.length == 1 ? 'term' : 'terms'}.',
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                          color: AppColors.muted,
+                        ),
                   ),
                 ),
                 Expanded(

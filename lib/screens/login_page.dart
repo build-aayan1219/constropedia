@@ -236,6 +236,7 @@ class _LoginPageState extends State<LoginPage> {
                           const SizedBox(height: 20),
                           TextFormField(
                             controller: _emailController,
+                            style: const TextStyle(color: Color(0xFF1A1A1A)),
                             keyboardType: TextInputType.emailAddress,
                             textInputAction: TextInputAction.next,
                             decoration: const InputDecoration(
@@ -247,6 +248,7 @@ class _LoginPageState extends State<LoginPage> {
                           const SizedBox(height: 14),
                           TextFormField(
                             controller: _passwordController,
+                            style: const TextStyle(color: Color(0xFF1A1A1A)),
                             obscureText: _obscurePassword,
                             textInputAction: TextInputAction.done,
                             onFieldSubmitted: (_) => _handleEmailLogin(),

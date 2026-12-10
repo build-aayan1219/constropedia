@@ -29,9 +29,8 @@ class _ArticlePageState extends State<ArticlePage> {
   String? _mixtureError;
 
   bool get _isCementArticle {
-    final title = widget.article.title.trim().toLowerCase();
     final id = widget.article.id.trim().toLowerCase();
-    return title.contains('cement') || id == 'cement';
+    return id == 'cement' || id == 'mat_cement';
   }
 
   bool get _isMixtureRelatedArticle {

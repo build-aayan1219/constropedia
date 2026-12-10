@@ -26,8 +26,7 @@ class ConstropediaApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Constropedia',
       theme: AppTheme.lightTheme,
-      darkTheme: AppTheme.darkTheme,
-      themeMode: ThemeMode.system,
+      themeMode: ThemeMode.light,
       routes: {
         '/signup': (context) => const SignupPage(),
         '/login': (context) => const LoginPage(),

@@ -19,14 +19,17 @@ class AppSectionHeader extends StatelessWidget {
         Text(
           title,
           style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                fontWeight: FontWeight.bold,
+                fontWeight: FontWeight.w700,
+                color: AppColors.charcoal,
               ),
         ),
         if (subtitle != null) ...[
           const SizedBox(height: 4),
           Text(
             subtitle!,
-            style: Theme.of(context).textTheme.bodyMedium,
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                  color: AppColors.muted,
+                ),
           ),
         ],
       ],
@@ -47,12 +50,12 @@ class AppLoadingState extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const CircularProgressIndicator(color: Color(0xFFE6A65D)),
+            const CircularProgressIndicator(color: AppColors.orange),
             const SizedBox(height: 14),
             Text(
               message,
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Colors.white70,
+                    color: AppColors.muted,
                   ),
             ),
           ],
@@ -89,21 +92,21 @@ class AppEmptyState extends StatelessWidget {
             Container(
               padding: const EdgeInsets.all(18),
               decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.08),
+                color: AppColors.orangeSoft,
                 borderRadius: BorderRadius.circular(16),
                 border: Border.all(
-                  color: Colors.white.withValues(alpha: 0.12),
+                  color: AppColors.orangeMuted,
                   width: 1,
                 ),
               ),
-              child: Icon(icon, size: 36, color: const Color(0xFFE6A65D)),
+              child: Icon(icon, size: 36, color: AppColors.orangeDark),
             ),
             const SizedBox(height: 18),
             Text(
               title,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    color: Colors.white,
+                    color: AppColors.charcoal,
                     fontWeight: FontWeight.bold,
                   ),
             ),
@@ -112,7 +115,7 @@ class AppEmptyState extends StatelessWidget {
               message,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Colors.white70,
+                    color: AppColors.muted,
                   ),
             ),
             if (actionLabel != null && onAction != null) ...[
@@ -162,7 +165,7 @@ class AppErrorState extends StatelessWidget {
               title,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    color: Colors.white,
+                    color: AppColors.charcoal,
                     fontWeight: FontWeight.bold,
                   ),
             ),
@@ -171,7 +174,7 @@ class AppErrorState extends StatelessWidget {
               details,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Colors.white70,
+                    color: AppColors.muted,
                   ),
             ),
             if (onRetry != null) ...[
@@ -319,7 +322,7 @@ class ArticleListCard extends StatelessWidget {
                             style: const TextStyle(
                               fontSize: 15,
                               fontWeight: FontWeight.w700,
-                              color: Colors.white,
+                              color: AppColors.charcoal,
                             ),
                           ),
                         ),
@@ -334,20 +337,20 @@ class ArticleListCard extends StatelessWidget {
                           : 'No description available.',
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(
+                      style: const TextStyle(
                         fontSize: 12.5,
                         height: 1.35,
-                        color: Colors.white.withValues(alpha: 0.72),
+                        color: AppColors.muted,
                       ),
                     ),
                   ],
                 ),
               ),
               const SizedBox(width: 4),
-              Icon(
+              const Icon(
                 Icons.chevron_right_rounded,
                 size: 20,
-                color: Colors.white.withValues(alpha: 0.6),
+                color: AppColors.muted,
               ),
             ],
           ),

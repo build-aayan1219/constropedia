@@ -116,9 +116,18 @@ class QuizHistoryPage extends StatelessWidget {
           return ListView(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
             children: [
-              const AppSectionHeader(
-                title: 'Overview',
-                subtitle: 'Key statistics across all your quiz attempts.',
+              const Text(
+                'Overview',
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.charcoal,
+                ),
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                'Key statistics across all your quiz attempts.',
+                style: TextStyle(fontSize: 13.5, color: AppColors.muted),
               ),
               const SizedBox(height: 12),
               Row(
@@ -180,7 +189,10 @@ class QuizHistoryPage extends StatelessWidget {
                               const SizedBox(height: 4),
                               Text(
                                 'Average below 60% in: ${weakCategories.join(', ')}. Try reading their articles and retrying the quiz!',
-                                style: Theme.of(context).textTheme.bodySmall,
+                                style: const TextStyle(
+                                  fontSize: 13,
+                                  color: AppColors.charcoal,
+                                ),
                               ),
                             ],
                           ),
@@ -320,22 +332,23 @@ class QuizHistoryPage extends StatelessWidget {
           children: [
             Icon(icon, size: 22, color: AppColors.orange),
             const SizedBox(height: 8),
-            Text(
-              value,
-              style: const TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.w800,
-                color: AppColors.charcoal,
+              Text(
+                value,
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w800,
+                  color: AppColors.charcoal,
+                ),
               ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              title,
-              textAlign: TextAlign.center,
-              style: Theme.of(
-                context,
-              ).textTheme.labelSmall?.copyWith(fontSize: 11),
-            ),
+              const SizedBox(height: 4),
+              Text(
+                title,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 11,
+                  color: AppColors.muted,
+                ),
+              ),
           ],
         ),
       ),
