@@ -114,26 +114,26 @@ class _SearchPageState extends State<SearchPage> {
                 style: const TextStyle(color: AppColors.charcoal),
                 decoration: InputDecoration(
                   hintText: 'Search construction terms...',
-                  hintStyle: TextStyle(color: Colors.white.withValues(alpha: 0.55)),
+                  hintStyle: const TextStyle(color: AppColors.muted),
                   filled: true,
-                  fillColor: Colors.black.withValues(alpha: 0.40),
-                  prefixIcon: const Icon(Icons.search_rounded, color: Colors.white70),
+                  fillColor: AppColors.surface,
+                  prefixIcon: const Icon(Icons.search_rounded, color: AppColors.muted),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
-                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.20)),
+                    borderSide: const BorderSide(color: AppColors.border),
                   ),
                   enabledBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
-                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.20)),
+                    borderSide: const BorderSide(color: AppColors.border),
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
-                    borderSide: const BorderSide(color: Color(0xFFE6A65D), width: 1.5),
+                    borderSide: const BorderSide(color: AppColors.orange, width: 1.5),
                   ),
                   suffixIcon: _searchController.text.isNotEmpty
                       ? IconButton(
                           tooltip: 'Clear',
-                          icon: const Icon(Icons.clear_rounded, color: Colors.white70),
+                          icon: const Icon(Icons.clear_rounded, color: AppColors.muted),
                           onPressed: () {
                             _searchController.clear();
                           },
@@ -151,9 +151,9 @@ class _SearchPageState extends State<SearchPage> {
                     _searchQuery.isEmpty
                         ? '${results.length} terms'
                         : '${results.length} results',
-                    style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.7),
-                      fontSize: 12,
+                    style: const TextStyle(
+                      color: AppColors.muted,
+                      fontSize: 12.5,
                       fontWeight: FontWeight.w600,
                     ),
                   ),
