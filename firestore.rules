@@ -4,8 +4,13 @@ service cloud.firestore {
 
     // USERS COLLECTION & SUBCOLLECTIONS
     match /users/{userId} {
-      // Authenticated users can only read and write their own profile
-      allow read, write: if request.auth != null && request.auth.uid == userId;
+      // Authenticated users can only read their own profile
+      allow read: if request.auth != null && request.auth.uid == userId;
+      // Restrict profile writes to allowed fields only (prevents privilege escalation)
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['name', 'email', 'photoUrl', 'avatarId', 'createdAt']);
+      allow delete: if request.auth != null && request.auth.uid == userId;
 
       // BOOKMARKS SUBCOLLECTION
       match /bookmarks/{bookmarkId} {
@@ -15,8 +20,15 @@ service cloud.firestore {
 
       // QUIZ HISTORY SUBCOLLECTION
       match /quizHistory/{attemptId} {
-        // Users can only read and create/update/delete their own quiz history
-        allow read, write: if request.auth != null && request.auth.uid == userId;
+        allow read: if request.auth != null && request.auth.uid == userId;
+        allow create: if request.auth != null
+          && request.auth.uid == userId
+          && request.resource.data.score is int
+          && request.resource.data.score >= 0
+          && request.resource.data.totalQuestions is int
+          && request.resource.data.totalQuestions > 0
+          && request.resource.data.score <= request.resource.data.totalQuestions;
+        allow update, delete: if false;
       }
     }
 
