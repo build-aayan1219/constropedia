@@ -6,9 +6,10 @@
  *   node import_articles.js --apply     (imports 99 new articles, preserves articles/cement, removes legacy duplicate Cement)
  */
 
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
-const { Firestore, FieldValue } = require(
+const { Firestore } = require(
   path.resolve(__dirname, '../firebase_import/node_modules/@google-cloud/firestore')
 );
 
@@ -83,58 +84,60 @@ function validateArticles(articles) {
   return { errors, categoryCounts };
 }
 
+async function computeMixtureChecksum(db) {
+  const snap = await db.collection('articles').doc('cement').collection('mixtureData').get();
+  const hash = crypto.createHash('sha256');
+  const docs = snap.docs.slice().sort((a, b) => a.id.localeCompare(b.id));
+  for (const d of docs) {
+    hash.update(d.id + JSON.stringify(d.data()));
+  }
+  return { count: snap.size, sha256: hash.digest('hex') };
+}
+
 async function applyToFirestore(articles) {
   const db = new Firestore({ projectId: PROJECT_ID });
-  const toImport = articles.filter((a) => !a.preserveExisting);
 
-  console.log(`[Firestore] Importing ${toImport.length} curated articles (preserving articles/cement)...`);
+  // Preflight: mixtureData checksum
+  const preMix = await computeMixtureChecksum(db);
+  console.log(`[Preflight] mixtureData: ${preMix.count} records, sha256=${preMix.sha256}`);
 
-  // Batch writes in chunks of 400
+  console.log(`[Firestore] Updating description & content on ${articles.length} existing articles using batch.update()...`);
+
   const chunkSize = 400;
-  for (let i = 0; i < toImport.length; i += chunkSize) {
+  for (let i = 0; i < articles.length; i += chunkSize) {
     const batch = db.batch();
-    const chunk = toImport.slice(i, i + chunkSize);
+    const chunk = articles.slice(i, i + chunkSize);
     for (const art of chunk) {
       const ref = db.collection('articles').doc(art.id);
-      batch.set(
-        ref,
-        {
-          title: art.title,
-          category: art.category,
-          description: art.description,
-          content: art.content,
-          imageUrl: '', // Empty until Firebase Storage bucket is provisioned
-          createdAt: FieldValue.serverTimestamp(),
-        },
-        { merge: true }
-      );
+      batch.update(ref, {
+        description: art.description,
+        content: art.content,
+      });
     }
     await batch.commit();
-    console.log(`[Firestore] Committed ${Math.min(i + chunkSize, toImport.length)} / ${toImport.length}`);
+    console.log(`[Firestore] Committed ${Math.min(i + chunkSize, articles.length)} / ${articles.length}`);
   }
 
-  // Safely remove legacy duplicate Cement document (already backed up in backup_articles.json)
-  const legacyRef = db.collection('articles').doc(LEGACY_CEMENT_ID);
-  const legacySnap = await legacyRef.get();
-  if (legacySnap.exists) {
-    await legacyRef.delete();
-    console.log(`[Firestore] Deleted legacy duplicate Cement doc: ${LEGACY_CEMENT_ID}`);
-  } else {
-    console.log(`[Firestore] Legacy duplicate Cement doc ${LEGACY_CEMENT_ID} already absent.`);
-  }
-
-  // Post-import verification
+  // Post-update live verification
   const verifySnap = await db.collection('articles').get();
   const byCat = {};
+  let liveWords = 0;
+  let refsAtEnd = 0;
   for (const doc of verifySnap.docs) {
-    const cat = doc.data().category || '(none)';
+    const d = doc.data();
+    const cat = d.category || '(none)';
     byCat[cat] = (byCat[cat] || 0) + 1;
+    const c = (d.content || '').trim();
+    liveWords += c.split(/\s+/).filter(Boolean).length;
+    const lastH = c.lastIndexOf('\n## ');
+    if (lastH !== -1 && c.slice(lastH).startsWith('\n## References')) {
+      refsAtEnd++;
+    }
   }
-  console.log(`[Verify] Live articles count: ${verifySnap.size}`);
+  const postMix = await computeMixtureChecksum(db);
+  console.log(`[Verify] Live articles: ${verifySnap.size}, Live words: ${liveWords}, Refs at end: ${refsAtEnd}/${verifySnap.size}`);
   console.log('[Verify] Live category counts:', byCat);
-
-  const mixCountSnap = await db.collection('articles').doc('cement').collection('mixtureData').count().get();
-  console.log(`[Verify] Live articles/cement/mixtureData count: ${mixCountSnap.data().count}`);
+  console.log(`[Verify] Post mixtureData: ${postMix.count} records, sha256=${postMix.sha256}, match=${preMix.sha256 === postMix.sha256}`);
 }
 
 async function main() {

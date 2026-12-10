@@ -9,12 +9,14 @@ class ArticleImageResolver {
 
   static String? localAssetPathForArticle(String articleId) {
     final id = articleId.trim();
-    if (id.isEmpty || id == 'cement') return null;
+    if (id.isEmpty) return null;
     return 'assets/images/articles/$id.jpg';
   }
 
   static String? localAssetPathForComponent(String fieldName) {
     switch (fieldName) {
+      case 'cement':
+        return 'assets/images/articles/cement.jpg';
       case 'blastFurnaceSlag':
         return 'assets/images/articles/mat_ggbs.jpg';
       case 'flyAsh':
@@ -54,26 +56,18 @@ class ArticleImageView extends StatelessWidget {
         ? url
         : ArticleImageResolver.localAssetPathForArticle(article.id);
 
-    if (isNetwork) {
+    // Local approved asset takes precedence (e.g. cement.jpg over legacy URL)
+    if (localAsset != null) {
       return ClipRRect(
         borderRadius: BorderRadius.circular(borderRadius),
-        child: Image.network(
-          url,
+        child: Image.asset(
+          localAsset,
           width: double.infinity,
           height: height,
           fit: BoxFit.cover,
-          loadingBuilder: (context, child, loadingProgress) {
-            if (loadingProgress == null) return child;
-            return Container(
-              width: double.infinity,
-              height: height,
-              color: Theme.of(context).colorScheme.surfaceContainerHighest,
-              child: const Center(child: CircularProgressIndicator()),
-            );
-          },
           errorBuilder: (context, error, stackTrace) {
-            if (localAsset != null) {
-              return _buildAssetImage(context, localAsset);
+            if (isNetwork) {
+              return _buildNetworkImage(context, url);
             }
             return const SizedBox.shrink();
           },
@@ -81,22 +75,31 @@ class ArticleImageView extends StatelessWidget {
       );
     }
 
-    if (localAsset != null) {
+    if (isNetwork) {
       return ClipRRect(
         borderRadius: BorderRadius.circular(borderRadius),
-        child: _buildAssetImage(context, localAsset),
+        child: _buildNetworkImage(context, url),
       );
     }
 
     return const SizedBox.shrink();
   }
 
-  Widget _buildAssetImage(BuildContext context, String assetPath) {
-    return Image.asset(
-      assetPath,
+  Widget _buildNetworkImage(BuildContext context, String url) {
+    return Image.network(
+      url,
       width: double.infinity,
       height: height,
       fit: BoxFit.cover,
+      loadingBuilder: (context, child, loadingProgress) {
+        if (loadingProgress == null) return child;
+        return Container(
+          width: double.infinity,
+          height: height,
+          color: Theme.of(context).colorScheme.surfaceContainerHighest,
+          child: const Center(child: CircularProgressIndicator()),
+        );
+      },
       errorBuilder: (context, error, stackTrace) => const SizedBox.shrink(),
     );
   }

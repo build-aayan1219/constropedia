@@ -1,23 +1,5 @@
 [
   {
-    "id": "ChbQ7oq9conVb3Cp45Pt",
-    "data": {
-      "imageUrl": "--",
-      "keyPoints": [
-        "Used as a binding material",
-        "Used in concrete and mortar",
-        "Available in different grades"
-      ],
-      "title": "Cement",
-      "category": "Material",
-      "definition": "Cement is a binding material commonly used in construction to hold other materials together and to produce concrete and mortar.",
-      "createdAt": {
-        "_seconds": 1788096137,
-        "_nanoseconds": 0
-      }
-    }
-  },
-  {
     "id": "cement",
     "data": {
       "title": "Cement",
@@ -29,6 +11,1392 @@
         "_seconds": 1789493072,
         "_nanoseconds": 384000000
       }
+    }
+  },
+  {
+    "id": "fin_acoustic_treatment",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Sound-absorbing perforated, mineral-fibre, and fabric-wrapped panels controlling reverberation.",
+      "category": "Finishing",
+      "title": "Acoustic Wall and Ceiling Panels",
+      "content": "## Introduction and Definition\nAcoustic finishes reduce echo and reverberation time in auditoriums, offices, and classrooms using porous sound-absorbing materials (rockwool, glasswool, perforated wood/gypsum).\n\n## Key Metric\n- **NRC (Noise Reduction Coefficient):** 0.0 (reflective) to 1.0 (fully absorptive).\n\n## References\n- IS 2526:1963 — Code of Practice for Acoustical Design of Auditoriums and Conference Halls"
+    }
+  },
+  {
+    "id": "fin_anti_skid_paving",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Precast high-strength concrete blocks laid on a compacted sand bed for driveways and walkways.",
+      "category": "Finishing",
+      "title": "Interlocking Concrete Paver Blocks",
+      "content": "## Introduction and Definition\nInterlocking concrete paver blocks (ICPB) form flexible, permeable, and easily repairable external pavements.\n\n## Practical Considerations\n- Lay over a compacted WMM/GSB sub-base and 30–50 mm river sand bedding layer; compact with a plate vibrator and sweep jointing sand into gaps.\n\n## References\n- IS 15658:2021 — Precast Concrete Blocks for Paving"
+    }
+  },
+  {
+    "id": "fin_bathroom_waterproofing",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Multi-layer waterproofing of bathroom sunken slabs, walls, and floor traps prior to tiling.",
+      "category": "Finishing",
+      "title": "Wet-Area and Sunken Slab Waterproofing",
+      "content": "## Introduction and Definition\nWet-area waterproofing prevents seepage from bathrooms and utility balconies into lower-floor slabs.\n\n## Execution Sequence\n1. Clean sunken slab, grout aroundnahani/floor-trap sleeves with non-shrink grout.\n2. Apply 2 coats of flexible polymer-cementitious or PU coating (up to 300 mm on walls, 1800 mm in shower zone).\n3. Conduct a 48-hour ponding test before filling sunken area with lightweight cinder/foam concrete.\n\n## References\n- IS 3067:1988 — Damp-Proofing and Waterproofing"
+    }
+  },
+  {
+    "id": "fin_cement_plastering",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Applying a protective and smooth cement-sand mortar coat over masonry and concrete walls.",
+      "category": "Finishing",
+      "title": "Cement Plastering and Rendering",
+      "content": "## Introduction and Definition\nCement plastering covers uneven masonry and RCC surfaces with a uniform mortar layer (typically 1:4 or 1:6 cement:sand) to protect against weathering and prepare for painting.\n\n## Practical Considerations and Safety\n- Hack (roughen) smooth RCC surfaces and apply chicken/fibreglass mesh at masonry-RCC junctions to prevent shrinkage cracks.\n- Cure plaster for at least 7 days.\n\n## References\n- IS 1661:1972 — Code of Practice for Application of Cement and Cement-Lime Plaster Finishes"
+    }
+  },
+  {
+    "id": "fin_ceramic_vitrified_tiles",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Kiln-fired clay and porcelain floor/wall tiles offering durability and low water absorption.",
+      "category": "Finishing",
+      "title": "Ceramic and Vitrified Floor Tiling",
+      "content": "## Introduction and Definition\n- **Ceramic Tiles:** Porous clay body with a glazed surface; suited for walls and light-traffic floors.\n- **Vitrified Tiles (GVT/PGVT/Full-Body):** Fired at high temperatures with < 0.5% water absorption for high-traffic floors.\n\n## Practical Considerations\n- Use notched trowels and tile spacers (2–3 mm) with polymer-modified adhesives for large-format vitrified tiles.\n\n## References\n- IS 15622:2017 — Pressed Ceramic Tiles Specification"
+    }
+  },
+  {
+    "id": "fin_external_cladding",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Ventilated exterior cladding systems using Aluminium Composite Panels or dry-fixed natural stone.",
+      "category": "Finishing",
+      "title": "ACP and Stone Facade Cladding",
+      "content": "## Introduction and Definition\nExternal cladding protects building facades from rain and solar radiation while providing architectural expression.\n\n## Practical Considerations\n- Use fire-retardant (FR) core ACP panels for high-rise facades.\n- Anchor stone cladding mechanically with SS 304/316 cramps rather than relying solely on mortar.\n\n## References\n- NBC 2016 (Part 4) — Fire and Life Safety for Facade Cladding"
+    }
+  },
+  {
+    "id": "fin_false_ceilings",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Suspended secondary ceilings concealing MEP services while improving acoustics and lighting.",
+      "category": "Finishing",
+      "title": "Gypsum and Grid False Ceilings",
+      "content": "## Introduction and Definition\nFalse ceilings hang below the structural slab on galvanized steel framing to conceal ducts, wiring, and sprinkler pipes.\n\n## Types\n- **Monolithic Gypsum Board Ceiling:** Seamless joint-taped finish.\n- **Modular Mineral-Fibre / Metal Grid (600×600 mm):** Easy access to above-ceiling services.\n\n## References\n- IS 2095 (Part 1):2011 — Gypsum Plaster Boards"
+    }
+  },
+  {
+    "id": "fin_gypsum_plaster",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Single-coat hemihydrate gypsum plaster for smooth, rapid interior wall and ceiling finishes.",
+      "category": "Finishing",
+      "title": "Gypsum Plastering",
+      "content": "## Introduction and Definition\nGypsum plaster (CaSO₄·½H₂O) is a lightweight, fast-setting interior plaster applied directly over brick, block, or RCC without water curing.\n\n## Advantages and Limitations\n- **Advantages:** Smooth paint-ready finish, no water curing, low thermal conductivity.\n- **Limitations:** Not suitable for wet areas (bathrooms, external walls) due to moisture sensitivity.\n\n## References\n- IS 2547 (Part 1):1976 — Gypsum Building Plaster"
+    }
+  },
+  {
+    "id": "fin_interior_exterior_paints",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Water-based polymer coatings protecting and decorating interior and exterior building surfaces.",
+      "category": "Finishing",
+      "title": "Interior and Exterior Emulsion Paints",
+      "content": "## Introduction and Definition\nEmulsion paints use acrylic or vinyl polymer binders dispersed in water, offering low VOCs, fast drying, and colour retention.\n\n## Practical Considerations\n- Apply an alkali-resistant primer on fresh plaster before topcoats.\n- Ensure wall moisture is below ~12% before painting.\n\n## References\n- IS 15489:2013 — Plastic Emulsion Paint Specification"
+    }
+  },
+  {
+    "id": "fin_modular_electrical_trim",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Chased PVC conduits, modular switchboards, and earthing terminations for safe building power.",
+      "category": "Finishing",
+      "title": "Concealed Electrical Conduiting and Trim",
+      "content": "## Introduction and Definition\nConcealed wiring runs through heavy-duty PVC conduits chased into masonry before plastering, followed by wire pulling and modular faceplate installation after painting.\n\n## Practical Considerations\n- Maintain separate conduits for power and low-voltage data/TV lines.\n- Test earth continuity and RCCB/ELCB tripping before energizing.\n\n## References\n- IS 732:2019 — Code of Practice for Electrical Wiring Installations"
+    }
+  },
+  {
+    "id": "fin_natural_stone_flooring",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Natural igneous and metamorphic stone slabs used for durable, high-end floors and countertops.",
+      "category": "Finishing",
+      "title": "Granite and Marble Stone Flooring",
+      "content": "## Introduction and Definition\n- **Granite:** Hard, dense igneous rock; scratch- and acid-resistant (ideal for kitchens and heavy traffic).\n- **Marble:** Softer metamorphic limestone; prized for veining, requires sealing against stains.\n\n## Practical Considerations\n- Use white cement or non-staining adhesives under light-coloured marble.\n\n## References\n- IS 1443:1972 — Code of Practice for Laying and Finishing of Cement Concrete Flooring Tiles / Natural Stone"
+    }
+  },
+  {
+    "id": "fin_sanitaryware_fixtures",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Vitreous china water closets, basins, and chrome-plated brass fittings installed at final fix.",
+      "category": "Finishing",
+      "title": "Sanitaryware and Plumbing Fixtures",
+      "content": "## Introduction and Definition\nSanitaryware fixtures are installed during the final finishing stage after tiling and waterproofing are complete.\n\n## Practical Considerations\n- Verify rough-in trap distances (S-trap/P-trap) before tiling.\n- Seal fixture perimeters with anti-fungal sanitary silicone.\n\n## References\n- IS 2556 — Vitreous Sanitary Appliances (Vitreous China)"
+    }
+  },
+  {
+    "id": "fin_skirting_dado",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Protective lower-wall tile or stone bands shielding walls from mop water and impact.",
+      "category": "Finishing",
+      "title": "Skirting and Wall Dado Work",
+      "content": "## Introduction and Definition\nSkirting (typically 75–100 mm high) forms the junction between floor and wall, while dado (900–2100 mm high) protects wet-area and corridor walls.\n\n## Practical Considerations\n- Align skirting joints with floor tile joints and finish top edges flush or with a neat bevel.\n\n## References\n- CPWD Specifications — Flooring and Dado"
+    }
+  },
+  {
+    "id": "fin_terrace_heat_insulation",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Sloped roof waterproofing and thermal-insulation systems protecting top slabs from rain and solar heat.",
+      "category": "Finishing",
+      "title": "Terrace Waterproofing and Brickbat Coba",
+      "content": "## Introduction and Definition\nBrickbat coba consists of broken brickbats laid in waterproofed cement mortar to a 1:80–1:100 slope toward rainwater outlets, topped with a smooth jointless IPS finish.\n\n## Practical Considerations\n- Tuck waterproofing termination into a 25×25 mm chase (groove) in parapet walls.\n\n## References\n- CPWD Specifications — Terrace Waterproofing"
+    }
+  },
+  {
+    "id": "fin_terrazzo_epoxy_flooring",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Seamless, abrasion-resistant flooring systems for commercial lobbies, hospitals, and factories.",
+      "category": "Finishing",
+      "title": "Terrazzo and Industrial Epoxy Flooring",
+      "content": "## Introduction and Definition\n- **Terrazzo:** Marble/granite chips embedded in cement or epoxy matrix, ground and polished.\n- **Epoxy Flooring:** Self-levelling thermosetting resin floor offering chemical resistance and dust-free hygiene.\n\n## Practical Considerations\n- Ensure concrete slab has a vapour barrier and moisture < 4% before applying epoxy.\n\n## References\n- IS 2114:1984 — Code of Practice for Laying In-Situ Terrazzo Floor Finish"
+    }
+  },
+  {
+    "id": "fin_tile_adhesives_grouts",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Thin-bed cementitious and epoxy adhesives engineered for high-bond tile and stone installation.",
+      "category": "Finishing",
+      "title": "Polymer-Modified Tile Adhesives and Grouts",
+      "content": "## Introduction and Definition\nPolymer-modified tile adhesives replace thick sand-cement beds for low-porosity vitrified tiles and large slabs.\n\n## Classification (IS 15477)\n- **Type 1 / 2:** Standard & improved cementitious adhesives.\n- **Type 3 / 4:** High-deformability adhesives for facades and heavy-duty floors.\n\n## References\n- IS 15477:2019 — Adhesives for Use with Ceramic, Mosaic and Stone Tiles"
+    }
+  },
+  {
+    "id": "fin_upvc_aluminum_windows",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Weather-sealed fenestration systems engineered for wind load, acoustic insulation, and thermal efficiency.",
+      "category": "Finishing",
+      "title": "uPVC and Aluminium Window Systems",
+      "content": "## Introduction and Definition\nModern window frames use multi-chambered uPVC (reinforced with galvanized steel) or thermally broken/anodized aluminium profiles with EPDM gaskets.\n\n## Practical Considerations\n- Provide weep slots in bottom tracks for rainwater drainage and seal perimeter gaps with neutral-cure silicone.\n\n## References\n- IS 1948 / EN 12608 — Aluminium and uPVC Window Profiles"
+    }
+  },
+  {
+    "id": "fin_wall_putty",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Fine levelling compounds applied over plaster to fill pinholes before painting.",
+      "category": "Finishing",
+      "title": "Acrylic and Cement-Based Wall Putty",
+      "content": "## Introduction and Definition\nWall putty provides a smooth, uniform, white base coat over plastered walls, improving paint coverage and adhesion.\n\n## Types\n- **White Cement-Based Putty:** Water-resistant; suitable for both interior and exterior walls.\n- **Acrylic Putty:** Ready-to-use paste for dry interior walls.\n\n## Practical Considerations\n- Apply in two thin coats (total ≤ 1.5 mm) and sand lightly with fine abrasive paper.\n\n## References\n- Manufacturer technical data sheets; IS 15477 / IS 2395 painting preparation guidelines"
+    }
+  },
+  {
+    "id": "fin_wood_polishing",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Surface preparation and protective clear/tinted coatings for interior timber and veneers.",
+      "category": "Finishing",
+      "title": "Wood Primers, Stains, and Melamine Polish",
+      "content": "## Introduction and Definition\nWood polishing seals timber pores, enhances natural grain, and protects against moisture and scratches.\n\n## Types\n- **French Polish (Shellac), Melamine, and Polyurethane (PU) Clear Coats.**\n\n## Practical Considerations\n- Sand along the wood grain (120 → 220 → 320 grit) and ensure adequate ventilation during spray application.\n\n## References\n- IS 2338 — Code of Practice for Finishing of Wood and Wood-Based Materials"
+    }
+  },
+  {
+    "id": "fin_wooden_doors_frames",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Engineered solid-core or cellular-core door shutters paired with seasoned timber or WPC frames.",
+      "category": "Finishing",
+      "title": "Flush Doors and Timber Frames",
+      "content": "## Introduction and Definition\nFlush doors have flat face veneers bonded over a solid blockboard, particleboard, or honeycomb core, offering dimensional stability.\n\n## Practical Considerations\n- Apply wood preservative/anti-termite treatment to the concealed back of timber frames before fixing.\n\n## References\n- IS 2202 (Part 1):1999 — Wooden Flush Door Shutters (Solid Core Type)"
+    }
+  },
+  {
+    "id": "mat_aac_blocks",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Lightweight, cellular precast masonry blocks cured in high-pressure steam autoclaves.",
+      "category": "Materials",
+      "title": "Autoclaved Aerated Concrete (AAC) Blocks",
+      "content": "## Introduction and Definition\nAAC blocks are lightweight precast foam-concrete units made from fly ash or quartz sand, lime, cement, gypsum, water, and a small amount of aluminium powder that creates microscopic air pores.\n\n## Properties and Characteristics\n- Dry density: Typically 550–650 kg/m³ (about one-third the weight of clay bricks).\n- Compressive strength: Commonly 3.0–4.5 MPa (IS 2185 Part 3).\n- Low thermal conductivity and high fire resistance.\n\n## Construction Applications\n- Non-load-bearing infill walls in multi-storey RCC buildings\n- Acoustic and thermally insulated interior partitions\n\n## Advantages and Limitations\n- **Advantages:** Reduces structural dead load, speeds up masonry with thin-bed adhesive, and cuts easily.\n- **Limitations:** Lower pull-out strength for heavy wall fixtures without specialized anchors; brittle if mishandled.\n\n## Practical Considerations and Safety\n- Use polymer-modified thin-bed block joining mortar (3–4 mm joint) rather than thick cement mortar.\n- Provide RCC sill and lintel bands to prevent shrinkage cracking.\n\n## References\n- IS 2185 (Part 3):1984 — Autoclaved Cellular Concrete Blocks"
+    }
+  },
+  {
+    "id": "mat_aluminum_sections",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Lightweight extruded aluminium alloys used for windows, curtain walls, and facade framing.",
+      "category": "Materials",
+      "title": "Architectural Aluminium Sections",
+      "content": "## Introduction and Definition\nArchitectural aluminium sections are extruded from corrosion-resistant aluminium alloys (commonly 6063-T5/T6) and finished with anodizing or powder coating.\n\n## Properties and Characteristics\n- Density ~2.7 g/cm³ (about one-third of steel).\n- Naturally forms a protective oxide film; does not rust.\n\n## Construction Applications\n- Sliding and casement window frames, curtain wall mullions, and partition framing\n\n## Practical Considerations and Safety\n- Isolate aluminium from direct contact with wet cement/alkalis or dissimilar metals (steel/copper) using dielectric tapes to prevent galvanic corrosion.\n\n## References\n- IS 733:1983 — Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections"
+    }
+  },
+  {
+    "id": "mat_architectural_glass",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Processed flat glass products engineered for daylighting, thermal control, and impact safety.",
+      "category": "Materials",
+      "title": "Architectural and Toughened Glass",
+      "content": "## Introduction and Definition\nArchitectural glass is manufactured using the float process and subsequently heat-treated, laminated, or coated to meet structural, acoustic, and energy-efficiency requirements.\n\n## Types and Classification\n- **Annealed (Float) Glass:** Standard glass; breaks into sharp shards.\n- **Toughened (Tempered) Glass:** 4–5× stronger; shatters into small blunt granules.\n- **Laminated Safety Glass:** Two panes bonded with a PVB/SGP interlayer; remains intact when cracked.\n- **Double-Glazed Units (DGU):** Sealed air/argon cavity for thermal and acoustic insulation.\n\n## Construction Applications\n- Curtain walls, windows, balustrades, skylights, and office partitions\n\n## Practical Considerations and Safety\n- Toughened glass cannot be cut or drilled after tempering.\n- Use suction lifters and cut-resistant gloves during installation.\n\n## References\n- IS 2553 (Part 1):2018 — Safety Glass Specification"
+    }
+  },
+  {
+    "id": "mat_bitumen_asphalt",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Viscous petroleum binder used in road pavements, damp-proof courses, and roof waterproofing.",
+      "category": "Materials",
+      "title": "Bitumen and Asphaltic Materials",
+      "content": "## Introduction and Definition\nBitumen is a dark, viscous hydrocarbon binder obtained from crude oil refining. When mixed with graded mineral aggregates, it forms asphaltic concrete for flexible pavements.\n\n## Types and Classification\n- **Viscosity Grade (VG) Bitumen:** VG-10, VG-20, VG-30, VG-40 (IS 73).\n- **Bitumen Emulsions & Cutbacks:** Liquid forms for cold tack coats and prime coats.\n- **Polymer Modified Bitumen (PMB):** Enhanced rutting and fatigue resistance.\n\n## Construction Applications\n- Flexible road wearing courses (BC, DBM) and surface dressing\n- Damp-proof courses (DPC) andAPP/SBS waterproofing membranes\n\n## Practical Considerations and Safety\n- Control heating temperatures strictly to prevent binder oxidation.\n- Use heat-resistant gloves, aprons, and face shields when handling hot bitumen.\n\n## References\n- IS 73:2013 — Paving Bitumen Specification"
+    }
+  },
+  {
+    "id": "mat_chemical_admixtures",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Chemical compounds added in small dosages to modify fresh or hardened concrete properties.",
+      "category": "Materials",
+      "title": "Concrete Chemical Admixtures",
+      "content": "## Introduction and Definition\nChemical admixtures are ingredients other than water, aggregates, and cementitious materials added to concrete immediately before or during mixing to tailor workability, setting time, or durability.\n\n## Types and Classification\n- **Plasticizers & Superplasticizers (HRWR):** Naphthalene, lignosulfonate, or polycarboxylate ether (PCE) based water reducers.\n- **Retarders:** Delay setting time for hot-weather concreting or long transit.\n- **Accelerators:** Speed up early strength gain in cold weather.\n- **Air-Entraining & Waterproofing Admixtures:** Improve freeze-thaw resistance and reduce permeability.\n\n## Construction Applications\n- Pumping concrete to high-rise floors\n- Self-compacting concrete (SCC) and congested reinforcement zones\n\n## Advantages and Limitations\n- **Advantages:** Enables low water-cement ratios without sacrificing workability.\n- **Limitations:** Overdosing can cause segregation, bleeding, or severe retardation.\n\n## Practical Considerations and Safety\n- Conduct trial mixes to verify compatibility with the specific cement.\n- Dispense accurately by weight/volume; never add directly onto dry cement.\n\n## References\n- IS 9103:1999 — Concrete Admixtures Specification"
+    }
+  },
+  {
+    "id": "mat_clay_bricks",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Traditional kiln-fired clay masonry units used for load-bearing walls, partitions, and foundations.",
+      "category": "Materials",
+      "title": "Burnt Clay Bricks",
+      "content": "## Introduction and Definition\nBurnt clay bricks are rectangular masonry units moulded from suitable clay, dried, and fired in kilns to achieve strength, durability, and weather resistance.\n\n## Types and Classification\n- **First-Class Bricks:** Uniform size, sharp edges, metallic ringing sound, water absorption ≤ 20%.\n- **Second- & Third-Class Bricks:** Minor shape/colour variations; used for hidden or temporary work.\n- **Perforated & Hollow Clay Bricks:** Lighter units with improved thermal insulation.\n\n## Properties and Characteristics\n- Standard modular size in India: 190 × 90 × 90 mm (nominal 200 × 100 × 100 mm with mortar).\n- Minimum compressive strength: 3.5 MPa (Class 3.5) up to 35 MPa (IS 1077).\n\n## Construction Applications\n- Partition and infill walls in framed structures\n- Load-bearing masonry, boundary walls, and brickbat coba waterproofing\n\n## Advantages and Limitations\n- **Advantages:** Good fire resistance, local availability, and thermal mass.\n- **Limitations:** Heavy dead load, high water absorption, and topsoil depletion.\n\n## Practical Considerations and Safety\n- Soak bricks in water before laying so they do not absorb water from mortar.\n- Lay with frogs facing upward to form a mortar key.\n\n## References\n- IS 1077:1992 — Common Burnt Clay Building Bricks"
+    }
+  },
+  {
+    "id": "mat_concrete_aggregates",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Inert granular materials such as crushed stone, gravel, and sand that form 60–75% of concrete volume.",
+      "category": "Materials",
+      "title": "Coarse and Fine Aggregates",
+      "content": "## Introduction and Definition\nAggregates are granular mineral materials—sand, gravel, or crushed rock—bound together by cement paste to form concrete or mortar. They provide dimensional stability, wear resistance, and economy.\n\n## Types and Classification\n- **Fine Aggregate:** Particles passing a 4.75 mm IS sieve (natural river sand, manufactured sand / M-sand).\n- **Coarse Aggregate:** Particles retained on a 4.75 mm IS sieve (typically 10 mm, 20 mm, and 40 mm nominal sizes).\n- **By Shape:** Rounded, irregular, angular, flaky, and elongated.\n\n## Properties and Characteristics\n- Grading: Well-graded aggregates minimize voids and cement paste demand.\n- Specific gravity: Typically 2.60–2.80 for normal-weight granite/basalt aggregates.\n- Silt/clay content: Should be within permissible limits (IS 383) to avoid weak bond.\n\n## Construction Applications\n- Structural concrete mixes (20 mm down graded coarse aggregate)\n- Plastering and masonry mortar (Zone II/III fine sand)\n- Road base, sub-base, and railway ballast\n\n## Advantages and Limitations\n- **Advantages:** Reduces shrinkage and heat of hydration compared to neat cement paste.\n- **Limitations:** Flaky/elongated particles reduce workability; alkali-reactive aggregates can cause long-term expansion.\n\n## Practical Considerations and Safety\n- Wash dusty aggregates and control surface moisture before batching.\n- Store different size fractions separately to prevent segregation.\n\n## References\n- IS 383:2016 — Coarse and Fine Aggregate for Concrete\n- IS 2386 (Parts 1–8) — Methods of Test for Aggregates"
+    }
+  },
+  {
+    "id": "mat_construction_water",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Clean water free from deleterious impurities used for concrete hydration, mortar mixing, and curing.",
+      "category": "Materials",
+      "title": "Mixing and Curing Water",
+      "content": "## Introduction and Definition\nWater is an essential reactant in cement hydration and provides the fluidity needed for mixing and placing concrete. Generally, water fit for drinking (potable water) is suitable for making concrete.\n\n## Properties and Characteristics\n- **pH Value:** Not less than 6.0 (IS 456:2000).\n- **Permissible Limits:** Strict limits on chlorides (≤ 500 mg/L for RCC), sulfates (≤ 400 mg/L), suspended solids (≤ 2000 mg/L), and organic matter.\n\n## Construction Applications\n- Batching structural concrete and masonry mortar\n- Moist curing of slabs, columns, and plastered surfaces\n\n## Advantages and Limitations\n- **Limitations:** Seawater or brackish water accelerates steel reinforcement corrosion and causes efflorescence.\n\n## Practical Considerations and Safety\n- Test borewell or site water in a laboratory before starting concreting.\n- Use the same clean water source for curing to avoid staining.\n\n## References\n- IS 456:2000 (Clause 5.4) — Water Quality Requirements"
+    }
+  },
+  {
+    "id": "mat_epoxy_grouts",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "High-strength polymer and cementitious grouts used for precision anchoring, baseplates, and repairs.",
+      "category": "Materials",
+      "title": "Epoxy Resins and Non-Shrink Grouts",
+      "content": "## Introduction and Definition\nEpoxy resins and non-shrink cementitious grouts are specialized materials formulated to fill voids without shrinkage, achieving high early compressive and bond strengths.\n\n## Types and Classification\n- **Non-Shrink Cementitious Grout:** Free-flowing, expansive grout for machine baseplates and column pockets.\n- **Epoxy Grout / Injection Resin:** Two- or three-component thermosetting polymer for chemical resistance, rebar anchoring, and structural crack injection.\n\n## Construction Applications\n- Grouting steel column baseplates and heavy machinery\n- Post-installed chemical anchors and structural concrete repair\n\n## Practical Considerations and Safety\n- Strictly observe pot life and mixing ratios; wear nitrile gloves and eye protection.\n\n## References\n- ASTM C1107 — Packaged Dry, Hydraulic-Cement Grout (Nonshrink)"
+    }
+  },
+  {
+    "id": "mat_fly_ash",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "A fine industrial byproduct from coal-fired power plants used as a supplementary cementitious material.",
+      "category": "Materials",
+      "title": "Fly Ash (Pozzolanic Material)",
+      "content": "## Introduction and Definition\nFly ash is a finely divided pozzolanic residue captured from the flue gases of pulverized coal combustion. In the presence of moisture, its siliceous and aluminous glass reacts with calcium hydroxide released during cement hydration to form additional C-S-H gel.\n\n## Types and Classification\n- **Class F (Siliceous):** Low-calcium fly ash (< 10% CaO), primarily pozzolanic.\n- **Class C (Calcareous):** High-calcium fly ash (> 10% CaO), exhibiting both pozzolanic and self-cementing properties.\n\n## Properties and Characteristics\n- Spherical particle morphology improves concrete workability and pumpability.\n- Reduces heat of hydration and long-term permeability.\n\n## Construction Applications\n- Partial replacement of OPC (typically 15–35%) in structural and mass concrete\n- Manufacture of PPC, fly ash bricks, and AAC blocks\n\n## Advantages and Limitations\n- **Advantages:** Enhances later-age strength, sulfate resistance, and sustainability.\n- **Limitations:** Slower early-age strength gain; requires diligent curing.\n\n## Practical Considerations and Safety\n- Verify loss on ignition (LOI) and fineness per IS 3812.\n- Use dust masks during bulk handling.\n\n## References\n- IS 3812 (Part 1):2013 — Pulverized Fuel Ash for Use as Pozzolana"
+    }
+  },
+  {
+    "id": "mat_geotextiles",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Permeable synthetic fabrics used in civil engineering for soil separation, filtration, and reinforcement.",
+      "category": "Materials",
+      "title": "Geotextiles and Geosynthetics",
+      "content": "## Introduction and Definition\nGeotextiles are permeable polymeric fabrics (typically polypropylene or polyester) placed in contact with soil, rock, or earth to improve geotechnical performance.\n\n## Types and Classification\n- **Woven Geotextiles:** High tensile strength for soil reinforcement and stabilization.\n- **Non-Woven (Needle-Punched):** High permeability for filtration and drainage.\n- **Geogrids & Geomembranes:** Related geosynthetics for retaining walls and landfill liners.\n\n## Construction Applications\n- Subgrade separation beneath roads and railway tracks\n- French drains,gabion backfills, and erosion control\n\n## Practical Considerations and Safety\n- Overlap adjacent rolls by at least 300–500 mm or sew seams.\n- Avoid dragging heavy equipment directly over exposed fabric.\n\n## References\n- IRC:SP:59 — Guidelines for Use of Geotextiles in Road Pavements"
+    }
+  },
+  {
+    "id": "mat_ggbs",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "A latent hydraulic cementitious material derived by quenching molten iron blast-furnace slag.",
+      "category": "Materials",
+      "title": "Ground Granulated Blast Furnace Slag (GGBS)",
+      "content": "## Introduction and Definition\nGGBS is produced by rapidly quenching molten slag from iron blast furnaces with water to form a glassy granulate, which is then dried and ground to cement fineness.\n\n## Properties and Characteristics\n- Latent hydraulic binder activated by Portland cement hydration.\n- Light off-white colour produces brighter architectural concrete.\n- Markedly lowers chloride ion diffusion and heat of hydration.\n\n## Construction Applications\n- Marine structures, sewage treatment plants, and foundations in aggressive soils\n- Mass concrete pours (rafts, bridge piers, dams)\n\n## Advantages and Limitations\n- **Advantages:** High durability, reduced thermal cracking, and lower embodied carbon.\n- **Limitations:** Slower early strength development in cold weather.\n\n## Practical Considerations and Safety\n- Typical replacement levels range from 25% to 70% depending on exposure class.\n- Maintain extended moist curing for optimal pore refinement.\n\n## References\n- IS 12089:1987 / IS 16714:2018 — Ground Granulated Blast Furnace Slag"
+    }
+  },
+  {
+    "id": "mat_lime_mortar",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Traditional breathable binder used in heritage conservation, masonry, and lime-pozzolana plasters.",
+      "category": "Materials",
+      "title": "Hydrated Lime and Lime Mortar",
+      "content": "## Introduction and Definition\nLime is produced by calcining limestone (CaCO₃) to quicklime (CaO) and slaking it with water to form hydrated lime (Ca(OH)₂). It hardens by absorbing carbon dioxide from the air (carbonation) or by hydraulic reaction.\n\n## Types and Classification\n- **Fat / High-Calcium Lime (Class C):** High plasticity, sets by carbonation.\n- **Hydraulic Lime (Class A/B):** Contains clay impurities; sets underwater and gains higher strength.\n\n## Construction Applications\n- Restoration of heritage masonry structures\n- Bedding and pointing mortar where flexibility and breathability are required\n\n## Advantages and Limitations\n- **Advantages:** Self-healing of micro-cracks, high workability, and vapour permeability.\n- **Limitations:** Slower strength gain and lower early strength than Portland cement.\n\n## Practical Considerations and Safety\n- Quicklime slaking is strongly exothermic; wear goggles and alkali-resistant gloves.\n\n## References\n- IS 712:1984 — Specification for Building Limes"
+    }
+  },
+  {
+    "id": "mat_pvc_cpvc_pipes",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Thermoplastic piping systems used for cold water supply, hot water distribution, and drainage.",
+      "category": "Materials",
+      "title": "PVC, uPVC, and CPVC Piping",
+      "content": "## Introduction and Definition\nThermoplastic pipes have largely replaced galvanized iron in building plumbing due to their corrosion immunity, smooth bore, and ease of jointing.\n\n## Types and Classification\n- **uPVC (Unplasticized PVC):** Cold water supply and soil/waste/rainwater (SWR) drainage.\n- **CPVC (Chlorinated PVC):** Rated for hot and cold potable water up to ~82 °C (IS 15778).\n\n## Construction Applications\n- Concealed and exposed domestic water lines, SWR stacks, and electrical conduits\n\n## Practical Considerations and Safety\n- Use the correct solvent cement (uPVC vs CPVC) and allow full curing before pressure testing.\n- Protect exposed PVC pipes from prolonged UV exposure.\n\n## References\n- IS 4985:2021 — Unplasticized PVC Pipes for Water Supplies\n- IS 15778:2007 — CPVC Pipes for Potable Hot and Cold Water"
+    }
+  },
+  {
+    "id": "mat_reinforcing_steel",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "High-strength deformed steel bars embedded in concrete to resist tensile, shear, and bending stresses.",
+      "category": "Materials",
+      "title": "Reinforcing Steel (TMT & HYSD Bars)",
+      "content": "## Introduction and Definition\nConcrete is strong in compression but weak in tension. Reinforcing steel bars (rebar) are embedded in concrete to carry tensile forces, control cracking, and provide ductility.\n\n## Types and Classification\n- **TMT (Thermo-Mechanically Treated) Bars:** Fe 415, Fe 500, Fe 500D, Fe 550D, Fe 600 (IS 1786).\n- **Corrosion-Resistant Steel (CRS) & Epoxy-Coated Bars:** For coastal and aggressive environments.\n\n## Properties and Characteristics\n- Ribbed surface geometry for mechanical interlock with concrete.\n- High ductility (especially 'D' grades like Fe 500D) for seismic energy dissipation.\n- Thermal expansion coefficient closely matches concrete.\n\n## Construction Applications\n- Tension and compression reinforcement in RCC beams, columns, slabs, and footings\n- Stirrups, ties, and shear links\n\n## Advantages and Limitations\n- **Advantages:** High tensile strength, weldability (low carbon TMT), and bendability.\n- **Limitations:** Susceptible to corrosion if concrete cover is inadequate or permeable.\n\n## Practical Considerations and Safety\n- Keep bars free from loose mill scale, oil, and mud before concreting.\n- Use bar caps on exposed vertical starter bars to prevent impalement injuries.\n\n## References\n- IS 1786:2008 — High Strength Deformed Steel Bars and Wires for Concrete Reinforcement\n- IS 456:2000 — Plain and Reinforced Concrete"
+    }
+  },
+  {
+    "id": "mat_silica_fume",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "An ultrafine pozzolanic powder used to produce high-strength, low-permeability concrete.",
+      "category": "Materials",
+      "title": "Silica Fume",
+      "content": "## Introduction and Definition\nSilica fume (microsilica) is an amorphous silicon dioxide byproduct of silicon and ferrosilicon alloy production. Its particles are roughly 100 times smaller than cement grains.\n\n## Properties and Characteristics\n- Extremely high surface area (15,000–30,000 m²/kg).\n- Acts both as a micro-filler in the interfacial transition zone and a rapid pozzolan.\n\n## Construction Applications\n- High-strength concrete (M60+) for tall-building columns and long-span bridges\n- Marine, chemical-resistant, and shotcrete linings\n\n## Advantages and Limitations\n- **Advantages:**Dramatically increases compressive strength and abrasion resistance.\n- **Limitations:** Increases water demand, requiring superplasticizers; higher plastic shrinkage risk.\n\n## Practical Considerations and Safety\n- Typical dosage is 5–10% by mass of cementitious material.\n- Apply immediate fogging or curing compound after finishing to prevent plastic shrinkage cracks.\n\n## References\n- IS 15388:2003 — Silica Fume Specification"
+    }
+  },
+  {
+    "id": "mat_structural_steel",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Hot-rolled and built-up steel profiles used for frames, trusses, bridges, and industrial buildings.",
+      "category": "Materials",
+      "title": "Structural Steel Sections",
+      "content": "## Introduction and Definition\nStructural steel consists of standardized hot-rolled profiles (I-beams, channels, angles, hollow sections, and plates) engineered to carry heavy axial, flexural, and shear loads.\n\n## Types and Classification\n- **ISMB / ISWB / ISHB:** Indian Standard Medium, Wide-Flange, and Heavy Beams.\n- **ISMC / ISA:** Channels and Equal/Unequal Angles.\n- **SHS / RHS / CHS:** Square, Rectangular, and Circular Hollow Sections.\n\n## Properties and Characteristics\n- High strength-to-weight ratio (typically Grade E250 / E350 per IS 2062).\n- Uniform isotropic properties and predictable elastic-plastic behaviour.\n\n## Construction Applications\n- Industrial sheds, roof trusses, crane girders, and multi-storey steel frames\n- Bridges, transmission towers, and mezzanine floors\n\n## Advantages and Limitations\n- **Advantages:** Fast erection, prefabrication, recyclability, and long-span capability.\n- **Limitations:** Requires fireproofing and anti-corrosion coatings; susceptible to buckling in slender members.\n\n## Practical Considerations and Safety\n- Verify mill test certificates and weld quality (UT/DP testing).\n- Use fall protection and tag lines when hoisting steel members.\n\n## References\n- IS 2062:2011 — Hot Rolled Medium and High Tensile Structural Steel\n- IS 800:2007 — General Construction in Steel"
+    }
+  },
+  {
+    "id": "mat_timber_plywood",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Engineered wood panels and seasoned timber used for formwork, joinery, and structural framing.",
+      "category": "Materials",
+      "title": "Structural Timber and Marine Plywood",
+      "content": "## Introduction and Definition\nTimber and plywood are renewable construction materials. Marine and shuttering plywood (BWP/BWR grades) are cross-laminated veneer sheets bonded with phenol-formaldehyde resin to resist moisture.\n\n## Types and Classification\n- **BWP (Boiling Water Proof) / Marine Plywood:** IS 710; suitable for wet conditions.\n- **Shuttering Plywood:** IS 4990; film-faced or plain panels for concrete formwork.\n- **Seasoned Hardwood:** Sal, Teak, or Pine for frames and roof battens.\n\n## Construction Applications\n- Concrete slab and column formwork\n- Flush doors, cabinetry, and interior partitions\n\n## Advantages and Limitations\n- **Advantages:** High strength-to-weight ratio, easy workability, and multiple formwork reuses.\n- **Limitations:** Susceptible to termite attack, warping, and fire if untreated.\n\n## Practical Considerations and Safety\n- Apply shuttering release oil before concreting and seal cut edges.\n- Store flat on level bearers under cover.\n\n## References\n- IS 4990:2011 — Plywood for Concrete Shuttering Work\n- IS 710:2010 — Marine Plywood"
+    }
+  },
+  {
+    "id": "mat_waterproofing_membranes",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Sheet and liquid-applied barrier systems protecting structures from water ingress and dampness.",
+      "category": "Materials",
+      "title": "Waterproofing Membranes and Coatings",
+      "content": "## Introduction and Definition\nWaterproofing membranes form a continuous, impervious barrier over concrete or masonry to prevent moisture penetration, rebar corrosion, and interior dampness.\n\n## Types and Classification\n- **Sheet Membranes:** APP/SBS modified bituminous sheets, HDPE, and TPO/PVC membranes.\n- **Liquid-Applied Coatings:** Two-component acrylic-cementitious, polyurethane (PU), and elastomeric coatings.\n- **Crystalline Admixtures/Coatings:** Penetrate concrete pores to block water pathways.\n\n## Construction Applications\n- Basements, retaining walls, terraces, podiums, and wet areas\n\n## Practical Considerations and Safety\n- Clean, dry, and prime the substrate; provide fillets at wall-floor junctions.\n- Perform a 24–72 hour ponding test before laying protective screed.\n\n## References\n- IS 3067:1988 — Code of Practice for General Design Details and Preparatory Work for Damp-Proofing and Waterproofing"
+    }
+  },
+  {
+    "id": "saf_confined_space",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Atmospheric testing, ventilation, permit control, and standby rescue for tanks, pits, and shafts.",
+      "category": "Site Safety",
+      "title": "Confined Space Entry Procedures",
+      "content": "## Introduction and Definition\nA confined space (manhole, underground tank, sump) has limited entry/exit and is not designed for continuous occupancy, posing risks of oxygen deficiency or toxic/flammable gases.\n\n## Key Controls\n- Test O₂ (19.5–23.5%), LEL, CO, and H₂S before entry.\n- Maintain forced-air ventilation and a trained outside standby attendant.\n\n## References\n- BOCW Rules — Confined Space Entry"
+    }
+  },
+  {
+    "id": "saf_crane_rigging",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Safe load-chart verification, sling inspection, and standardized hand/radio signalling.",
+      "category": "Site Safety",
+      "title": "Crane Lifting and Rigging Signals",
+      "content": "## Introduction and Definition\nMechanical lifting operations require certified cranes, inspected slings/shackles, and a trained banksman (rigger).\n\n## Key Controls\n- Never exceed rated Safe Working Load (SWL); check wind speed limits.\n- Barricade swing radius; never walk or stand under a suspended load.\n- Use tag lines to control load rotation.\n\n## References\n- IS 13367 (Part 1) — Safe Use of Cranes"
+    }
+  },
+  {
+    "id": "saf_demolition_safety",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Structural engineering survey, utility disconnection, and top-down controlled demolition.",
+      "category": "Site Safety",
+      "title": "Safe Demolition Planning and Execution",
+      "content": "## Introduction and Definition\nDemolition requires a pre-demolition structural survey to identify load paths, prestressed tendons, and hazardous materials (asbestos).\n\n## Key Controls\n- Disconnect all water, gas, and electrical services before starting.\n- Demolish top-down floor by floor; never undermine load-bearing walls.\n\n## References\n- IS 4130:1991 — Safety Code for Demolition of Buildings"
+    }
+  },
+  {
+    "id": "saf_electrical_safety",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Earth-leakage protection, armoured cables, and proper earthing for temporary construction power.",
+      "category": "Site Safety",
+      "title": "Temporary Site Electrical Safety and ELCB",
+      "content": "## Introduction and Definition\nWet site conditions and heavy tools make temporary electrical distribution high-risk.\n\n## Key Controls\n- Mandatory 30 mA ELCB/RCCB on all distribution boards.\n- Industrial IP44/IP67 weatherproof plugs/sockets; elevate cables off wet ground.\n- Double-insulated tools and proper earthing of generators/panels.\n\n## References\n- IS 732:2019 & Central Electricity Authority (Safety) Regulations"
+    }
+  },
+  {
+    "id": "saf_emergency_evacuation",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Assembly points, alarm systems, first-aid kits, and emergency contact readiness on site.",
+      "category": "Site Safety",
+      "title": "Emergency Response and First Aid",
+      "content": "## Introduction and Definition\nEvery construction site must have a documented Emergency Response Plan (ERP) for medical emergencies, fires, structural collapses, or severe weather.\n\n## Key Elements\n- Clearly marked assembly points, emergency sirens, and stocked first-aid stations.\n- Trained first-aiders and posted emergency phone numbers.\n\n## References\n- BOCW Central Rules — First Aid and Emergency Preparedness"
+    }
+  },
+  {
+    "id": "saf_excavation_trenching",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Sloping, benching, and shoring practices preventing trench cave-ins and utility strikes.",
+      "category": "Site Safety",
+      "title": "Excavation and Trenching Shoring Safety",
+      "content": "## Introduction and Definition\nDeep trenches can collapse without warning. Before digging, locate underground utilities (cables, gas, water) and support trench walls.\n\n## Key Controls\n- Slope, bench, or shore trenches deeper than 1.2–1.5 m.\n- Keep excavated spoil at least 1.0 m back from the trench edge.\n- Provide safe ladder access within 7.5 m of workers.\n\n## References\n- IS 3764:1992 — Code of Practice for Excavation Work"
+    }
+  },
+  {
+    "id": "saf_fire_prevention",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Flammable storage, fire-extinguisher classes, and emergency access on construction sites.",
+      "category": "Site Safety",
+      "title": "Site Fire Prevention and Extinguishers",
+      "content": "## Introduction and Definition\nConstruction sites store fuels, solvents, timber, and packaging that can ignite from hot work or electrical faults.\n\n## Extinguisher Classes\n- **Class A:** Wood/paper (Water/ABC).\n- **Class B:** Flammable liquids (Foam/CO₂/ABC).\n- **Class C/Electrical:** CO₂ or Dry Chemical Powder.\n\n## References\n- IS 2190:2010 — Selection, Installation and Maintenance of First-Aid Fire Extinguishers"
+    }
+  },
+  {
+    "id": "saf_hazardous_materials",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Safe storage, labelling, spill containment, and Material Safety Data Sheet use for site chemicals.",
+      "category": "Site Safety",
+      "title": "Hazardous Material Handling and MSDS",
+      "content": "## Introduction and Definition\nConstruction chemicals—admixtures, epoxies, solvents, acids, and curing compounds—require controlled storage and handling.\n\n## Key Controls\n- Maintain an accessible MSDS/SDS binder on site.\n- Store flammables in ventilated, bunded, lockable stores away from ignition sources.\n\n## References\n- Manufacture, Storage and Import of Hazardous Chemical Rules"
+    }
+  },
+  {
+    "id": "saf_heat_stress",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Shaded rest breaks, cool drinking water, and symptom recognition during hot-weather work.",
+      "category": "Site Safety",
+      "title": "Heat Stress and Hydration Management",
+      "content": "## Introduction and Definition\nOutdoor construction workers face heat exhaustion and heat stroke in high-temperature, high-humidity conditions.\n\n## Key Controls\n- Provide cool potable water stations and shaded rest areas.\n- Schedule heavy manual tasks during cooler morning/evening hours.\n\n## References\n- NDMA Heat Wave Guidelines for Outdoor Workers"
+    }
+  },
+  {
+    "id": "saf_hot_work_permit",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Permit controls, spark containment, and fire-watch procedures for welding and gas cutting.",
+      "category": "Site Safety",
+      "title": "Hot Work Permits (Welding and Cutting)",
+      "content": "## Introduction and Definition\nHot work (arc welding, oxy-fuel cutting, grinding) generates sparks and slag capable of igniting nearby combustibles.\n\n## Key Controls\n- Clear combustibles within 10–11 m or cover with fire blankets.\n- Flashback arrestors on oxy-acetylene cylinders; upright cylinder chaining.\n- Maintain a 30–60 minute fire watch after work finishes.\n\n## References\n- IS 818:1968 — Code of Practice for Safety and Health Requirements in Electric and Gas Welding"
+    }
+  },
+  {
+    "id": "saf_housekeeping_5s",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Clear walkways, nail-free timber, and stable material stacking to prevent slips, trips, and collapses.",
+      "category": "Site Safety",
+      "title": "Site Housekeeping and Material Stacking",
+      "content": "## Introduction and Definition\nGood housekeeping eliminates trip hazards, fire fuel, and falling-object risks.\n\n## Key Practices\n- Keep corridors, stairs, and exits completely clear.\n- De-nail or bend over nails in stripped shuttering timber immediately.\n- Stack bricks/blocks on level ground within safe height limits.\n\n## References\n- IS 4082:1996 — Recommendations on Stacking and Storage of Construction Materials"
+    }
+  },
+  {
+    "id": "saf_lockout_tagout",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Physical energy isolation and personal padlocks during equipment maintenance and electrical work.",
+      "category": "Site Safety",
+      "title": "Lockout / Tagout (LOTO) Procedures",
+      "content": "## Introduction and Definition\nLOTO ensures machinery and electrical circuits are completely de-energized and cannot be accidentally restarted during servicing.\n\n## Steps\n1. Notify affected personnel and shut down equipment.\n2. Isolate all energy sources (electrical, hydraulic, pneumatic).\n3. Apply personal padlock + warning tag and verify zero energy.\n\n## References\n- OSHA 1910.147 / Industrial Electrical Isolation Best Practices"
+    }
+  },
+  {
+    "id": "saf_noise_vibration",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Hearing protection and exposure rotation for breakers, grinders, and heavy plant.",
+      "category": "Site Safety",
+      "title": "Noise and Hand-Arm Vibration Control",
+      "content": "## Introduction and Definition\nProlonged exposure to > 85 dBA noise causes permanent hearing loss, while high-vibration breakers cause Hand-Arm Vibration Syndrome (HAVS).\n\n## Key Controls\n- Provide earmuffs/earplugs in high-noise zones.\n- Rotate operators on pneumatic/rotary breakers and use anti-vibration gloves.\n\n## References\n- BOCW Central Rules — Noise and Vibration Limits"
+    }
+  },
+  {
+    "id": "saf_permit_to_work",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Formal written authorization controlling high-risk non-routine construction activities.",
+      "category": "Site Safety",
+      "title": "Permit-to-Work (PTW) Systems",
+      "content": "## Introduction and Definition\nA Permit-to-Work (PTW) is a formal safety document authorizing specific high-risk work (height, confined space, excavation, hot work, electrical) for a defined time and location.\n\n## Key Steps\n- Hazard assessment → isolation/controls verified → signed authorization → close-out/handback.\n\n## References\n- IS 14489 / Occupational Health & Safety Management (ISO 45001)"
+    }
+  },
+  {
+    "id": "saf_ppe_standards",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Mandatory head, eye, hand, foot, and visibility gear protecting workers from site hazards.",
+      "category": "Site Safety",
+      "title": "Personal Protective Equipment (PPE)",
+      "content": "## Introduction and Definition\nPPE is the last line of defence against residual workplace hazards after engineering and administrative controls.\n\n## Core Site PPE\n- **Hard Hats (IS 2925):** Impact and electrical protection.\n- **Safety Footwear (IS 15298):** Steel/composite toe cap and puncture-resistant sole.\n- **High-Visibility Vests, Safety Goggles, Gloves, and Ear Protection.**\n\n## References\n- IS 2925:1984 — Industrial Safety Helmets\n- BOCW (Building and Other Construction Workers) Central Rules"
+    }
+  },
+  {
+    "id": "saf_safety_signage",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Standardized prohibition, mandatory, warning, and emergency signs plus hard barricading.",
+      "category": "Site Safety",
+      "title": "Construction Safety Signage and Barricading",
+      "content": "## Introduction and Definition\nVisual safety signage communicates hazards instantly across language barriers.\n\n## Colour Coding (IS 9457)\n- **Red:** Prohibition / Fire equipment.\n- **Yellow:** Warning (Overhead load, Deep excavation).\n- **Blue:** Mandatory (Wear PPE).\n- **Green:** Safe condition / Emergency exit.\n\n## References\n- IS 9457:2005 — Safety Colours and Safety Signs"
+    }
+  },
+  {
+    "id": "saf_scaffolding_safety",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Safe erection, bracing, platforming, and green/red tag inspection of site scaffolds.",
+      "category": "Site Safety",
+      "title": "Scaffolding Inspection and Tagging",
+      "content": "## Introduction and Definition\nScaffolds provide temporary elevated work platforms and must be erected by trained scaffolders on firm sole plates.\n\n## Inspection & Tagging\n- **Green Tag:** Inspected and safe for use.\n- **Red Tag:** Incomplete, damaged, or unsafe—do not use.\n- Check plumbness, ledger/transom couplers, full-width planks, and guardrails.\n\n## References\n- IS 3696 (Part 1):1987 — Safety Code for Scaffolds and Ladders"
+    }
+  },
+  {
+    "id": "saf_silica_dust_control",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Wet cutting, local exhaust, and N95/FFP2 respirators protecting against respirable crystalline silica.",
+      "category": "Site Safety",
+      "title": "Dust Control and Respiratory Protection",
+      "content": "## Introduction and Definition\nCutting, grinding, or drilling concrete, stone, and bricks releases respirable crystalline silica (RCS), which can cause silicosis.\n\n## Key Controls\n- Use wet-cutting attachments or vacuum dust extraction.\n- Wear fit-tested FFP2/N95 respirators during dusty tasks.\n\n## References\n- IS 9473:2002 — Respiratory Protective Devices"
+    }
+  },
+  {
+    "id": "saf_traffic_management",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Segregated walkways, banksmen, and speed limits preventing vehicle-pedestrian collisions.",
+      "category": "Site Safety",
+      "title": "Site Vehicle and Pedestrian Traffic Control",
+      "content": "## Introduction and Definition\nConcrete mixers, dumpers, and excavators operating near workers create severe struck-by hazards.\n\n## Key Controls\n- Physical barriers separating pedestrian walkways from haulage routes.\n- Mandatory reversing alarms, mirrors, and spotters/banksmen.\n\n## References\n- IRC / Site Traffic Management Best Practices"
+    }
+  },
+  {
+    "id": "saf_working_at_height",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Guardrails, safety nets, and full-body harnesses preventing fatal falls from elevated work.",
+      "category": "Site Safety",
+      "title": "Working at Height and Fall Arrest Systems",
+      "content": "## Introduction and Definition\nFalls from height are a leading cause of construction fatalities. Any work at ≥ 1.8–2.0 m above ground requires collective or personal fall protection.\n\n## Key Controls\n- Collective edge protection (top rail ~1.0–1.1 m, mid rail, toe board).\n- Full-body harness (IS 3521) with shock-absorbing lanyard anchored above shoulder level.\n\n## References\n- IS 3521 — Industrial Safety Belts and Harnesses"
+    }
+  },
+  {
+    "id": "str_bar_bending_schedule",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "A tabular summary of rebar diameters, cutting lengths, bend shapes, and total steel weight.",
+      "category": "Structural",
+      "title": "Bar Bending Schedule (BBS)",
+      "content": "## Introduction and Definition\nA Bar Bending Schedule (BBS) lists every reinforcing bar's mark, diameter, shape code, cutting length, quantity, and unit weight for fabrication and billing.\n\n## Practical Considerations and Safety\n- Account for bend deductions (e.g., 1d for 45°, 2d for 90°) and standard hook/lap lengths.\n\n## References\n- IS 2502:1963 — Code of Practice for Bending and Fixing of Bars for Concrete Reinforcement"
+    }
+  },
+  {
+    "id": "str_concrete_curing",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Maintaining moisture and temperature in fresh concrete to ensure complete cement hydration.",
+      "category": "Structural",
+      "title": "Concrete Curing Methods",
+      "content": "## Introduction and Definition\nCuring prevents premature moisture loss from concrete so cement hydration continues, achieving target strength and durability.\n\n## Methods\n- **Ponding** (flat slabs), **Wet Hessian/Gunny Bags** (columns/beams), **Sprinkling**, and **Membrane Curing Compounds**.\n\n## Practical Considerations and Safety\n- Cure OPC concrete for at least 7 days (10–14 days for blended cements like PPC/PSC).\n\n## References\n- IS 456:2000 (Clause 13.5) — Curing"
+    }
+  },
+  {
+    "id": "str_earthquake_detailing",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Reinforcement detailing practices that enable RCC structures to deform without brittle collapse.",
+      "category": "Structural",
+      "title": "Ductile Detailing for Seismic Resistance",
+      "content": "## Introduction and Definition\nDuctile detailing ensures that during a severe earthquake, plastic hinges form in beams rather than columns, and concrete cores remain confined.\n\n## Key Practices\n- Closely spaced stirrups/ties with 135° hooks near beam-column joints.\n- Lap splices located away from high-moment joint regions.\n\n## References\n- IS 13920:2016 — Ductile Design and Detailing of Reinforced Concrete Structures"
+    }
+  },
+  {
+    "id": "str_expansion_joints",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Planned discontinuities accommodating thermal movement, shrinkage, and staged concreting.",
+      "category": "Structural",
+      "title": "Expansion and Construction Joints",
+      "content": "## Introduction and Definition\n- **Expansion Joints:** Full-depth gaps (typically 20–40 mm) allowing independent thermal expansion/contraction in long buildings.\n- **Construction Joints:** Planned stopping faces between consecutive concrete pours.\n\n## Practical Considerations and Safety\n- Locate construction joints at zones of minimum shear (near mid-span of slabs/beams).\n\n## References\n- IS 456:2000 (Clause 27) — Expansion Joints"
+    }
+  },
+  {
+    "id": "str_flat_slab",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Beamless reinforced concrete slabs supported directly on columns with or without drops.",
+      "category": "Structural",
+      "title": "Flat Slabs and Drop Panels",
+      "content": "## Introduction and Definition\nA flat slab rests directly on columns without intermediate beams, often thickened locally over columns (drop panels) or flared (column capitals) to resist punching shear.\n\n## Advantages and Limitations\n- **Advantages:** Greater clear floor-to-ceiling height, simpler formwork, and faster MEP routing.\n- **Limitations:** Higher deflection and punching shear vulnerability around columns.\n\n## References\n- IS 456:2000 (Clause 31) — Flat Slabs"
+    }
+  },
+  {
+    "id": "str_formwork_shoring",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Temporary moulds and vertical supports that hold fresh concrete until it gains self-supporting strength.",
+      "category": "Structural",
+      "title": "Formwork, Centering, and Shoring",
+      "content": "## Introduction and Definition\nFormwork (shuttering) shapes fresh concrete, while centering and shoring (props, cuplock standards) carry its dead weight and construction live loads.\n\n## Practical Considerations and Safety\n- Check prop plumbness, baseplates, and bracing before pouring.\n- Follow minimum stripping times (e.g., 16–24 hours for vertical sides; 7–14 days for slab/beam soffits depending on span).\n\n## References\n- IS 456:2000 (Clause 11) — Formwork"
+    }
+  },
+  {
+    "id": "str_lintels_chajjas",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Horizontal beams over wall openings and cantilevered projections shielding windows from rain and sun.",
+      "category": "Structural",
+      "title": "Lintels and Sunshades (Chajjas)",
+      "content": "## Introduction and Definition\nA lintel spans across door and window openings to support masonry above, while a chajja (sunshade) is a cantilevered slab projecting outward to deflect rain and direct sunlight.\n\n## Practical Considerations and Safety\n- Place main reinforcement in a cantilevered chajja near the TOP face and anchor it into the lintel beam.\n\n## References\n- IS 456:2000 — Cantilever Detailing"
+    }
+  },
+  {
+    "id": "str_load_bearing_masonry",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Masonry walls that directly carry floor and roof loads down to strip foundations.",
+      "category": "Structural",
+      "title": "Load-Bearing Masonry Walls",
+      "content": "## Introduction and Definition\nIn load-bearing masonry construction, brick or block walls carry both gravity loads and lateral loads without a separate RCC column-beam frame.\n\n## Practical Considerations and Safety\n- Provide horizontal seismic bands (plinth, lintel, roof) in earthquake-prone zones.\n\n## References\n- IS 1905:1987 — Structural Use of Unreinforced Masonry"
+    }
+  },
+  {
+    "id": "str_ndt_concrete",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "In-situ evaluation of hardened concrete strength, uniformity, and rebar cover without damaging the structure.",
+      "category": "Structural",
+      "title": "Non-Destructive Testing (NDT) of Concrete",
+      "content": "## Introduction and Definition\nNDT methods assess concrete quality in existing structures without destructive core cutting.\n\n## Common Methods\n- **Rebound Hammer (IS 516 Part 5/Sec 4):** Surface hardness index.\n- **Ultrasonic Pulse Velocity (UPV):** Internal homogeneity and crack detection.\n- **Rebar Locator (Covermeter):** Measures cover depth and bar spacing.\n\n## References\n- IS 516 (Part 5) — Non-Destructive Testing of Concrete"
+    }
+  },
+  {
+    "id": "str_one_way_two_way_slabs",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Horizontal plate elements classified by aspect ratio and load-distribution behaviour.",
+      "category": "Structural",
+      "title": "One-Way and Two-Way Slabs",
+      "content": "## Introduction and Definition\nSlabs form floors and roofs. Their behaviour depends on the ratio of longer span (Ly) to shorter span (Lx):\n- **One-Way Slab (Ly / Lx ≥ 2):** Bends primarily in one direction along the shorter span.\n- **Two-Way Slab (Ly / Lx < 2):** Bends in both orthogonal directions.\n\n## Practical Considerations and Safety\n- Place main reinforcement along the shorter span at the bottommost layer in one-way slabs.\n- Use cover blocks (15–20 mm) and chairs to maintain top-mesh position.\n\n## References\n- IS 456:2000 (Clause 24) — Solid Slabs"
+    }
+  },
+  {
+    "id": "str_pile_foundation",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Deep slender structural elements that transfer loads through weak strata to deep bearing layers.",
+      "category": "Structural",
+      "title": "Pile Foundations",
+      "content": "## Introduction and Definition\nPile foundations are deep foundations used when surface soils cannot support structural loads. They transfer loads by end-bearing on rock/dense strata, skin friction along the shaft, or both.\n\n## Types and Classification\n- **Bored Cast-in-Situ Piles:** Drilled using rotary rigs/bailers, often stabilized with bentonite/polymer slurry.\n- **Driven Precast Piles:** Factory-cast concrete or steel piles driven by impact/vibratory hammers.\n\n## Construction Applications\n- High-rise towers, bridges, marine jetties, and expansive/soft clay sites.\n\n## Practical Considerations and Safety\n- Perform pile load tests (static/dynamic) and low-strain pile integrity tests (PIT).\n- Chip off weak laitance at the pile cut-off level before casting the pile cap.\n\n## References\n- IS 2911 (Parts 1–4) — Design and Construction of Pile Foundations"
+    }
+  },
+  {
+    "id": "str_prestressed_concrete",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Concrete pre-compressed with high-tensile steel tendons to counteract service tensile stresses.",
+      "category": "Structural",
+      "title": "Prestressed and Post-Tensioned Concrete",
+      "content": "## Introduction and Definition\nPrestressing introduces internal compressive stresses into concrete before service loads are applied, enabling longer spans, thinner slabs, and crack-free performance.\n\n## Types and Classification\n- **Pre-tensioned:** Tendons tensioned before casting (precast girders, sleepers).\n- **Post-tensioned:** Tendons threaded through ducts and stressed after concrete hardens.\n\n## Practical Considerations and Safety\n- Maintain strict safety exclusion zones behind stressing jacks during tensioning.\n\n## References\n- IS 1343:2012 — Code of Practice for Prestressed Concrete"
+    }
+  },
+  {
+    "id": "str_raft_foundation",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "A continuous reinforced concrete slab supporting multiple columns across a building footprint.",
+      "category": "Structural",
+      "title": "Raft (Mat) Foundation",
+      "content": "## Introduction and Definition\nA raft (mat) foundation is a large reinforced concrete slab covering the entire or major portion of a building's footprint, distributing all column and wall loads over a wide area.\n\n## Construction Applications\n- Low bearing capacity soils where isolated footings would overlap (> 50% of plan area).\n- High-rise buildings, basements, and sites prone to differential settlement.\n\n## Practical Considerations and Safety\n- Provide top and bottom reinforcement mats with chairs.\n- Control thermal cracking in thick rafts using low-heat blended cements (PPC/PSC) and proper curing.\n\n## References\n- IS 2950 (Part 1):1981 — Design and Construction of Raft Foundations"
+    }
+  },
+  {
+    "id": "str_rcc_beams",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Horizontal flexural members that transfer slab and wall loads to columns.",
+      "category": "Structural",
+      "title": "Reinforced Concrete Beams",
+      "content": "## Introduction and Definition\nBeams are horizontal structural elements that resist bending moments, shear forces, and torsion, carrying loads from slabs and masonry walls to supporting columns.\n\n## Types and Classification\n- **Singly vs Doubly Reinforced Beams**\n- **Simply Supported, Continuous, and Cantilever Beams**\n\n## Practical Considerations and Safety\n- Provide 135° hooks on stirrups in seismic zones.\n- Do not remove beam soffit props prematurely; follow IS 456 stripping times.\n\n## References\n- IS 456:2000 — Plain and Reinforced Concrete"
+    }
+  },
+  {
+    "id": "str_rcc_columns",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Vertical compression members that carry axial loads and bending moments to foundations.",
+      "category": "Structural",
+      "title": "Reinforced Concrete Columns",
+      "content": "## Introduction and Definition\nColumns are primary vertical load-bearing members in framed structures, transferring floor and roof loads down to the foundation.\n\n## Properties and Characteristics\n- Longitudinal reinforcement: 0.8% to 6% of gross cross-sectional area (IS 456:2000; practically ≤ 4% to avoid congestion).\n- Lateral ties/helical spirals prevent buckling of longitudinal bars and confine core concrete.\n\n## Practical Considerations and Safety\n- Check plumbness, starter alignment, and lapping zones (avoid lapping all bars at the same section).\n- Vibrate carefully to prevent honeycombing at column-beam junctions.\n\n## References\n- IS 456:2000 — Plain and Reinforced Concrete"
+    }
+  },
+  {
+    "id": "str_retaining_walls",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Structures designed to hold back soil or rock where a sudden change in ground elevation occurs.",
+      "category": "Structural",
+      "title": "Retaining Walls",
+      "content": "## Introduction and Definition\nRetaining walls resist lateral earth pressure from retained soil, preventing slope failure and erosion.\n\n## Types and Classification\n- **Gravity Walls, Cantilever RCC Walls, Counterfort Walls, and Gabion/MSE Walls.**\n\n## Practical Considerations and Safety\n- Always provide weep holes and a granular filter/geotextile behind the wall to relieve hydrostatic water pressure.\n\n## References\n- IS 14458 — Guidelines for Retaining Wall Design"
+    }
+  },
+  {
+    "id": "str_shallow_foundations",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Footings that transfer column or wall loads directly to competent near-surface soil strata.",
+      "category": "Structural",
+      "title": "Shallow Foundations and Isolated Footings",
+      "content": "## Introduction and Definition\nA shallow foundation transmits structural loads to soil at a depth generally less than or equal to its width (D ≤ B). Isolated pad footings support individual columns and spread loads so soil bearing pressure remains within safe bearing capacity (SBC).\n\n## Types and Classification\n- **Isolated Pad / Sloped Footing:** Supports a single column.\n- **Combined Footing:** Supports two or more closely spaced columns.\n- **Strip / Wall Footing:** Continuous footing under load-bearing walls.\n\n## Construction Applications\n- Low- to mid-rise residential and commercial buildings on firm soil.\n\n## Practical Considerations and Safety\n- Lay a 75–100 mm PCC levelling course (M10/M15) before placing footing reinforcement.\n- Maintain minimum 50 mm clear cover to soil-facing concrete.\n\n## References\n- IS 456:2000 — Plain and Reinforced Concrete\n- IS 1904:1986 — Design and Construction of Foundations in Soils"
+    }
+  },
+  {
+    "id": "str_shear_walls",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Vertical reinforced concrete wall elements engineered to resist lateral wind and seismic forces.",
+      "category": "Structural",
+      "title": "Shear Walls",
+      "content": "## Introduction and Definition\nShear walls are stiff vertical plate elements that resist in-plane lateral forces from earthquakes and wind, reducing lateral drift in multi-storey buildings.\n\n## Construction Applications\n- Lift cores, stairwells, and perimeter structural walls in high-rise buildings.\n\n## Practical Considerations and Safety\n- Provide boundary elements with closely spaced confining ties at wall ends.\n\n## References\n- IS 13920:2016 — Ductile Design and Detailing of Reinforced Concrete Structures"
+    }
+  },
+  {
+    "id": "str_staircase_design",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Inclined waist-slab or folded-plate concrete stairs providing vertical circulation.",
+      "category": "Structural",
+      "title": "Reinforced Concrete Staircases",
+      "content": "## Introduction and Definition\nRCC staircases consist of risers, treads, landings, and an inclined waist slab spanning between supports.\n\n## Practical Considerations and Safety\n- Standard residential riser: 150–175 mm; tread: 250–300 mm.\n- Detail tension reinforcement carefully at the soffit-to-landing re-entrant corner to avoid pull-out.\n\n## References\n- NBC 2016 (Part 3) — Means of Access and Staircase Dimensions"
+    }
+  },
+  {
+    "id": "str_steel_trusses",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Triangulated structural steel frameworks spanning wide roofs efficiently.",
+      "category": "Structural",
+      "title": "Steel Roof Trusses",
+      "content": "## Introduction and Definition\nA steel truss is a triangulated assembly of straight members connected at joints, carrying loads primarily through axial tension and compression.\n\n## Types and Classification\n- **Pratt, Howe, Warren, and Fink Trusses.**\n\n## Practical Considerations and Safety\n- Provide adequate purlin bracing and gusset plate weld/bolt checks.\n\n## References\n- IS 800:2007 — General Construction in Steel"
+    }
+  },
+  {
+    "id": "tm_angle_grinder",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Handheld rotary power tools for cutting/grinding steel, tiles, stone, and masonry.",
+      "category": "Tools & Machinery",
+      "title": "Angle Grinders and Marble Cutters",
+      "content": "## Introduction and Definition\nAngle grinders and tile/marble cutters use high-RPM abrasive or diamond-segmented discs for precision cutting and surface grinding.\n\n## Practical Considerations\n- Never remove the wheel guard; match disc RPM rating to the tool; wear face shield and hearing protection.\n\n## References\n- IS 3403 / Power Tool Safety Guidelines"
+    }
+  },
+  {
+    "id": "tm_arc_welding_machine",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Portable IGBT inverter welders for structural steel fabrication, baseplates, and brackets.",
+      "category": "Tools & Machinery",
+      "title": "Inverter Arc Welding Machines",
+      "content": "## Introduction and Definition\nInverter MMAW (Shielded Metal Arc Welding) machines convert AC power to high-frequency DC, offering stable arcs, lower power draw, and portability for site steelwork.\n\n## Practical Considerations\n- Use dry electrodes, proper earthing clamp placement, auto-darkening welding helmets, and hot-work permits.\n\n## References\n- IS 818:1968 — Safety in Electric and Gas Welding"
+    }
+  },
+  {
+    "id": "tm_auto_level",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Optical levelling instrument with an internal compensator for transferring benchmark elevations.",
+      "category": "Tools & Machinery",
+      "title": "Auto Level and Levelling Staff",
+      "content": "## Introduction and Definition\nAn Auto Level establishes a horizontal line of sight using a gravity-compensated prism, used with a graduated levelling staff to measure elevation differences.\n\n## Construction Applications\n- Excavation depth checks, PCC/slab finished-floor levels (FFL), and drain gradients.\n\n## Practical Considerations\n- Perform a two-peg collimation check periodically.\n\n## References\n- IS 1492 — Metric Surveying Chains / Levelling Instruments"
+    }
+  },
+  {
+    "id": "tm_backhoe_loader",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Versatile dual-ended machines combining a front loader bucket with a rear digging backhoe.",
+      "category": "Tools & Machinery",
+      "title": "Backhoe Loaders",
+      "content": "## Introduction and Definition\nBackhoe loaders are wheeled utility machines equipped with a front shovel for loading/levelling and a rear articulated hoe for trenching and pit excavation.\n\n## Practical Considerations\n- Always deploy hydraulic stabilizers/outriggers before operating the rear backhoe.\n\n## References\n- Manufacturer operating manuals"
+    }
+  },
+  {
+    "id": "tm_concrete_mixer",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Drum mixers used for uniform batching at site or transporting ready-mixed concrete.",
+      "category": "Tools & Machinery",
+      "title": "Tilting and Transit Concrete Mixers",
+      "content": "## Introduction and Definition\nConcrete mixers blend cement, aggregates, water, and admixtures into a homogeneous mass.\n\n## Types\n- **Tilting Drum Mixer:** Small site batches (e.g., 10/7 CFT).\n- **Transit Mixer (TM):** Truck-mounted revolving drum transporting Ready-Mix Concrete (RMC) from batching plants.\n\n## Practical Considerations\n- Wash out drum thoroughly after each shift to prevent hardened concrete buildup.\n\n## References\n- IS 1791:1985 — General Requirements for Batch Type Concrete Mixers"
+    }
+  },
+  {
+    "id": "tm_concrete_pump",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Hydraulic piston pumps delivering fresh concrete through pipelines to elevated or distant pours.",
+      "category": "Tools & Machinery",
+      "title": "Boom and Stationary Concrete Pumps",
+      "content": "## Introduction and Definition\nConcrete pumps convey flowable concrete under pressure through steel/rubber pipelines—either via truck-mounted articulating booms or stationary line pumps.\n\n## Practical Considerations\n- Prime pipelines with cement slurry before pumping; never stand near pressurized clamps or hose ends during unblocking.\n\n## References\n- ACI 304.2R — Placing Concrete by Pumping Methods"
+    }
+  },
+  {
+    "id": "tm_ctm_machine",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Hydraulic laboratory press used to determine the compressive strength of concrete cubes.",
+      "category": "Tools & Machinery",
+      "title": "Compression Testing Machine (CTM)",
+      "content": "## Introduction and Definition\nA Compression Testing Machine applies a controlled uniaxial compressive load (typically 2000–3000 kN capacity) to 150 mm concrete cubes at 7 and 28 days.\n\n## Practical Considerations\n- Apply load shock-free at ~140 kg/cm²/min (approx. 5.2 kN/s for 150 mm cubes).\n\n## References\n- IS 516 (Part 1/Sec 1):2021 — Hardened Concrete Strength Tests"
+    }
+  },
+  {
+    "id": "tm_dewatering_pump",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Heavy-duty centrifugal pumps removing groundwater and rainwater from foundation excavations.",
+      "category": "Tools & Machinery",
+      "title": "Submersible Dewatering Pumps",
+      "content": "## Introduction and Definition\nSubmersible dewatering pumps sit inside sump pits to pump out seepage and rainwater from deep foundation excavations, keeping work areas dry and stable.\n\n## Practical Considerations\n- Run through a 30 mA ELCB, use a strainer basket to prevent silt clogging, and discharge away from the excavation.\n\n## References\n- IS 8034 — Submersible Pumpsets"
+    }
+  },
+  {
+    "id": "tm_excavator",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Tracked or wheeled earthmoving machines for bulk excavation, trenching, and rock breaking.",
+      "category": "Tools & Machinery",
+      "title": "Hydraulic Excavators",
+      "content": "## Introduction and Definition\nHydraulic excavators use a boom, dipper stick, and bucket mounted on a 360° rotating house for bulk earthwork, foundation pits, and rock-breaker attachments.\n\n## Practical Considerations\n- Maintain safe slope/bench setbacks from excavation edges and keep workers outside the swing radius.\n\n## References\n- Manufacturer operating manuals; IS 3764 excavation safety"
+    }
+  },
+  {
+    "id": "tm_laser_distance_meter",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Handheld laser tools for rapid room measurements, vertical plumbness, and level lines.",
+      "category": "Tools & Machinery",
+      "title": "Laser Distance Meters and Plumb Lasers",
+      "content": "## Introduction and Definition\nLaser distance meters (LDMs) and cross-line/plumb lasers project visible Class 2 laser beams for fast indoor layout, partition alignment, and quantity take-offs.\n\n## Practical Considerations\n- Never stare directly into the laser beam; verify calibration against a steel tape.\n\n## References\n- Manufacturer specifications"
+    }
+  },
+  {
+    "id": "tm_needle_vibrator",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "High-frequency poker vibrators used to expel entrapped air and consolidate fresh concrete.",
+      "category": "Tools & Machinery",
+      "title": "Needle and Surface Concrete Vibrators",
+      "content": "## Introduction and Definition\nNeedle (poker) vibrators immerse into fresh concrete to liquefy mortar momentarily, allowing entrapped air bubbles to escape and eliminating honeycombing.\n\n## Practical Considerations\n- Insert vertically at ~450–600 mm spacing for 5–15 seconds; withdraw slowly.\n- Do not touch reinforcement or formwork, and do not over-vibrate (causes segregation).\n\n## References\n- IS 2505:1992 — General Requirements for Concrete Vibrators (Immersion Type)"
+    }
+  },
+  {
+    "id": "tm_plate_compactor",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Walk-behind compaction equipment for granular sub-bases, trenches, and paver-block bedding.",
+      "category": "Tools & Machinery",
+      "title": "Vibratory Plate Compactors and Rammers",
+      "content": "## Introduction and Definition\nPlate compactors use an eccentric vibrating weight to compact granular soils, GSB, and sand, while jumping-jack rammers deliver high-impact blows in narrow cohesive-soil trenches.\n\n## Practical Considerations\n- Compact in thin lifts (150–200 mm) at optimum moisture content (OMC).\n\n## References\n- IS 2720 (Part 7/8) — Soil Compaction Control"
+    }
+  },
+  {
+    "id": "tm_power_trowel",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Rotating-blade machines used to float and burnish large concrete floor slabs.",
+      "category": "Tools & Machinery",
+      "title": "Power Trowels (Helicopter Finishers)",
+      "content": "## Introduction and Definition\nPower trowels (walk-behind or ride-on) use rotating steel float pans and finishing blades to compact and polish concrete slabs into dense, wear-resistant industrial floors.\n\n## Practical Considerations\n- Begin floating only when bleed water has evaporated and foot-print indentation is ~3–5 mm.\n\n## References\n- ACI 302.1R — Guide for Concrete Floor and Slab Construction"
+    }
+  },
+  {
+    "id": "tm_rebar_cutter_bender",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Electric-mechanical machines for accurate, high-volume cutting and bending of TMT rebar.",
+      "category": "Tools & Machinery",
+      "title": "Bar Cutting and Bending Machines",
+      "content": "## Introduction and Definition\nPowered bar cutters and benders fabricate stirrups, hooks, and cranked bars accurately according to the Bar Bending Schedule (BBS).\n\n## Practical Considerations\n- Select mandrel pin diameters per IS 456/IS 2502 to avoid cracking TMT ribs.\n- Keep guards closed and hands clear of the shear/pinch zone.\n\n## References\n- IS 2502:1963 — Bending and Fixing of Bars"
+    }
+  },
+  {
+    "id": "tm_rebound_hammer",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Spring-loaded non-destructive tester estimating surface hardness and concrete uniformity.",
+      "category": "Tools & Machinery",
+      "title": "Schmidt Rebound Hammer",
+      "content": "## Introduction and Definition\nA rebound hammer measures the rebound of a spring-driven mass impacting a hardened concrete surface; higher rebound numbers correlate with higher surface hardness.\n\n## Practical Considerations\n- Grind rough surfaces smooth, take at least 10–12 readings per grid, and calibrate against cores.\n\n## References\n- IS 516 (Part 5/Sec 4):2020 — Rebound Hammer Test"
+    }
+  },
+  {
+    "id": "tm_rotary_hammer",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Electro-pneumatic percussion tools for drilling anchor holes and chipping concrete.",
+      "category": "Tools & Machinery",
+      "title": "Rotary Hammer Drills and Breakers",
+      "content": "## Introduction and Definition\nRotary hammers use an electro-pneumatic piston mechanism to deliver high-energy hammer blows while rotating SDS-Plus or SDS-Max bits into concrete and masonry.\n\n## Practical Considerations\n- Check for concealed electrical conduits/pipes before drilling; wear eye, ear, and dust protection.\n\n## References\n- Manufacturer technical manuals"
+    }
+  },
+  {
+    "id": "tm_scaffolding_couplers",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Modular steel-pipe scaffolding nodes and forged clamps for rapid, rigid falsework.",
+      "category": "Tools & Machinery",
+      "title": "Cuplock Scaffolding and Swivel Couplers",
+      "content": "## Introduction and Definition\nCuplock systems lock up to four horizontal ledgers to a vertical standard in a single cup-node action, while right-angle and swivel couplers connect tube-and-fitting braces.\n\n## Practical Considerations\n- Torque couplers to manufacturer spec and inspect threads/cups for cracks before erection.\n\n## References\n- IS 2750:1964 — Steel Scaffoldings"
+    }
+  },
+  {
+    "id": "tm_slump_cone",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Standardized frustum cone used on site to measure fresh concrete workability.",
+      "category": "Tools & Machinery",
+      "title": "Slump Cone Apparatus",
+      "content": "## Introduction and Definition\nThe slump test measures the consistency/workability of fresh concrete using a 300 mm tall cone (top Ø 100 mm, bottom Ø 200 mm) and a 16 mm tamping rod.\n\n## Procedure\n- Fill in 3–4 layers, tamp 25 times per layer, lift vertically, and measure subsidence in mm.\n\n## References\n- IS 1199 (Part 2):2018 — Methods of Sampling and Analysis of Concrete"
+    }
+  },
+  {
+    "id": "tm_total_station",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Electronic optical-EDM instrument measuring horizontal/vertical angles and slope distances.",
+      "category": "Tools & Machinery",
+      "title": "Total Station Surveying Instrument",
+      "content": "## Introduction and Definition\nA Total Station integrates an electronic theodolite with an Electronic Distance Meter (EDM) and onboard microprocessor to compute 3D coordinates (E, N, RL) for site layout.\n\n## Construction Applications\n- Setting out building grids, column centres, pile points, and as-built surveys.\n\n## References\n- Surveying textbooks (Punmia / Basak); manufacturer calibration guides"
+    }
+  },
+  {
+    "id": "tm_tower_crane",
+    "data": {
+      "createdAt": {
+        "_seconds": 1796804005,
+        "_nanoseconds": 548000000
+      },
+      "imageUrl": "",
+      "description": "Fixed-mast slewing cranes providing high-reach vertical and horizontal material hoisting.",
+      "category": "Tools & Machinery",
+      "title": "Tower Cranes",
+      "content": "## Introduction and Definition\nTower cranes are anchored to concrete foundations or tied into high-rise cores to hoist rebar, formwork panels, and concrete buckets across large site footprints.\n\n## Practical Considerations\n- Verify foundation anchor bolts, mast tie-ins, anemometer wind alarms, and overload limiters.\n\n## References\n- IS 13367 — Safe Use of Cranes"
     }
   }
 ]

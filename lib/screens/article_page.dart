@@ -33,23 +33,24 @@ class _ArticlePageState extends State<ArticlePage> {
     return id == 'cement' || id == 'mat_cement';
   }
 
-  bool get _isMixtureRelatedArticle {
-    const ids = {
-      'cement',
-      'mat_concrete_aggregates',
-      'mat_fly_ash',
-      'mat_ggbs',
-      'mat_silica_fume',
-      'mat_chemical_admixtures',
-      'mat_construction_water',
-      'str_concrete_curing',
-      'str_ndt_concrete',
-      'tm_slump_cone',
-      'tm_ctm_machine',
-      'tm_concrete_mixer',
-      'tm_concrete_pump',
-    };
-    return _isCementArticle || ids.contains(widget.article.id);
+  String? get _supplementaryDatasetSubtitle {
+    switch (widget.article.id) {
+      case 'mat_ggbs':
+      case 'mat_fly_ash':
+      case 'mat_concrete_aggregates':
+      case 'mat_construction_water':
+      case 'mat_chemical_admixtures':
+        return 'Explore 1,030 laboratory concrete mix records containing actual ${widget.article.title.toLowerCase()} quantities, curing age, and compressive strength.';
+      case 'tm_ctm_machine':
+        return 'Supplementary resource: 1,030 laboratory compressive strength (MPa) results (does not include machine testing logs).';
+      case 'str_concrete_curing':
+        return 'Supplementary resource: 1,030 laboratory records with curing age (days) and compressive strength (does not detail curing methods).';
+      case 'tm_concrete_mixer':
+      case 'tm_concrete_pump':
+        return 'Supplementary resource: 1,030 laboratory concrete mix proportions (does not include equipment performance metrics).';
+      default:
+        return null;
+    }
   }
 
   @override
@@ -323,11 +324,10 @@ class _ArticlePageState extends State<ArticlePage> {
                 if (_isCementArticle) ...[
                   _buildConcreteMixtureSection(),
                   const SizedBox(height: 24),
-                ] else if (_isMixtureRelatedArticle) ...[
+                ] else if (_supplementaryDatasetSubtitle != null) ...[
                   _buildMixtureLinkCard(
                     title: 'Concrete Mixture Lab Dataset',
-                    subtitle:
-                        'Explore 1,030 laboratory concrete mix records (cement, SCMs, aggregates, water, curing age & compressive strength).',
+                    subtitle: _supplementaryDatasetSubtitle!,
                   ),
                   const SizedBox(height: 24),
                 ],
