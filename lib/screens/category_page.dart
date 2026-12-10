@@ -43,11 +43,12 @@ class CategoryPage extends StatelessWidget {
                 // Extra top padding so content clears the transparent AppBar
                 const SizedBox(height: kToolbarHeight + 8),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 4),
-                  child: AppSectionHeader(
-                    title: categoryName,
-                    subtitle:
-                        '${descriptionForCategory(categoryName)} ${articles.length} ${articles.length == 1 ? 'term' : 'terms'}.',
+                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+                  child: Text(
+                    '${descriptionForCategory(categoryName)} ${articles.length} ${articles.length == 1 ? 'term' : 'terms'}.',
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                          color: AppColors.muted,
+                        ),
                   ),
                 ),
                 Expanded(

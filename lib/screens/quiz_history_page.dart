@@ -121,13 +121,13 @@ class QuizHistoryPage extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.w700,
-                  color: Colors.white,
+                  color: AppColors.charcoal,
                 ),
               ),
               const SizedBox(height: 4),
               const Text(
                 'Key statistics across all your quiz attempts.',
-                style: TextStyle(fontSize: 13.5, color: Color(0xFFD1D5DB)),
+                style: TextStyle(fontSize: 13.5, color: AppColors.muted),
               ),
               const SizedBox(height: 12),
               Row(
@@ -191,7 +191,7 @@ class QuizHistoryPage extends StatelessWidget {
                                 'Average below 60% in: ${weakCategories.join(', ')}. Try reading their articles and retrying the quiz!',
                                 style: const TextStyle(
                                   fontSize: 13,
-                                  color: Color(0xFFD1D5DB),
+                                  color: AppColors.charcoal,
                                 ),
                               ),
                             ],
@@ -337,7 +337,7 @@ class QuizHistoryPage extends StatelessWidget {
                 style: const TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w800,
-                  color: Colors.white,
+                  color: AppColors.charcoal,
                 ),
               ),
               const SizedBox(height: 4),
@@ -346,7 +346,7 @@ class QuizHistoryPage extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   fontSize: 11,
-                  color: Color(0xFFD1D5DB),
+                  color: AppColors.muted,
                 ),
               ),
           ],
