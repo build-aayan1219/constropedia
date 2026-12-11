@@ -29,7 +29,7 @@ Constropedia is a Flutter and Firebase construction education application develo
 <table><tr><th>Profile</th><th>Learning progress</th></tr><tr><td><img src="docs/showcase/profile.png" width="230" alt="Profile"></td><td><img src="docs/showcase/progress.png" width="230" alt="Learning progress"></td></tr></table>
 </div>
 
-*Actual application screenshots; personal account details masked.*
+*Actual application screenshots*
 
 ## Features
 
@@ -89,10 +89,6 @@ Version 1.0.0 is an internal pre-release. Download the 75 MB APK, allow installa
 SHA-256: `6c91353593fdef4aa02dc3b3990d39b75ff7295b3da0ad3c44960e1b73e41c7a`
 
 See [security audit](docs/security_audit_report.md), [release report](docs/final_release_report.md), [Firestore rules](firestore.rules) and [image provenance](tools/content_pipeline/image_manifest.json). The historical release report predates the successful Android build.
-
-## Known limitations
-
-Quiz scores are client-side; educational content awaits expert review; some supplementary dataset links have availability limitations. The APK is debug-signed and not intended for production distribution. Educational material is not a substitute for professional engineering or safety guidance.
 
 ## Contributors and status
 
