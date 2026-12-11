@@ -1,5 +1,5 @@
 <div align="center">
-<img src="docs/showcase/logo.webp" width="240" alt="Original Constropedia logo">
+<img src="docs/showcase/logo.webp" alt="Constropedia Logo" width="100%">
 
 # Constropedia
 
