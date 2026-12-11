@@ -1,17 +1,22 @@
+<table>
+<tr>
+<td width="34%" align="center" valign="middle">
+<img src="docs/showcase/logo.webp" alt="Constropedia Logo" width="280">
+</td>
+<td width="66%" valign="middle">
+<h1>Constropedia</h1>
+<p><strong>Construction Knowledge, Simplified.</strong></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=18&amp;pause=1800&amp;color=B78B25&amp;width=440&amp;lines=Explore+construction+knowledge;Learn.+Practice.+Build.;Your+construction+learning+companion" alt="Explore. Learn. Build."></p>
+<p><img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&amp;logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&amp;logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&amp;logoColor=black" alt="Firebase"> <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&amp;logoColor=white" alt="Android"></p>
+<a href="https://github.com/build-aayan1219/constropedia/releases/download/v1.0.0/Constropedia-v1.0.0.apk"><img src="https://img.shields.io/badge/Download_Android_APK-v1.0.0-B78B25?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download Android APK"></a>
+</td>
+</tr>
+</table>
+
 <div align="center">
-<img src="docs/showcase/logo.webp" alt="Constropedia Logo" width="100%">
 
-# Constropedia
+[Showcase](#application-showcase) · [Features](#features) · [Architecture](#architecture) · [Setup](#getting-started) · [Release](https://github.com/build-aayan1219/constropedia/releases/tag/v1.0.0)
 
-**Construction Knowledge, Simplified.**
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1800&color=B78B25&center=true&vCenter=true&width=440&lines=Explore+construction+knowledge;Learn.+Practice.+Build.;Your+construction+learning+companion" alt="Explore. Learn. Build.">
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-
-[![Download APK](https://img.shields.io/badge/Download_Android_APK-v1.0.0-B78B25?style=for-the-badge&logo=android&logoColor=white)](https://github.com/build-aayan1219/constropedia/releases/download/v1.0.0/Constropedia-v1.0.0.apk)
-
-[Showcase](#application-showcase) · [Features](#features) · [Setup](#getting-started) · [Release](https://github.com/build-aayan1219/constropedia/releases/tag/v1.0.0)
 </div>
 
 ---
