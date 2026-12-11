@@ -50,3 +50,6 @@ tools/firebase_import/node_modules/
 *service-account*.json
 *.pem
 
+# Legacy extracted project and generated Android build output
+/constropedia-main/
+/android/build/
